@@ -56,4 +56,4 @@ Commands and outputs used in the published lessons were produced in these enviro
 | ShellCheck (koalaman/shellcheck:stable image) | no findings at warning level | scripts |
 | mermaid-cli (minlag/mermaid-cli image) | 8 of 8 diagrams rendered | lesson diagrams |
 
-Three vendor checksum lines from `<https://releases.ubuntu.com/26.04/SHA256SUMS`> are quoted verbatim in lesson 00.04 as an example of the published file format.
+Three vendor checksum lines from <https://releases.ubuntu.com/26.04/SHA256SUMS> are quoted verbatim in lesson 00.04 as an example of the published file format.

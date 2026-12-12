@@ -5,6 +5,7 @@ import re
 import sys
 
 LINK = re.compile(r'\[[^\]]*\]\(([^)]+)\)')
+URL = re.compile(r'https?://[^\s)<>"`]+')
 SKIP = ('.git', '.build', 'node_modules', 'templates')
 
 

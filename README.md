@@ -37,7 +37,7 @@ By the end you can install and harden a Linux server, manage users, storage, net
 | # | Module | Lessons | Status |
 |---|---|---|---|
 | 00 | [Getting started](00-getting-started/README.md) | 10 | Complete: 10 lessons, 3 labs, assessment |
-| 01 | [Linux foundations](01-linux-foundations/README.md) | 11 | Planned |
+| 01 | [Linux foundations](01-linux-foundations/README.md) | 11 | Complete: 11 lessons, 3 labs, assessment |
 | 02 | [Filesystem and files](02-filesystem-and-files/README.md) | 12 | Planned |
 | 03 | [Text and streams](03-text-and-streams/README.md) | 14 | Planned |
 | 04 | [Users and groups](04-users-and-groups/README.md) | 11 | Planned |

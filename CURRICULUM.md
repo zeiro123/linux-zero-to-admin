@@ -199,10 +199,10 @@ Prerequisites: Module 02. Contributes to project 04.
 
 Labs:
 
-- Lab 01: Triage a messy log file (`03-text-and-streams/labs/lab-01-log-triage.md`)
-- Lab 02: Build a report with pipes only (`03-text-and-streams/labs/lab-02-text-report.md`)
-- Lab 03: Rewrite configuration files with sed and awk (`03-text-and-streams/labs/lab-03-sed-awk-rewrite.md`)
-- Lab 04: Rescue a broken configuration in vim (`03-text-and-streams/labs/lab-04-vim-rescue.md`)
+- [Lab 01: Triage a messy log file](03-text-and-streams/labs/lab-01-log-triage.md)
+- [Lab 02: Build a report with pipes only](03-text-and-streams/labs/lab-02-text-report.md)
+- [Lab 03: Rewrite configuration files with sed and awk](03-text-and-streams/labs/lab-03-sed-awk-rewrite.md)
+- [Lab 04: Rescue a broken configuration in vim](03-text-and-streams/labs/lab-04-vim-rescue.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

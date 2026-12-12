@@ -230,9 +230,9 @@ Prerequisites: Module 03. Contributes to project 02.
 
 Labs:
 
-- Lab 01: Onboard a user properly (`04-users-and-groups/labs/lab-01-onboard-a-user.md`)
-- Lab 02: Delegate one task with sudo (`04-users-and-groups/labs/lab-02-delegate-with-sudo.md`)
-- Lab 03: Audit the account database (`04-users-and-groups/labs/lab-03-audit-the-accounts.md`)
+- [Lab 01: Onboard a user properly](04-users-and-groups/labs/lab-01-onboard-a-user.md)
+- [Lab 02: Delegate one task with sudo](04-users-and-groups/labs/lab-02-delegate-with-sudo.md)
+- [Lab 03: Audit the account database](04-users-and-groups/labs/lab-03-audit-the-accounts.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

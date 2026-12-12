@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 03 complete: 47 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 04 complete: 58 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -121,7 +121,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `01-linux-foundations/README.md`
 - [x] `02-filesystem-and-files/README.md`
 - [x] `03-text-and-streams/README.md`
-- [ ] `04-users-and-groups/README.md`
+- [x] `04-users-and-groups/README.md`
 - [ ] `05-permissions/README.md`
 - [ ] `06-processes-and-boot/README.md`
 - [ ] `07-packages-and-software/README.md`
@@ -253,25 +253,25 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 04 Users and groups (11 lessons, 3 labs)
 
-- [ ] `04-users-and-groups/README.md`
-- [ ] `04-users-and-groups/01-uid-gid-and-the-identity-model.md`
-- [ ] `04-users-and-groups/02-etc-passwd-field-by-field.md`
-- [ ] `04-users-and-groups/03-etc-shadow-and-password-hashing.md`
-- [ ] `04-users-and-groups/04-etc-group-and-etc-gshadow.md`
-- [ ] `04-users-and-groups/05-etc-skel-login-defs-and-defaults.md`
-- [ ] `04-users-and-groups/06-useradd-usermod-userdel-versus-adduser.md`
-- [ ] `04-users-and-groups/07-passwd-chage-and-password-ageing.md`
-- [ ] `04-users-and-groups/08-sudo-and-sudoers.md`
-- [ ] `04-users-and-groups/09-su-and-switching-identities.md`
-- [ ] `04-users-and-groups/10-pam-architecture.md`
-- [ ] `04-users-and-groups/11-account-auditing-and-last-logon.md`
-- [ ] `04-users-and-groups/labs/lab-01-onboard-a-user.md`
-- [ ] `04-users-and-groups/labs/lab-02-delegate-with-sudo.md`
-- [ ] `04-users-and-groups/labs/lab-03-audit-the-accounts.md`
-- [ ] `04-users-and-groups/exercises.md`
-- [ ] `04-users-and-groups/solutions.md`
-- [ ] `04-users-and-groups/quiz.md`
-- [ ] `04-users-and-groups/cheatsheet.md`
+- [x] `04-users-and-groups/README.md`
+- [x] `04-users-and-groups/01-uid-gid-and-the-identity-model.md`
+- [x] `04-users-and-groups/02-etc-passwd-field-by-field.md`
+- [x] `04-users-and-groups/03-etc-shadow-and-password-hashing.md`
+- [x] `04-users-and-groups/04-etc-group-and-etc-gshadow.md`
+- [x] `04-users-and-groups/05-etc-skel-login-defs-and-defaults.md`
+- [x] `04-users-and-groups/06-useradd-usermod-userdel-versus-adduser.md`
+- [x] `04-users-and-groups/07-passwd-chage-and-password-ageing.md`
+- [x] `04-users-and-groups/08-sudo-and-sudoers.md`
+- [x] `04-users-and-groups/09-su-and-switching-identities.md`
+- [x] `04-users-and-groups/10-pam-architecture.md`
+- [x] `04-users-and-groups/11-account-auditing-and-last-logon.md`
+- [x] `04-users-and-groups/labs/lab-01-onboard-a-user.md`
+- [x] `04-users-and-groups/labs/lab-02-delegate-with-sudo.md`
+- [x] `04-users-and-groups/labs/lab-03-audit-the-accounts.md`
+- [x] `04-users-and-groups/exercises.md`
+- [x] `04-users-and-groups/solutions.md`
+- [x] `04-users-and-groups/quiz.md`
+- [x] `04-users-and-groups/cheatsheet.md`
 - [ ] `scripts/captures/04-users-and-groups.tape` and captures under `assets/captures/04-users-and-groups/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

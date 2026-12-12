@@ -8,18 +8,18 @@ Checked: 12 December 2026.
 
 | Fact | Value | Source | Notes |
 |---|---|---|---|
-| CompTIA Linux+ exam code | XK0-006, version V8 | https://www.comptia.org/en-us/certifications/linux/ | Page states exam series code XK0-006 and version V8 |
+| CompTIA Linux+ exam code | XK0-006, version V8 | <https://www.comptia.org/en-us/certifications/linux/> | Page states exam series code XK0-006 and version V8 |
 | Linux+ launch date | 15 July 2025 | same | Stated as launch date |
 | Linux+ format | Maximum 90 questions, 90 minutes, passing score 720 on a 100 to 900 scale | same | Recommended experience: 12 months of hands-on Linux server work |
-| LPIC-1 objectives version | 5.0 | https://wiki.lpi.org/wiki/LPIC-1_Objectives_V5.0 | Page states that these objectives are version 5.0 |
-| LPIC-1 exam codes | 101-500 and 102-500 | https://www.lpi.org/our-certifications/lpic-1-overview/ | LPIC-1 requires passing both exams |
-| RHCSA exam code and basis | EX200, based on Red Hat Enterprise Linux 10 | https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam | Objectives grouped into ten categories; no weights published |
+| LPIC-1 objectives version | 5.0 | <https://wiki.lpi.org/wiki/LPIC-1_Objectives_V5.0> | Page states that these objectives are version 5.0 |
+| LPIC-1 exam codes | 101-500 and 102-500 | <https://www.lpi.org/our-certifications/lpic-1-overview/> | LPIC-1 requires passing both exams |
+| RHCSA exam code and basis | EX200, based on Red Hat Enterprise Linux 10 | <https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam> | Objectives grouped into ten categories; no weights published |
 | RHCSA objective groups | Essential tools; software including Flatpak; simple shell scripts; running systems; local storage; file systems; deploy, configure and maintain; basic networking; users and groups; security | same | Ten groups as listed on the exam page |
-| LFCS duration and validity | 2 hours, valid 2 years | https://training.linuxfoundation.org/certification/linux-foundation-certified-system-administrator-lfcs/ | Proctored and performance based |
+| LFCS duration and validity | 2 hours, valid 2 years | <https://training.linuxfoundation.org/certification/linux-foundation-certified-system-administrator-lfcs/> | Proctored and performance based |
 | LFCS domain weights | Operations and deployment 25%; networking 25%; storage 20%; essential commands 20%; users and groups 10% | same | Read from the Domains and Competencies section |
-| Ubuntu 26.04 LTS | Released 23 April 2026, codename Resolute Raccoon | https://ubuntu.com/blog/canonical-releases-ubuntu-26-04-lts-resolute-raccoon and https://documentation.ubuntu.com/release-notes/26.04/ | Debian-family baseline |
-| Rocky Linux current line | 10.3 released November 2026, following RHEL 10.3 | https://rockylinux.org/ and https://linuxiac.com/rocky-linux-10-3-released-with-kernel-6-12-gcc-16-and-security-updates/ | RHEL-family baseline |
-| Kubernetes stable version | v1.37.4 | https://dl.k8s.io/release/stable.txt | Read directly from the release channel |
+| Ubuntu 26.04 LTS | Released 23 April 2026, codename Resolute Raccoon | <https://ubuntu.com/blog/canonical-releases-ubuntu-26-04-lts-resolute-raccoon> and <https://documentation.ubuntu.com/release-notes/26.04/> | Debian-family baseline |
+| Rocky Linux current line | 10.3 released November 2026, following RHEL 10.3 | <https://rockylinux.org/> and <https://linuxiac.com/rocky-linux-10-3-released-with-kernel-6-12-gcc-16-and-security-updates/> | RHEL-family baseline |
+| Kubernetes stable version | v1.37.4 | <https://dl.k8s.io/release/stable.txt> | Read directly from the release channel |
 
 ## Deliberately not stated
 
@@ -56,4 +56,4 @@ Commands and outputs used in the published lessons were produced in these enviro
 | ShellCheck (koalaman/shellcheck:stable image) | no findings at warning level | scripts |
 | mermaid-cli (minlag/mermaid-cli image) | 8 of 8 diagrams rendered | lesson diagrams |
 
-Three vendor checksum lines from `https://releases.ubuntu.com/26.04/SHA256SUMS` are quoted verbatim in lesson 00.04 as an example of the published file format.
+Three vendor checksum lines from `<https://releases.ubuntu.com/26.04/SHA256SUMS`> are quoted verbatim in lesson 00.04 as an example of the published file format.

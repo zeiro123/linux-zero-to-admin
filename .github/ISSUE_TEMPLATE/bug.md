@@ -5,16 +5,16 @@ title: ""
 labels: bug
 ---
 
-**File and section**
+### File and section
 
-**What the page says**
+### What the page says
 
-**What actually happens**
+### What actually happens
 
-**Environment**
+### Environment
 
 Distribution and version, for example Ubuntu 26.04.1 LTS or Rocky Linux 10.3.
 
-**Output or error text**
+### Output or error text
 
 Paste the text, do not screenshot it.

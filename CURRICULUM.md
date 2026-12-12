@@ -103,6 +103,7 @@ Prerequisites: None. Feeds every project.
 | 10 | Snapshots, clones and lab recovery | snapshot versus clone; naming; rollback; exporting appliances; rebuilding a lab quickly |
 
 Labs:
+
 - [Lab 01: Install your first virtual machine](00-getting-started/labs/lab-01-install-your-first-vm.md)
 - [Lab 02: Build the Debian and RHEL-family pair](00-getting-started/labs/lab-02-build-the-distribution-pair.md)
 - [Lab 03: Snapshot and rollback drill](00-getting-started/labs/lab-03-snapshot-and-rollback-drill.md)
@@ -132,6 +133,7 @@ Prerequisites: Module 00. Contributes to project 01.
 | 11 | Text encoding, locale and time zone | ASCII and UTF-8; locale variables; number and date formats; timedatectl and localectl basics |
 
 Labs:
+
 - Lab 01: Identify exactly what system you are on (`01-linux-foundations/labs/lab-01-identify-your-system.md`)
 - Lab 02: Explore the shell without changing anything (`01-linux-foundations/labs/lab-02-shell-exploration.md`)
 - Lab 03: Answer five questions using only man pages (`01-linux-foundations/labs/lab-03-man-page-workout.md`)
@@ -162,6 +164,7 @@ Prerequisites: Module 01. Contributes to projects 01 and 03.
 | 12 | which, whereis and type | PATH resolution; builtins versus binaries; hashing; aliases and functions; when which lies |
 
 Labs:
+
 - Lab 01: Build and tear down a directory tree (`02-filesystem-and-files/labs/lab-01-build-a-directory-tree.md`)
 - Lab 02: Globbing drill with a planted file set (`02-filesystem-and-files/labs/lab-02-globbing-drill.md`)
 - Lab 03: Prove what a hard link and a symlink really are (`02-filesystem-and-files/labs/lab-03-links-and-inodes.md`)
@@ -195,6 +198,7 @@ Prerequisites: Module 02. Contributes to project 04.
 | 14 | vim | modes; movement; operators; search and replace; visual mode; buffers, windows, tabs; ~/.vimrc; crash recovery |
 
 Labs:
+
 - Lab 01: Triage a messy log file (`03-text-and-streams/labs/lab-01-log-triage.md`)
 - Lab 02: Build a report with pipes only (`03-text-and-streams/labs/lab-02-text-report.md`)
 - Lab 03: Rewrite configuration files with sed and awk (`03-text-and-streams/labs/lab-03-sed-awk-rewrite.md`)
@@ -225,6 +229,7 @@ Prerequisites: Module 03. Contributes to project 02.
 | 11 | Account auditing and last logon | last, lastlog, who, w; failed attempts; spotting unused and shared accounts; a repeatable audit checklist |
 
 Labs:
+
 - Lab 01: Onboard a user properly (`04-users-and-groups/labs/lab-01-onboard-a-user.md`)
 - Lab 02: Delegate one task with sudo (`04-users-and-groups/labs/lab-02-delegate-with-sudo.md`)
 - Lab 03: Audit the account database (`04-users-and-groups/labs/lab-03-audit-the-accounts.md`)
@@ -253,6 +258,7 @@ Prerequisites: Module 04. Contributes to projects 02 and 05.
 | 10 | File attributes and capabilities | chattr and lsattr; immutable files; capabilities with getcap and setcap; why capabilities beat SUID |
 
 Labs:
+
 - Lab 01: Build a shared team directory (`05-permissions/labs/lab-01-shared-team-directory.md`)
 - Lab 02: Break permissions and repair them (`05-permissions/labs/lab-02-break-and-fix-permissions.md`)
 - Lab 03: Grant one privilege with capabilities (`05-permissions/labs/lab-03-capabilities-in-practice.md`)
@@ -285,6 +291,7 @@ Prerequisites: Module 05. Contributes to projects 03, 09 and 12.
 | 14 | rsyslog and logrotate | facilities and priorities; rules and templates; remote logging basics; rotation policy; copytruncate hazards |
 
 Labs:
+
 - Lab 01: Map the boot process on your own system (`06-processes-and-boot/labs/lab-01-map-the-boot.md`)
 - Lab 02: Write and harden a systemd service (`06-processes-and-boot/labs/lab-02-write-a-service.md`)
 - Lab 03: Signal workshop (`06-processes-and-boot/labs/lab-03-signal-workshop.md`)
@@ -313,6 +320,7 @@ Prerequisites: Module 06. Contributes to projects 09 and 12.
 | 09 | Third-party repositories and supply chain | trust boundaries; typosquatting; pinned keys; reviewing install scripts; SBOM and provenance awareness |
 
 Labs:
+
 - Lab 01: Install, verify and remove a package (`07-packages-and-software/labs/lab-01-install-and-verify.md`)
 - Lab 02: Add a repository and its key safely (`07-packages-and-software/labs/lab-02-add-a-third-party-repository.md`)
 - Lab 03: Build a small package (`07-packages-and-software/labs/lab-03-build-a-package.md`)
@@ -346,6 +354,7 @@ Prerequisites: Module 06. Contributes to project 08.
 | 15 | Disk troubleshooting | full disks; inode exhaustion; read-only remounts; SMART; dmesg errors; lost+found; fsck on a live system |
 
 Labs:
+
 - Lab 01: Partition, format and mount a new disk (`08-storage/labs/lab-01-partition-and-format.md`)
 - Lab 02: Build LVM and grow a filesystem online (`08-storage/labs/lab-02-lvm-grow-and-shrink.md`)
 - Lab 03: Watch a RAID array rebuild (`08-storage/labs/lab-03-raid-rebuild.md`)
@@ -384,6 +393,7 @@ Prerequisites: Modules 02 and 06. Contributes to projects 05, 07 and 12.
 | 18 | A network troubleshooting method | bottom-up and top-down; layer-by-layer checks; isolating DNS from routing; documenting evidence |
 
 Labs:
+
 - Lab 01: Address and route a host by hand (`09-networking/labs/lab-01-address-and-route-a-host.md`)
 - Lab 02: Subnetting drill with ipcalc (`09-networking/labs/lab-02-subnetting-drill.md`)
 - Lab 03: Build a two-host network with a router (`09-networking/labs/lab-03-two-host-network.md`)
@@ -412,6 +422,7 @@ Prerequisites: Module 09. Contributes to project 05.
 | 08 | tmux | sessions, windows and panes; detach and attach; copy mode; configuration; surviving disconnects |
 
 Labs:
+
 - Lab 01: Set up key-based login and disable passwords (`10-remote-access/labs/lab-01-key-based-login.md`)
 - Lab 02: Sync a tree with rsync and verify it (`10-remote-access/labs/lab-02-rsync-backup.md`)
 - Lab 03: Reach a service through an SSH tunnel (`10-remote-access/labs/lab-03-tunnel-a-service.md`)
@@ -445,6 +456,7 @@ Prerequisites: Modules 03 and 05. Contributes to every project; project 01 and 0
 | 15 | Practical scripts, part two | ten more: onboarding from CSV, offboarding, inventory collector, failed-login digest, package audit, LVM grow helper, DNS check, HTTP health check, cron wrapper with locking, lab reset script |
 
 Labs:
+
 - Lab 01: Write, harden and lint a first script (`11-shell-scripting/labs/lab-01-first-script.md`)
 - Lab 02: Build an argument-driven tool (`11-shell-scripting/labs/lab-02-argument-driven-tool.md`)
 - Lab 03: Schedule a script with a systemd timer (`11-shell-scripting/labs/lab-03-schedule-with-a-timer.md`)
@@ -479,6 +491,7 @@ Prerequisites: Modules 08, 09 and 10. Contributes to projects 06, 07, 11 and 12.
 | 15 | Troubleshooting services | the six-step loop under pressure; logs first; port binding; SELinux and firewall interference; configuration drift |
 
 Labs:
+
 - Lab 01: Serve a site over TLS with nginx (`12-servers-and-services/labs/lab-01-nginx-site-with-tls.md`)
 - Lab 02: Put an application behind a reverse proxy (`12-servers-and-services/labs/lab-02-reverse-proxy.md`)
 - Lab 03: Run an authoritative DNS server (`12-servers-and-services/labs/lab-03-authoritative-dns.md`)
@@ -518,6 +531,7 @@ Prerequisites: Modules 05, 09, 10 and 12. Contributes to projects 05 and 12.
 | 20 | Incident response | preparation; identification; containment; eradication; recovery; lessons learned; evidence handling; communication |
 
 Labs:
+
 - Lab 01: Firewall a host with nftables, ufw and firewalld (`13-security/labs/lab-01-firewall-a-host.md`)
 - Lab 02: Break a service with SELinux and fix it properly (`13-security/labs/lab-02-read-an-avc-denial.md`)
 - Lab 03: Detect and block a brute-force attempt (`13-security/labs/lab-03-audit-a-login-attack.md`)
@@ -549,6 +563,7 @@ Prerequisites: Modules 11 and 12. Contributes to projects 09, 10, 11 and 12.
 | 12 | Secrets management | why environment variables leak; vaults; short-lived credentials; rotation; pre-commit scanning; incident response for leaked secrets |
 
 Labs:
+
 - Lab 01: A first CI pipeline with tests (`14-devops/labs/lab-01-first-pipeline.md`)
 - Lab 02: Compose a two-service stack (`14-devops/labs/lab-02-compose-a-stack.md`)
 - Lab 03: Configure two hosts with Ansible (`14-devops/labs/lab-03-ansible-a-fleet.md`)
@@ -580,6 +595,7 @@ Prerequisites: Modules 08, 09, 12 and 14. Contributes to projects 09 and 12.
 | 12 | Documentation and runbooks | what to document; diagrams that stay true; runbook structure; incident postmortems; keeping docs alive |
 
 Labs:
+
 - Lab 01: Create and manage a KVM guest (`15-datacenter-and-operations/labs/lab-01-kvm-guest.md`)
 - Lab 02: Metrics and a dashboard for one host (`15-datacenter-and-operations/labs/lab-02-prometheus-grafana.md`)
 - Lab 03: Restore drill against the clock (`15-datacenter-and-operations/labs/lab-03-restore-drill.md`)
@@ -610,6 +626,7 @@ Prerequisites: Modules 06, 08, 09 and 12. Contributes to project 12, which draws
 | 11 | Observability tools overview | metrics, logs and traces; eBPF and bpftrace at a useful depth; systemd-cgtop; choosing a tool for the question |
 
 Labs:
+
 - Lab 01: Find the bottleneck in a slow system (`16-performance-and-troubleshooting/labs/lab-01-find-the-bottleneck.md`)
 - Lab 02: Full disk, day of an admin (`16-performance-and-troubleshooting/labs/lab-02-fill-the-disk.md`)
 - Lab 03: Rescue a system that will not boot (`16-performance-and-troubleshooting/labs/lab-03-boot-failure-rescue.md`)
@@ -730,4 +747,3 @@ Out of scope, with a pointer instead of a pretence:
 | documentation.ubuntu.com and ubuntu.com blog | Ubuntu 26.04 LTS release date, 23 April 2026 | 12 Dec 2026 |
 | rockylinux.org and release notes | Rocky Linux 10.3 current release line | 12 Dec 2026 |
 | dl.k8s.io/release/stable.txt | Kubernetes stable version v1.37.4 | 12 Dec 2026 |
-

@@ -34,6 +34,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 ## Phase 1: skeleton
 
 Root files:
+
 - [x] `README.md`
 - [x] `CONTRIBUTING.md`
 - [x] `ATTRIBUTIONS.md`
@@ -47,6 +48,7 @@ Root files:
 - [x] `.editorconfig`
 
 Maintainer documents:
+
 - [x] `MAINTAINERS/STYLE-GUIDE.md`
 - [x] `MAINTAINERS/DECISIONS.md`
 - [x] `MAINTAINERS/OPEN-ISSUES.md`
@@ -54,6 +56,7 @@ Maintainer documents:
 - [x] `MAINTAINERS/COVERAGE.md`
 
 Templates:
+
 - [x] `templates/LESSON-TEMPLATE.md`
 - [x] `templates/MODULE-README-TEMPLATE.md`
 - [x] `templates/LAB-TEMPLATE.md`
@@ -61,6 +64,7 @@ Templates:
 - [x] `templates/QUIZ-TEMPLATE.md`
 
 Validation scripts:
+
 - [x] `scripts/check-structure.sh`
 - [x] `scripts/check-lessons.sh`
 - [x] `scripts/check-no-emoji.sh`
@@ -71,12 +75,14 @@ Validation scripts:
 - [x] `scripts/lint.sh`
 
 Additional tooling added during Phase 1:
+
 - [x] `scripts/check-internal-links.py`
 - [x] `scripts/build-curriculum.py`
 - [x] `scripts/extract-mermaid.py`
 - [x] `tools/curriculum-data.json`
 
 GitHub Actions:
+
 - [x] `.github/workflows/structure.yml`
 - [x] `.github/workflows/markdown.yml`
 - [x] `.github/workflows/links.yml`
@@ -90,6 +96,7 @@ GitHub Actions:
 - [x] `.github/ISSUE_TEMPLATE/content-request.md`
 
 Lab environment:
+
 - [x] `labs-environment/README.md`
 - [x] `labs-environment/compose.yaml`
 - [x] `labs-environment/images/Dockerfile.debian`
@@ -99,6 +106,7 @@ Lab environment:
 - [x] `labs-environment/vm/CLOUD.md`
 
 Assets:
+
 - [x] `assets/banner.svg`
 - [x] `assets/roadmap.svg`
 - [x] `assets/diagrams/README.md`
@@ -106,6 +114,7 @@ Assets:
 - [x] `assets/images/README.md`
 
 Module folders and READMEs (one branch, one pull request each, from Phase 3 onwards):
+
 - [x] `00-getting-started/README.md`
 - [ ] `01-linux-foundations/README.md`
 - [ ] `02-filesystem-and-files/README.md`
@@ -619,10 +628,13 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 ## Phase 4: extras
 
 Schedules:
+
 - [ ] `schedule/24-week-plan.md`
 - [ ] `schedule/12-week-intensive.md`
 - [ ] `schedule/checkpoints.md`
+
 Role paths:
+
 - [ ] `schedule/role-paths/sysadmin.md`
 - [ ] `schedule/role-paths/devops.md`
 - [ ] `schedule/role-paths/security.md`
@@ -630,6 +642,7 @@ Role paths:
 - [ ] `schedule/role-paths/support.md`
 
 Cheat sheets:
+
 - [ ] `cheatsheets/navigation-and-files.md`
 - [ ] `cheatsheets/text-processing.md`
 - [ ] `cheatsheets/users-and-permissions.md`
@@ -643,6 +656,7 @@ Cheat sheets:
 - [ ] `cheatsheets/git-containers-ansible.md`
 
 Reference:
+
 - [ ] `reference/glossary.md`
 - [ ] `reference/command-index.md`
 - [ ] `reference/filesystem-map.md`
@@ -652,6 +666,7 @@ Reference:
 - [ ] `reference/exit-codes.md`
 
 Resources:
+
 - [ ] `resources/official-documentation.md`
 - [ ] `resources/free-books.md`
 - [ ] `resources/courses.md`
@@ -661,6 +676,7 @@ Resources:
 - [ ] `resources/link-check-log.md`
 
 Projects (each folder holds `README.md`, `rubric.md`, and `verify.sh` where verification can be automated):
+
 - [ ] `projects/01-system-report-script/README.md`
 - [ ] `projects/01-system-report-script/rubric.md`
 - [ ] `projects/01-system-report-script/verify.sh`
@@ -699,6 +715,7 @@ Projects (each folder holds `README.md`, `rubric.md`, and `verify.sh` where veri
 - [ ] `projects/12-capstone-small-company-datacenter/verify.sh`
 
 README and presentation:
+
 - [ ] `README.md` final version: banner, introduction, audience, roadmap, module table, quick start, study guidance, progress checklist, lab setup, contribution notes
 - [ ] `assets/roadmap.svg` redrawn to match the final module list
 - [ ] `MAINTAINERS/ATTRIBUTIONS.md` complete for every third-party asset and quoted source

@@ -3,6 +3,7 @@ max_retries = 2
 retry_wait_time = 2
 timeout = 20
 accept = [200, 206, 301, 302, 403, 429]
+exclude_path = ["templates/"]
 exclude = [
   "https://github.com/zeiro123/linux-zero-to-admin",
   "https://github.com/zeiro123/linux-zero-to-admin.git",

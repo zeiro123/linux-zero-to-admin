@@ -94,7 +94,7 @@ sha256sum -c SHA256SUMS
 demo.iso: OK
 ```
 
-The vendor publishes a file in this exact format. Here is the real one for Ubuntu 26.04, fetched from https://releases.ubuntu.com/26.04/SHA256SUMS:
+The vendor publishes a file in this exact format. Here is the real one for Ubuntu 26.04, fetched from <https://releases.ubuntu.com/26.04/SHA256SUMS>:
 
 ```text
 487f87faaf547ea30e0aba4d5b53346292571256b25333a978db1692bcee9dd2 *ubuntu-26.04-desktop-amd64.iso

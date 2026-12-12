@@ -157,6 +157,7 @@ def build():
             a(f"| {i:02d} | {title} | {'; '.join(topics)} |")
         a("")
         a("Labs:")
+        a("")
         for slug, title in m["labs"]:
             path = f"{m['folder']}/labs/{slug}.md"
             mark = f"[{title}]({path})" if exists(path) else f"{title} (`{path}`)"
@@ -248,7 +249,7 @@ def build():
     a("| dl.k8s.io/release/stable.txt | Kubernetes stable version v1.37.4 | 12 Dec 2026 |")
     a("")
     with open(OUT, "w", encoding="utf-8", newline="\n") as fh:
-        fh.write("\n".join(L) + "\n")
+        fh.write("\n".join(L).rstrip("\n") + "\n")
     print(f"wrote {OUT}: {len(L)} lines, {tl} lessons, {tb} labs, {th} hours")
 
 

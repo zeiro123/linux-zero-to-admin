@@ -17,7 +17,7 @@ By the end of this module you can:
 
 ## Time
 
-About 12 hours for lessons and labs at an average pace.
+About 15 hours for lessons and labs at an average pace.
 
 ## Lessons
 
@@ -31,8 +31,8 @@ About 12 hours for lessons and labs at an average pace.
 | 06 | [Installing Kali Linux](06-installing-kali-linux.md) | when Kali is appropriate; installer; default account policy |
 | 07 | [WSL as a quick lab](07-wsl-as-a-quick-lab.md) | WSL2 architecture; installing a distribution; systemd support |
 | 08 | [Containers as a throwaway lab](08-containers-as-a-lab.md) | container versus virtual machine; docker run basics; bind mounts |
-| 09 | Cloud instances and cost safety | not published yet |
-| 10 | Snapshots, clones and lab recovery | not published yet |
+| 09 | [Cloud instances and cost safety](09-cloud-instances-and-cost-safety.md) | shared responsibility; cost controls; key pairs; destroy and verify |
+| 10 | [Snapshots, clones and lab recovery](10-snapshots-clones-and-lab-recovery.md) | snapshot versus clone versus export; naming; reset script |
 
 ## Labs
 
@@ -44,7 +44,10 @@ About 12 hours for lessons and labs at an average pace.
 
 ## Assessment
 
-Assessment files for this module are written when the module's last lesson is published.
+- [Exercises](exercises.md): fourteen tasks, three tiers
+- [Solutions](solutions.md): worked answers, including the quiz
+- [Quiz](quiz.md): twenty questions
+- [Cheat sheet](cheatsheet.md): one page of commands
 
 ## What comes next
 

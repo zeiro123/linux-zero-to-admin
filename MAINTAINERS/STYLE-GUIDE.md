@@ -132,3 +132,4 @@ Three tiers per lesson: beginner (one step from the walkthrough), intermediate (
 - No emoji, no decorative Unicode, no smart quotes, no en dashes where a hyphen will do.
 - No "as we all know", no jokes at the reader's expense, no references to a specific employer or product unless the lesson is about that product.
 - No placeholder text of any kind, including notices that a section will be added later. If it is not written, it is not linked.
+- Quizzes number questions continuously across sections, so the ordered-list prefix rule is disabled in `.markdownlint.json`; the numbering is the reader's map to `solutions.md`.

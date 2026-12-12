@@ -727,14 +727,20 @@ Out of scope, with a pointer instead of a pretence:
 - Vendor-specific storage arrays and hypervisors other than KVM.
 - Certified ethical hacking content. Security lessons are defensive, or offensive only against the reader's own lab, with detection and prevention included.
 
-## 13. Open questions for the owner
+## 13. Decisions made, and what remains open
 
-1. Approve the distribution baseline (Ubuntu Server 26.04 LTS, Rocky Linux 10, Kali in isolation) and British English.
-2. Approve the licence split: text CC BY-SA 4.0, code MIT.
-3. Confirm the repository should live under the `zeiro123` GitHub account.
-4. GitHub Actions on a private repository consume metered minutes. The workflows are written to run cheaply; the link checker is the expensive one.
-5. Terminal captures will be produced with VHS running in a container, with the tape files committed.
-6. The certification map omits RHCSA duration and price because they could not be verified automatically. Add them once confirmed, or leave them out.
+Settled on 12 December 2026 when the owner approved Phase 0:
+
+- British English, and the baseline of Ubuntu Server 26.04 LTS, Rocky Linux 10 and Kali in isolation.
+- Text under CC BY-SA 4.0, code under MIT.
+- The repository lives under the `zeiro123` GitHub account and stays private until the owner makes it public.
+- Terminal captures are generated from committed tape files, not hand-assembled.
+
+Still open:
+
+1. GitHub Actions on a private repository consume metered minutes; the link checker is the expensive workflow.
+2. The certification map omits RHCSA duration and price because they could not be verified automatically.
+3. Whether to add the full CompTIA Linux+ V8 domain weights once the official objectives document has been read.
 
 ## 14. Sources checked for this document
 

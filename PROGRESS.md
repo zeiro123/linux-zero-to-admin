@@ -80,6 +80,7 @@ Additional tooling added during Phase 1:
 - [x] `scripts/build-curriculum.py`
 - [x] `scripts/extract-mermaid.py`
 - [x] `scripts/puppeteer.json`
+- [x] `scripts/lab-reset.sh`
 - [x] `tools/curriculum-data.json`
 
 GitHub Actions:
@@ -178,15 +179,15 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 - [x] `00-getting-started/06-installing-kali-linux.md`
 - [x] `00-getting-started/07-wsl-as-a-quick-lab.md`
 - [x] `00-getting-started/08-containers-as-a-lab.md`
-- [ ] `00-getting-started/09-cloud-instances-and-cost-safety.md`
-- [ ] `00-getting-started/10-snapshots-clones-and-lab-recovery.md`
+- [x] `00-getting-started/09-cloud-instances-and-cost-safety.md`
+- [x] `00-getting-started/10-snapshots-clones-and-lab-recovery.md`
 - [x] `00-getting-started/labs/lab-01-install-your-first-vm.md`
 - [x] `00-getting-started/labs/lab-02-build-the-distribution-pair.md`
 - [x] `00-getting-started/labs/lab-03-snapshot-and-rollback-drill.md`
-- [ ] `00-getting-started/exercises.md`
-- [ ] `00-getting-started/solutions.md`
-- [ ] `00-getting-started/quiz.md`
-- [ ] `00-getting-started/cheatsheet.md`
+- [x] `00-getting-started/exercises.md`
+- [x] `00-getting-started/solutions.md`
+- [x] `00-getting-started/quiz.md`
+- [x] `00-getting-started/cheatsheet.md`
 - [ ] `scripts/captures/00-getting-started.tape` and captures under `assets/captures/00-getting-started/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

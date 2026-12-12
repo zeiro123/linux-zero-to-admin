@@ -11,11 +11,19 @@ tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 count=$(python3 scripts/extract-mermaid.py "$tmp")
 echo "extracted $count diagram(s)"
+
+# CI runners and containers usually need the browser sandbox disabled.
+args=()
+if [ -f scripts/puppeteer.json ]; then
+  args+=(-p scripts/puppeteer.json)
+fi
+
 fail=0
 for f in "$tmp"/*.mmd; do
   [ -e "$f" ] || continue
-  if ! mmdc -i "$f" -o "$f.svg" >/dev/null 2>&1; then
+  if ! mmdc "${args[@]}" -i "$f" -o "$f.svg" >"$tmp/err.txt" 2>&1; then
     echo "FAIL mermaid render: $(basename "$f")" >&2
+    head -n 4 "$tmp/err.txt" >&2
     fail=1
   fi
 done

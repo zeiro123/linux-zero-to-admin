@@ -165,10 +165,10 @@ Prerequisites: Module 01. Contributes to projects 01 and 03.
 
 Labs:
 
-- Lab 01: Build and tear down a directory tree (`02-filesystem-and-files/labs/lab-01-build-a-directory-tree.md`)
-- Lab 02: Globbing drill with a planted file set (`02-filesystem-and-files/labs/lab-02-globbing-drill.md`)
-- Lab 03: Prove what a hard link and a symlink really are (`02-filesystem-and-files/labs/lab-03-links-and-inodes.md`)
-- Lab 04: Find the planted files (`02-filesystem-and-files/labs/lab-04-find-hunt.md`)
+- [Lab 01: Build and tear down a directory tree](02-filesystem-and-files/labs/lab-01-build-a-directory-tree.md)
+- [Lab 02: Globbing drill with a planted file set](02-filesystem-and-files/labs/lab-02-globbing-drill.md)
+- [Lab 03: Prove what a hard link and a symlink really are](02-filesystem-and-files/labs/lab-03-links-and-inodes.md)
+- [Lab 04: Find the planted files](02-filesystem-and-files/labs/lab-04-find-hunt.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

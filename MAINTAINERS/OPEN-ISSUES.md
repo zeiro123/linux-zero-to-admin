@@ -35,6 +35,7 @@ Honest list of what is unverified, untested or missing. Nothing here is a defect
 | R1 | Base container image tags for the lab environment | `ubuntu:26.04` resolved to Ubuntu 26.04.1 LTS, `rockylinux/rockylinux:10` to Rocky Linux 10.3 (Red Quartz), and `kalilinux/kali-rolling` to Kali 2026.4; all three ran and identified themselves inside the container | 2026-12-12 |
 | R2 | Mermaid diagrams unverified | All eight diagrams in module 00 rendered to SVG with mermaid-cli in a container | 2026-12-12 |
 | R3 | Shell scripts unlinted | ShellCheck reports no findings at warning level or above across `scripts/` | 2026-12-12 |
+| R4 | CI workflows unproven | All eight workflows pass on the module branch: structure, markdown, links, shellcheck, mermaid, no-emoji, secrets, placeholders | 2026-12-12 |
 
 ## Environment findings worth knowing
 

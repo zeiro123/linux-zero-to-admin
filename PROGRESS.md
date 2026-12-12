@@ -14,10 +14,10 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 
 | Phase | State |
 |---|---|
-| 0 Plan | Complete, awaiting owner approval |
-| 1 Skeleton | Not started |
+| 0 Plan | Complete, approved 12 December 2026 |
+| 1 Skeleton | Complete |
 | 2 Pilot module 01 | Not started |
-| 3 Content, 217 lessons across 17 modules | Not started |
+| 3 Content, 217 lessons across 17 modules | In progress: module 00 lessons 01 to 08 published |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -79,6 +79,7 @@ Additional tooling added during Phase 1:
 - [x] `scripts/check-internal-links.py`
 - [x] `scripts/build-curriculum.py`
 - [x] `scripts/extract-mermaid.py`
+- [x] `scripts/puppeteer.json`
 - [x] `tools/curriculum-data.json`
 
 GitHub Actions:

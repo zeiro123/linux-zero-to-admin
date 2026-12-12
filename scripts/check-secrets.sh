@@ -14,7 +14,10 @@ PATTERNS = [
     ('google api key', re.compile(r'AIza[0-9A-Za-z_-]{35}')),
     ('password assignment', re.compile(r'(?i)\b(password|passwd|secret|api[_-]?key|token)\s*[:=]\s*["\']?[^\s"\']{8,}')),
 ]
-ALLOW = re.compile(r'(?i)(example|sample|placeholder|your-|<|\$|xxxx|changeme|hunter2|correct-horse)')
+# Command output and field layouts are not credentials: 'passwd: password changed',
+# 'passwd: Authentication token ...' and 'name:password:GID:members' are documented
+# text, so they are allowed explicitly rather than weakening the pattern.
+ALLOW = re.compile(r'(?i)(example|sample|placeholder|your-|<|\$|xxxx|changeme|hunter2|correct-horse|password changed|authentication token|gid:members|name:password)')
 SKIP_DIRS = {'.git', '.build', 'node_modules'}
 SKIP_FILES = {'scripts/check-secrets.sh'}
 

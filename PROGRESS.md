@@ -16,8 +16,8 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 |---|---|
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
-| 2 Pilot module 01 | Not started |
-| 3 Content, 217 lessons across 17 modules | In progress: module 00 lessons 01 to 08 published |
+| 2 Pilot module 01 | Written, awaiting style approval |
+| 3 Content, 217 lessons across 17 modules | Modules 00 and 01 complete: 21 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -118,7 +118,7 @@ Assets:
 Module folders and READMEs (one branch, one pull request each, from Phase 3 onwards):
 
 - [x] `00-getting-started/README.md`
-- [ ] `01-linux-foundations/README.md`
+- [x] `01-linux-foundations/README.md`
 - [ ] `02-filesystem-and-files/README.md`
 - [ ] `03-text-and-streams/README.md`
 - [ ] `04-users-and-groups/README.md`
@@ -141,28 +141,28 @@ Empty folders created with `.gitkeep`: `projects/`, `schedule/`, `schedule/role-
 
 Write module 01 completely, in the style proposed in `MAINTAINERS/STYLE-GUIDE.md`, then stop for owner approval of the style.
 
-- [ ] `01-linux-foundations/README.md`
-- [ ] `01-linux-foundations/01-what-an-operating-system-does.md`
-- [ ] `01-linux-foundations/02-unix-gnu-and-linux-history.md`
-- [ ] `01-linux-foundations/03-kernel-versus-distribution.md`
-- [ ] `01-linux-foundations/04-distribution-families-and-release-models.md`
-- [ ] `01-linux-foundations/05-open-source-licences.md`
-- [ ] `01-linux-foundations/06-terminal-console-tty-and-shell.md`
-- [ ] `01-linux-foundations/07-bash-zsh-and-sh.md`
-- [ ] `01-linux-foundations/08-the-prompt-and-command-syntax.md`
-- [ ] `01-linux-foundations/09-getting-help-man-info-apropos.md`
-- [ ] `01-linux-foundations/10-tab-completion-history-shortcuts.md`
-- [ ] `01-linux-foundations/11-text-encoding-and-locale.md`
-- [ ] `01-linux-foundations/labs/lab-01-identify-your-system.md`
-- [ ] `01-linux-foundations/labs/lab-02-shell-exploration.md`
-- [ ] `01-linux-foundations/labs/lab-03-man-page-workout.md`
-- [ ] `01-linux-foundations/exercises.md`
-- [ ] `01-linux-foundations/solutions.md`
-- [ ] `01-linux-foundations/quiz.md`
-- [ ] `01-linux-foundations/cheatsheet.md`
+- [x] `01-linux-foundations/README.md`
+- [x] `01-linux-foundations/01-what-an-operating-system-does.md`
+- [x] `01-linux-foundations/02-unix-gnu-and-linux-history.md`
+- [x] `01-linux-foundations/03-kernel-versus-distribution.md`
+- [x] `01-linux-foundations/04-distribution-families-and-release-models.md`
+- [x] `01-linux-foundations/05-open-source-licences.md`
+- [x] `01-linux-foundations/06-terminal-console-tty-and-shell.md`
+- [x] `01-linux-foundations/07-bash-zsh-and-sh.md`
+- [x] `01-linux-foundations/08-the-prompt-and-command-syntax.md`
+- [x] `01-linux-foundations/09-getting-help-man-info-apropos.md`
+- [x] `01-linux-foundations/10-tab-completion-history-shortcuts.md`
+- [x] `01-linux-foundations/11-text-encoding-and-locale.md`
+- [x] `01-linux-foundations/labs/lab-01-identify-your-system.md`
+- [x] `01-linux-foundations/labs/lab-02-shell-exploration.md`
+- [x] `01-linux-foundations/labs/lab-03-man-page-workout.md`
+- [x] `01-linux-foundations/exercises.md`
+- [x] `01-linux-foundations/solutions.md`
+- [x] `01-linux-foundations/quiz.md`
+- [x] `01-linux-foundations/cheatsheet.md`
 - [ ] `scripts/captures/01-linux-foundations.tape` and the captures it produces under `assets/captures/01-linux-foundations/`
 - [ ] All module 01 commands run in the lab; outputs pasted from the session, not typed from memory
-- [ ] Owner approval of the style
+- [ ] Owner approval of the style (module 01 pull request)
 
 ## Phase 3: content, module by module
 

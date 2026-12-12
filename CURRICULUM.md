@@ -134,9 +134,9 @@ Prerequisites: Module 00. Contributes to project 01.
 
 Labs:
 
-- Lab 01: Identify exactly what system you are on (`01-linux-foundations/labs/lab-01-identify-your-system.md`)
-- Lab 02: Explore the shell without changing anything (`01-linux-foundations/labs/lab-02-shell-exploration.md`)
-- Lab 03: Answer five questions using only man pages (`01-linux-foundations/labs/lab-03-man-page-workout.md`)
+- [Lab 01: Identify exactly what system you are on](01-linux-foundations/labs/lab-01-identify-your-system.md)
+- [Lab 02: Explore the shell without changing anything](01-linux-foundations/labs/lab-02-shell-exploration.md)
+- [Lab 03: Answer five questions using only man pages](01-linux-foundations/labs/lab-03-man-page-workout.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 and 01 complete: 21 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00, 01 and 02 complete: 33 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -119,7 +119,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 
 - [x] `00-getting-started/README.md`
 - [x] `01-linux-foundations/README.md`
-- [ ] `02-filesystem-and-files/README.md`
+- [x] `02-filesystem-and-files/README.md`
 - [ ] `03-text-and-streams/README.md`
 - [ ] `04-users-and-groups/README.md`
 - [ ] `05-permissions/README.md`
@@ -195,27 +195,27 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 02 Filesystem and files (12 lessons, 4 labs)
 
-- [ ] `02-filesystem-and-files/README.md`
-- [ ] `02-filesystem-and-files/01-the-filesystem-hierarchy-standard.md`
-- [ ] `02-filesystem-and-files/02-top-level-directories-tour.md`
-- [ ] `02-filesystem-and-files/03-absolute-and-relative-paths.md`
-- [ ] `02-filesystem-and-files/04-ls-cd-pwd.md`
-- [ ] `02-filesystem-and-files/05-mkdir-touch-cp-mv-rm.md`
-- [ ] `02-filesystem-and-files/06-file-stat-and-tree.md`
-- [ ] `02-filesystem-and-files/07-wildcards-and-brace-expansion.md`
-- [ ] `02-filesystem-and-files/08-hard-links.md`
-- [ ] `02-filesystem-and-files/09-symbolic-links.md`
-- [ ] `02-filesystem-and-files/10-inodes-and-how-files-are-stored.md`
-- [ ] `02-filesystem-and-files/11-find-and-locate.md`
-- [ ] `02-filesystem-and-files/12-which-whereis-and-type.md`
-- [ ] `02-filesystem-and-files/labs/lab-01-build-a-directory-tree.md`
-- [ ] `02-filesystem-and-files/labs/lab-02-globbing-drill.md`
-- [ ] `02-filesystem-and-files/labs/lab-03-links-and-inodes.md`
-- [ ] `02-filesystem-and-files/labs/lab-04-find-hunt.md`
-- [ ] `02-filesystem-and-files/exercises.md`
-- [ ] `02-filesystem-and-files/solutions.md`
-- [ ] `02-filesystem-and-files/quiz.md`
-- [ ] `02-filesystem-and-files/cheatsheet.md`
+- [x] `02-filesystem-and-files/README.md`
+- [x] `02-filesystem-and-files/01-the-filesystem-hierarchy-standard.md`
+- [x] `02-filesystem-and-files/02-top-level-directories-tour.md`
+- [x] `02-filesystem-and-files/03-absolute-and-relative-paths.md`
+- [x] `02-filesystem-and-files/04-ls-cd-pwd.md`
+- [x] `02-filesystem-and-files/05-mkdir-touch-cp-mv-rm.md`
+- [x] `02-filesystem-and-files/06-file-stat-and-tree.md`
+- [x] `02-filesystem-and-files/07-wildcards-and-brace-expansion.md`
+- [x] `02-filesystem-and-files/08-hard-links.md`
+- [x] `02-filesystem-and-files/09-symbolic-links.md`
+- [x] `02-filesystem-and-files/10-inodes-and-how-files-are-stored.md`
+- [x] `02-filesystem-and-files/11-find-and-locate.md`
+- [x] `02-filesystem-and-files/12-which-whereis-and-type.md`
+- [x] `02-filesystem-and-files/labs/lab-01-build-a-directory-tree.md`
+- [x] `02-filesystem-and-files/labs/lab-02-globbing-drill.md`
+- [x] `02-filesystem-and-files/labs/lab-03-links-and-inodes.md`
+- [x] `02-filesystem-and-files/labs/lab-04-find-hunt.md`
+- [x] `02-filesystem-and-files/exercises.md`
+- [x] `02-filesystem-and-files/solutions.md`
+- [x] `02-filesystem-and-files/quiz.md`
+- [x] `02-filesystem-and-files/cheatsheet.md`
 - [ ] `scripts/captures/02-filesystem-and-files.tape` and captures under `assets/captures/02-filesystem-and-files/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

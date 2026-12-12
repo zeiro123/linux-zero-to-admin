@@ -57,3 +57,7 @@ Commands and outputs used in the published lessons were produced in these enviro
 | mermaid-cli (minlag/mermaid-cli image) | 8 of 8 diagrams rendered | lesson diagrams |
 
 Three vendor checksum lines from <https://releases.ubuntu.com/26.04/SHA256SUMS> are quoted verbatim in lesson 00.04 as an example of the published file format.
+
+## Anonymisation of captures
+
+Usernames and hostnames in captured output are replaced with generic values such as `student` and `ubu-lab` before a capture is pasted into a lesson. Sizes, inode numbers, timestamps, modes and group names are left exactly as captured. The replacement changes no field that a lesson explains, and every capture remains a real run with only identifying strings substituted.

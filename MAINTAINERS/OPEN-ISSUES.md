@@ -1,0 +1,41 @@
+# Open issues
+
+Honest list of what is unverified, untested or missing. Nothing here is a defect that has been hidden; each item says what is needed to close it.
+
+## Unverified facts
+
+| # | Item | Why it matters | What would close it |
+|---|---|---|---|
+| 1 | RHCSA EX200 exam duration and price | The certification map in `resources/certification-map.md` will quote them | Read them on the official Red Hat exam page and record the date in `SOURCE-LOG.md` |
+| 2 | CompTIA Linux+ XK0-006 domain names and weights | The certification map should show which domains the course covers | Read the official V8 objectives document, record the date, then map domains to modules |
+| 3 | LFCS exam price | Same | Read the official Linux Foundation page |
+| 3 | GitHub Actions versions pinned by major tag | A breaking major release would fail CI quietly | The first CI run on the repository confirms each action resolves; pin to a commit SHA afterwards if strict reproducibility is wanted |
+
+## Not yet written
+
+| # | Item | State |
+|---|---|---|
+| 4 | Modules 01 to 16 | Planned in `CURRICULUM.md`, tracked as unchecked items in `PROGRESS.md` |
+| 5 | `MAINTAINERS/COVERAGE.md` | Framework only; filled during Phase 5 against the brief's sections 5 and 6 |
+| 6 | `schedule/`, `cheatsheets/`, `reference/`, `resources/` | Phase 4; folders exist with `.gitkeep` |
+| 7 | Projects 01 to 12 | Phase 4 |
+
+## Unverified behaviour in published lessons
+
+| # | Lesson | What was not tested | Why |
+|---|---|---|---|
+| 8 | 00.03 to 00.06 | Graphical installer screens | The authoring environment has no desktop; steps are written from the installer's documented flow and listed in `MISSING-SCREENSHOTS.md` for capture |
+| 9 | 00.09 | Creating a cloud instance | Requires a cloud account and a billing relationship; the lesson gives the procedure and the cost controls, and is explicitly marked as untested end to end |
+
+## Resolved
+
+| # | Item | Resolution | Date |
+|---|---|---|---|
+| R1 | Base container image tags for the lab environment | `ubuntu:26.04` resolved to Ubuntu 26.04.1 LTS, `rockylinux/rockylinux:10` to Rocky Linux 10.3 (Red Quartz), and `kalilinux/kali-rolling` to Kali 2026.4; all three ran and identified themselves inside the container | 2026-12-12 |
+| R2 | Mermaid diagrams unverified | All eight diagrams in module 00 rendered to SVG with mermaid-cli in a container | 2026-12-12 |
+| R3 | Shell scripts unlinted | ShellCheck reports no findings at warning level or above across `scripts/` | 2026-12-12 |
+| R5 | CI workflows unproven | All eight workflows pass on the module branch: structure, markdown, links, shellcheck, mermaid, no-emoji, secrets, placeholders | 2026-12-12 |
+
+## Environment findings worth knowing
+
+Lesson 00.04 documents a real difference between checksum implementations: GNU coreutils 9.4 returns exit status 1 when `sha256sum -c` reports `FAILED`, while the uutils implementation shipped as `/usr/bin/sha256sum` on Ubuntu 26.04.1 in this lab returned 0. A script that trusts only the exit status would treat a tampered file as verified. Both behaviours were observed on real systems and are quoted in the lesson. Other distributions should be checked before relying on the exit status anywhere in their own automation.

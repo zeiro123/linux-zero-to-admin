@@ -1,0 +1,16 @@
+# RHEL-family command lab. The tag tracks the course baseline.
+FROM rockylinux/rockylinux:10
+
+RUN dnf -y install \
+      bash coreutils findutils grep sed gawk procps-ng psmisc less vim-minimal nano \
+      iproute iputils bind-utils curl wget ca-certificates openssh-clients \
+      rsync tar gzip xz file tree sudo man-db man-pages \
+      systemd dbus \
+      python3 shellcheck \
+ && dnf clean all
+
+RUN useradd -m -s /bin/bash student && echo 'student ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/student
+
+WORKDIR /work
+USER student
+CMD ["sleep", "infinity"]

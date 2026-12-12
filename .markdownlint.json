@@ -1,0 +1,27 @@
+{
+  "default": true,
+  "ignores": [
+    ".build/**",
+    "node_modules/**"
+  ],
+  "MD013": false,
+  "MD025": {
+    "front_matter_title": ""
+  },
+  "MD033": false,
+  "MD036": false,
+  "MD041": false,
+  "MD010": {
+    "code_blocks": false
+  },
+  "MD046": {
+    "style": "fenced"
+  },
+  "MD048": {
+    "style": "backtick"
+  },
+  "MD024": {
+    "siblings_only": true
+  },
+  "MD029": false
+}

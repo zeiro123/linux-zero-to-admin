@@ -1,0 +1,16 @@
+name: placeholders
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  placeholders:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reject unfinished-work markers
+        run: bash scripts/check-placeholders.sh

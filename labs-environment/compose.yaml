@@ -1,0 +1,50 @@
+# Command-practice containers. Start with:
+#   docker compose up -d debian
+#   docker compose exec debian bash
+# The kali service is optional and isolated; it is for labs that need security tools.
+services:
+  debian:
+    build:
+      context: ./images
+      dockerfile: Dockerfile.debian
+    image: lzta/debian-lab:26.04
+    container_name: lzta-debian
+    hostname: debian-lab
+    init: true
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./work:/work
+    networks:
+      - labnet
+
+  rhel:
+    build:
+      context: ./images
+      dockerfile: Dockerfile.rhel
+    image: lzta/rhel-lab:10
+    container_name: lzta-rhel
+    hostname: rhel-lab
+    init: true
+    tty: true
+    stdin_open: true
+    volumes:
+      - ./work:/work
+    networks:
+      - labnet
+
+  kali:
+    image: kalilinux/kali-rolling
+    container_name: lzta-kali
+    hostname: kali-lab
+    profiles: ["security"]
+    init: true
+    tty: true
+    stdin_open: true
+    networks:
+      - labnet
+
+networks:
+  labnet:
+    driver: bridge
+    internal: true

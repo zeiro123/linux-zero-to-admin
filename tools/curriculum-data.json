@@ -1,0 +1,2983 @@
+{
+ "modules": [
+  {
+   "n": "00",
+   "folder": "00-getting-started",
+   "title": "Getting started",
+   "purpose": "Set up a safe, disposable lab. Nothing here teaches Linux itself; it makes every later module possible.",
+   "prereq": "None",
+   "lessons": [
+    [
+     "01-how-to-use-this-repository",
+     "How to use this repository",
+     [
+      "reading order",
+      "module anatomy",
+      "lessons, labs, exercises and solutions",
+      "how to record progress",
+      "study rhythm"
+     ]
+    ],
+    [
+     "02-what-a-lab-is-and-why-you-need-one",
+     "What a lab is and why you need one",
+     [
+      "disposable versus production",
+      "blast radius",
+      "snapshots",
+      "what a virtual machine is"
+     ]
+    ],
+    [
+     "03-installing-virtualbox",
+     "Installing VirtualBox",
+     [
+      "host requirements",
+      "installer verification",
+      "extension pack licence",
+      "host-only networks",
+      "shared folders"
+     ]
+    ],
+    [
+     "04-installing-ubuntu-server",
+     "Installing Ubuntu Server 26.04 LTS",
+     [
+      "ISO and checksum",
+      "installer walkthrough",
+      "partitioning choices",
+      "user and SSH setup",
+      "first boot"
+     ]
+    ],
+    [
+     "05-installing-rocky-linux",
+     "Installing Rocky Linux 10",
+     [
+      "ISO and checksum",
+      "installer",
+      "a subscription-free RHEL-compatible lab",
+      "SELinux and firewalld defaults"
+     ]
+    ],
+    [
+     "06-installing-kali-linux",
+     "Installing Kali Linux",
+     [
+      "when Kali is appropriate",
+      "installer",
+      "default account policy",
+      "isolation",
+      "snapshot before every exercise"
+     ]
+    ],
+    [
+     "07-wsl-as-a-quick-lab",
+     "WSL as a quick lab",
+     [
+      "WSL2 architecture",
+      "installing a distribution",
+      "systemd support",
+      "Windows and Linux filesystem boundaries",
+      "when WSL is the wrong tool"
+     ]
+    ],
+    [
+     "08-containers-as-a-lab",
+     "Containers as a throwaway lab",
+     [
+      "container versus virtual machine",
+      "docker run basics",
+      "bind mounts",
+      "what a container cannot model"
+     ]
+    ],
+    [
+     "09-cloud-instances-and-cost-safety",
+     "Cloud instances and cost safety",
+     [
+      "free tiers and their limits",
+      "creating an instance",
+      "security groups",
+      "billing alerts",
+      "destroying resources",
+      "key pairs"
+     ]
+    ],
+    [
+     "10-snapshots-clones-and-lab-recovery",
+     "Snapshots, clones and lab recovery",
+     [
+      "snapshot versus clone",
+      "naming",
+      "rollback",
+      "exporting appliances",
+      "rebuilding a lab quickly"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-install-your-first-vm",
+     "Lab 01: Install your first virtual machine"
+    ],
+    [
+     "lab-02-build-the-distribution-pair",
+     "Lab 02: Build the Debian and RHEL-family pair"
+    ],
+    [
+     "lab-03-snapshot-and-rollback-drill",
+     "Lab 03: Snapshot and rollback drill"
+    ]
+   ],
+   "projects": "Feeds every project."
+  },
+  {
+   "n": "01",
+   "folder": "01-linux-foundations",
+   "title": "Linux foundations",
+   "purpose": "Explain what Linux is, where it came from, what a distribution contains and how to talk to a shell. The vocabulary module.",
+   "prereq": "Module 00",
+   "lessons": [
+    [
+     "01-what-an-operating-system-does",
+     "What an operating system does",
+     [
+      "hardware abstraction",
+      "scheduling",
+      "memory",
+      "filesystems",
+      "drivers",
+      "users and protection",
+      "the kernel boundary"
+     ]
+    ],
+    [
+     "02-unix-gnu-and-linux-history",
+     "Unix, GNU and Linux history",
+     [
+      "AT&T Unix",
+      "BSD",
+      "GNU and the free software definition",
+      "the Linux kernel",
+      "the GNU/Linux naming debate",
+      "timeline"
+     ]
+    ],
+    [
+     "03-kernel-versus-distribution",
+     "Kernel versus distribution",
+     [
+      "monolithic kernel",
+      "modules",
+      "what a distribution adds",
+      "package management",
+      "release engineering",
+      "long-term support"
+     ]
+    ],
+    [
+     "04-distribution-families-and-release-models",
+     "Distribution families and release models",
+     [
+      "Debian and Ubuntu",
+      "RHEL, Fedora, Rocky, Alma",
+      "SUSE",
+      "Arch",
+      "rolling versus fixed release",
+      "support lifecycles",
+      "choosing"
+     ]
+    ],
+    [
+     "05-open-source-licences",
+     "Open-source licences",
+     [
+      "copyright and licensing",
+      "GPLv2 and GPLv3",
+      "MIT and BSD",
+      "Apache 2.0",
+      "copyleft versus permissive",
+      "reuse and redistribution"
+     ]
+    ],
+    [
+     "06-terminal-console-tty-and-shell",
+     "Terminal, console, TTY and shell",
+     [
+      "the physical console",
+      "virtual terminals",
+      "pseudo-terminals",
+      "terminal emulators",
+      "the shell as a program"
+     ]
+    ],
+    [
+     "07-bash-zsh-and-sh",
+     "bash, zsh and sh",
+     [
+      "POSIX shell",
+      "bash as the default",
+      "zsh features",
+      "writing portable scripts",
+      "identifying the current shell"
+     ]
+    ],
+    [
+     "08-the-prompt-and-command-syntax",
+     "The prompt and command syntax",
+     [
+      "what the prompt shows",
+      "command, options, arguments",
+      "short and long options",
+      "combined options",
+      "quoting at a glance"
+     ]
+    ],
+    [
+     "09-getting-help-man-info-apropos",
+     "Getting help with man, info and apropos",
+     [
+      "man page sections",
+      "reading a page efficiently",
+      "info and texinfo",
+      "apropos and whatis",
+      "/usr/share/doc",
+      "--help"
+     ]
+    ],
+    [
+     "10-tab-completion-history-shortcuts",
+     "Tab completion, history and shortcuts",
+     [
+      "completion of commands, paths and variables",
+      "history expansion",
+      "Ctrl-R",
+      "readline keys",
+      "accessibility notes"
+     ]
+    ],
+    [
+     "11-text-encoding-and-locale",
+     "Text encoding, locale and time zone",
+     [
+      "ASCII and UTF-8",
+      "locale variables",
+      "number and date formats",
+      "timedatectl and localectl basics"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-identify-your-system",
+     "Lab 01: Identify exactly what system you are on"
+    ],
+    [
+     "lab-02-shell-exploration",
+     "Lab 02: Explore the shell without changing anything"
+    ],
+    [
+     "lab-03-man-page-workout",
+     "Lab 03: Answer five questions using only man pages"
+    ]
+   ],
+   "projects": "Contributes to project 01."
+  },
+  {
+   "n": "02",
+   "folder": "02-filesystem-and-files",
+   "title": "Filesystem and files",
+   "purpose": "Navigate and manipulate the filesystem with confidence, and understand how files are stored on disk.",
+   "prereq": "Module 01",
+   "lessons": [
+    [
+     "01-the-filesystem-hierarchy-standard",
+     "The Filesystem Hierarchy Standard",
+     [
+      "why a standard exists",
+      "/bin and /sbin",
+      "the /usr merge",
+      "what belongs where",
+      "FHS version history"
+     ]
+    ],
+    [
+     "02-top-level-directories-tour",
+     "A tour of every top-level directory",
+     [
+      "/etc, /var, /usr, /home, /root, /tmp, /opt, /srv, /proc, /sys, /dev, /run, /boot, /media, /mnt"
+     ]
+    ],
+    [
+     "03-absolute-and-relative-paths",
+     "Absolute and relative paths",
+     [
+      "the root of the tree",
+      "separators",
+      ". and ..",
+      "building paths",
+      "why scripts use absolute paths"
+     ]
+    ],
+    [
+     "04-ls-cd-pwd",
+     "ls, cd and pwd",
+     [
+      "-l -a -h -t -r -d",
+      "long listing columns",
+      "recursion",
+      "inode display",
+      "navigation"
+     ]
+    ],
+    [
+     "05-mkdir-touch-cp-mv-rm",
+     "mkdir, touch, cp, mv and rm",
+     [
+      "-p",
+      "timestamps",
+      "recursive copy",
+      "preserving attributes",
+      "rename versus move",
+      "safe deletion",
+      "no recycle bin"
+     ]
+    ],
+    [
+     "06-file-stat-and-tree",
+     "file, stat and tree",
+     [
+      "identifying types by content",
+      "stat fields",
+      "atime, mtime, ctime",
+      "tree depth",
+      "when a tree view misleads"
+     ]
+    ],
+    [
+     "07-wildcards-and-brace-expansion",
+     "Wildcards and brace expansion",
+     [
+      "globbing versus regular expressions",
+      "*, ?, []",
+      "classes",
+      "extglob",
+      "brace ranges and lists",
+      "quoting"
+     ]
+    ],
+    [
+     "08-hard-links",
+     "Hard links",
+     [
+      "directory entries",
+      "link counts",
+      "why hard links cannot cross filesystems",
+      "practical uses"
+     ]
+    ],
+    [
+     "09-symbolic-links",
+     "Symbolic links",
+     [
+      "an inode holding a path",
+      "dangling links",
+      "relative versus absolute targets",
+      "ln -s",
+      "following versus refusing"
+     ]
+    ],
+    [
+     "10-inodes-and-how-files-are-stored",
+     "Inodes and how files are stored",
+     [
+      "inode tables",
+      "data blocks",
+      "directories as name-to-inode maps",
+      "df versus du",
+      "running out of inodes"
+     ]
+    ],
+    [
+     "11-find-and-locate",
+     "find and locate",
+     [
+      "-name -type -size -mtime -perm -user -exec",
+      "pruning",
+      "deleting safely",
+      "locate and updatedb"
+     ]
+    ],
+    [
+     "12-which-whereis-and-type",
+     "which, whereis and type",
+     [
+      "PATH resolution",
+      "builtins versus binaries",
+      "hashing",
+      "aliases and functions",
+      "when which lies"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-build-a-directory-tree",
+     "Lab 01: Build and tear down a directory tree"
+    ],
+    [
+     "lab-02-globbing-drill",
+     "Lab 02: Globbing drill with a planted file set"
+    ],
+    [
+     "lab-03-links-and-inodes",
+     "Lab 03: Prove what a hard link and a symlink really are"
+    ],
+    [
+     "lab-04-find-hunt",
+     "Lab 04: Find the planted files"
+    ]
+   ],
+   "projects": "Contributes to projects 01 and 03."
+  },
+  {
+   "n": "03",
+   "folder": "03-text-and-streams",
+   "title": "Text and streams",
+   "purpose": "Treat everything as a stream: read it, filter it, reshape it, send it somewhere useful.",
+   "prereq": "Module 02",
+   "lessons": [
+    [
+     "01-cat-tac-nl-and-less",
+     "cat, tac, nl and less",
+     [
+      "when cat is the wrong tool",
+      "numbering",
+      "paging and searching",
+      "less keys",
+      "binary safety"
+     ]
+    ],
+    [
+     "02-head-tail-and-following-logs",
+     "head, tail and following logs",
+     [
+      "line and byte counts",
+      "tail -f and -F",
+      "rotated logs",
+      "watching a file while it is written"
+     ]
+    ],
+    [
+     "03-echo-printf-and-escaping",
+     "echo, printf and escaping",
+     [
+      "echo portability",
+      "printf formats",
+      "escape sequences",
+      "trailing newlines"
+     ]
+    ],
+    [
+     "04-stdin-stdout-stderr",
+     "Standard input, output and error",
+     [
+      "descriptors 0, 1 and 2",
+      "why errors are separate",
+      "buffering",
+      "the terminal as default destination"
+     ]
+    ],
+    [
+     "05-redirection",
+     "Redirection",
+     [
+      ">, >>, 2>, 2>&1, &>, <, n>&m",
+      "evaluation order",
+      "clobbering",
+      "noclobber",
+      "/dev/null"
+     ]
+    ],
+    [
+     "06-pipes",
+     "Pipes",
+     [
+      "pipeline mechanics",
+      "pipeline exit status",
+      "pipefail",
+      "SIGPIPE",
+      "buffers",
+      "pipelines that hide errors"
+     ]
+    ],
+    [
+     "07-here-documents-and-here-strings",
+     "Here documents and here strings",
+     [
+      "<< EOF",
+      "quoting the delimiter",
+      "expansion rules",
+      "<<- indentation",
+      "<<<",
+      "feeding scripts and SQL"
+     ]
+    ],
+    [
+     "08-tee-and-xargs",
+     "tee and xargs",
+     [
+      "splitting a stream",
+      "-a",
+      "xargs argument handling",
+      "-0 with find -print0",
+      "-n and -P",
+      "why xargs without -0 is dangerous"
+     ]
+    ],
+    [
+     "09-grep-and-basic-regular-expressions",
+     "grep and regular expressions",
+     [
+      "BRE, ERE and PCRE",
+      "-i -v -n -r -c -l",
+      "anchors",
+      "classes",
+      "quantifiers",
+      "word boundaries",
+      "exit codes"
+     ]
+    ],
+    [
+     "10-sed-stream-editing",
+     "sed",
+     [
+      "the s command",
+      "addressing",
+      "in-place editing",
+      "delete and print",
+      "capture groups",
+      "multiple expressions"
+     ]
+    ],
+    [
+     "11-awk-field-processing",
+     "awk",
+     [
+      "records and fields",
+      "-F",
+      "patterns and actions",
+      "NR NF FS OFS",
+      "selecting columns",
+      "arithmetic",
+      "BEGIN and END",
+      "arrays"
+     ]
+    ],
+    [
+     "12-cut-sort-uniq-tr-wc-diff",
+     "cut, sort, uniq, tr, wc and diff",
+     [
+      "delimiters",
+      "sort keys and numeric order",
+      "uniq needs sorted input",
+      "translation",
+      "counting",
+      "unified diff",
+      "comm"
+     ]
+    ],
+    [
+     "13-nano",
+     "nano",
+     [
+      "open and save",
+      "search and replace",
+      "cut and paste",
+      "syntax highlighting",
+      "config",
+      "when nano is right"
+     ]
+    ],
+    [
+     "14-vim",
+     "vim",
+     [
+      "modes",
+      "movement",
+      "operators",
+      "search and replace",
+      "visual mode",
+      "buffers, windows, tabs",
+      "~/.vimrc",
+      "crash recovery"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-log-triage",
+     "Lab 01: Triage a messy log file"
+    ],
+    [
+     "lab-02-text-report",
+     "Lab 02: Build a report with pipes only"
+    ],
+    [
+     "lab-03-sed-awk-rewrite",
+     "Lab 03: Rewrite configuration files with sed and awk"
+    ],
+    [
+     "lab-04-vim-rescue",
+     "Lab 04: Rescue a broken configuration in vim"
+    ]
+   ],
+   "projects": "Contributes to project 04."
+  },
+  {
+   "n": "04",
+   "folder": "04-users-and-groups",
+   "title": "Users and groups",
+   "purpose": "Identity on a Linux system: where accounts live, how passwords are stored, how privilege is delegated, how to audit who can do what.",
+   "prereq": "Module 03",
+   "lessons": [
+    [
+     "01-uid-gid-and-the-identity-model",
+     "UID, GID and the identity model",
+     [
+      "numeric identity",
+      "the name service switch",
+      "system versus regular accounts",
+      "nobody",
+      "id and whoami"
+     ]
+    ],
+    [
+     "02-etc-passwd-field-by-field",
+     "/etc/passwd field by field",
+     [
+      "seven fields",
+      "home directory",
+      "login shell",
+      "why the file is world-readable",
+      "editing hazards"
+     ]
+    ],
+    [
+     "03-etc-shadow-and-password-hashing",
+     "/etc/shadow and password hashing",
+     [
+      "field layout",
+      "hash formats",
+      "salts",
+      "rounds",
+      "locked and empty passwords",
+      "aging fields"
+     ]
+    ],
+    [
+     "04-etc-group-and-etc-gshadow",
+     "/etc/group and /etc/gshadow",
+     [
+      "primary versus supplementary groups",
+      "group passwords",
+      "membership lists"
+     ]
+    ],
+    [
+     "05-etc-skel-login-defs-and-defaults",
+     "/etc/skel, /etc/login.defs and defaults",
+     [
+      "new-user skeleton",
+      "UID ranges",
+      "password policy defaults",
+      "/etc/default/useradd"
+     ]
+    ],
+    [
+     "06-useradd-usermod-userdel-versus-adduser",
+     "useradd, usermod, userdel and adduser",
+     [
+      "low-level versus interactive tools",
+      "creating with groups and shells",
+      "renaming",
+      "deleting with and without home"
+     ]
+    ],
+    [
+     "07-passwd-chage-and-password-ageing",
+     "passwd, chage and password ageing",
+     [
+      "changing passwords",
+      "forcing a change",
+      "expiry warnings",
+      "account expiry",
+      "reading the ageing table"
+     ]
+    ],
+    [
+     "08-sudo-and-sudoers",
+     "sudo and sudoers",
+     [
+      "how sudo authorises",
+      "visudo",
+      "the sudoers grammar",
+      "command restriction",
+      "NOPASSWD risks",
+      "include directories",
+      "logging"
+     ]
+    ],
+    [
+     "09-su-and-switching-identities",
+     "su and switching identities",
+     [
+      "su versus su -",
+      "environment inheritance",
+      "running a single command",
+      "why su needs the target password"
+     ]
+    ],
+    [
+     "10-pam-architecture",
+     "PAM",
+     [
+      "the four management groups",
+      "module stack",
+      "/etc/pam.d",
+      "common modules",
+      "pam_unix",
+      "debugging a login failure"
+     ]
+    ],
+    [
+     "11-account-auditing-and-last-logon",
+     "Account auditing and last logon",
+     [
+      "last, lastlog, who, w",
+      "failed attempts",
+      "spotting unused and shared accounts",
+      "a repeatable audit checklist"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-onboard-a-user",
+     "Lab 01: Onboard a user properly"
+    ],
+    [
+     "lab-02-delegate-with-sudo",
+     "Lab 02: Delegate one task with sudo"
+    ],
+    [
+     "lab-03-audit-the-accounts",
+     "Lab 03: Audit the account database"
+    ]
+   ],
+   "projects": "Contributes to project 02."
+  },
+  {
+   "n": "05",
+   "folder": "05-permissions",
+   "title": "Permissions",
+   "purpose": "Control who can read, write and execute what, for files, directories, shared areas and privileged programs.",
+   "prereq": "Module 04",
+   "lessons": [
+    [
+     "01-rwx-on-files",
+     "rwx on files",
+     [
+      "what read, write and execute mean on a regular file",
+      "executing a text file",
+      "why write implies truncation"
+     ]
+    ],
+    [
+     "02-rwx-on-directories",
+     "rwx on directories",
+     [
+      "read lists names, write creates entries, execute traverses",
+      "the surprising combinations"
+     ]
+    ],
+    [
+     "03-symbolic-and-numeric-modes",
+     "Symbolic and numeric modes",
+     [
+      "ugo and rwx notation",
+      "octal arithmetic",
+      "who is affected",
+      "recursive application"
+     ]
+    ],
+    [
+     "04-chmod-chown-chgrp",
+     "chmod, chown and chgrp",
+     [
+      "changing modes",
+      "changing owner",
+      "changing group",
+      "-R hazards",
+      "symbolic link behaviour"
+     ]
+    ],
+    [
+     "05-umask-and-default-permissions",
+     "umask and default permissions",
+     [
+      "base 666 and 777",
+      "how umask subtracts",
+      "reading umask output",
+      "setting it per user and per service"
+     ]
+    ],
+    [
+     "06-suid",
+     "SUID",
+     [
+      "the set-user-ID bit",
+      "how a privileged program works",
+      "why SUID scripts are ignored",
+      "auditing SUID binaries"
+     ]
+    ],
+    [
+     "07-sgid-and-directory-inheritance",
+     "SGID",
+     [
+      "set-group-ID on files and on directories",
+      "shared group directories",
+      "inheritance of group ownership"
+     ]
+    ],
+    [
+     "08-sticky-bit-and-shared-directories",
+     "The sticky bit",
+     [
+      "/tmp semantics",
+      "why deletion needs directory write permission",
+      "combining sticky with SGID"
+     ]
+    ],
+    [
+     "09-access-control-lists",
+     "Access control lists",
+     [
+      "getfacl and setfacl",
+      "named users and groups",
+      "default ACLs",
+      "the mask",
+      "interaction with the mode bits"
+     ]
+    ],
+    [
+     "10-file-attributes-and-capabilities",
+     "File attributes and capabilities",
+     [
+      "chattr and lsattr",
+      "immutable files",
+      "capabilities with getcap and setcap",
+      "why capabilities beat SUID"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-shared-team-directory",
+     "Lab 01: Build a shared team directory"
+    ],
+    [
+     "lab-02-break-and-fix-permissions",
+     "Lab 02: Break permissions and repair them"
+    ],
+    [
+     "lab-03-capabilities-in-practice",
+     "Lab 03: Grant one privilege with capabilities"
+    ]
+   ],
+   "projects": "Contributes to projects 02 and 05."
+  },
+  {
+   "n": "06",
+   "folder": "06-processes-and-boot",
+   "title": "Processes and boot",
+   "purpose": "Follow a system from firmware to login prompt, then see and control everything running on it.",
+   "prereq": "Module 05",
+   "lessons": [
+    [
+     "01-firmware-uefi-and-post",
+     "Firmware, UEFI and POST",
+     [
+      "BIOS legacy versus UEFI",
+      "the EFI system partition",
+      "secure boot",
+      "boot order",
+      "firmware settings worth knowing"
+     ]
+    ],
+    [
+     "02-bootloader-and-grub",
+     "The bootloader and GRUB",
+     [
+      "GRUB2 stages",
+      "grub.cfg versus /etc/default/grub",
+      "regenerating configuration",
+      "editing at boot",
+      "kernel command line"
+     ]
+    ],
+    [
+     "03-kernel-and-initramfs",
+     "The kernel and initramfs",
+     [
+      "decompression",
+      "hardware probing",
+      "early userspace",
+      "why a missing driver breaks boot",
+      "rebuilding initramfs"
+     ]
+    ],
+    [
+     "04-systemd-as-pid-1",
+     "systemd as PID 1",
+     [
+      "what an init system does",
+      "units and dependencies",
+      "parallel start",
+      "sockets and activation",
+      "the systemd criticism"
+     ]
+    ],
+    [
+     "05-processes-threads-states",
+     "Processes, threads and states",
+     [
+      "PID and PPID",
+      "file descriptor tables",
+      "running, sleeping, zombie, stopped",
+      "orphan adoption",
+      "/proc/<pid>"
+     ]
+    ],
+    [
+     "06-ps-top-htop",
+     "ps, top and htop",
+     [
+      "ps aux and -ef columns",
+      "sorting",
+      "top keys",
+      "htop tree view",
+      "load average interpretation",
+      "per-thread views"
+     ]
+    ],
+    [
+     "07-signals-and-kill",
+     "Signals and kill",
+     [
+      "common signals",
+      "SIGTERM versus SIGKILL",
+      "blocking and catching",
+      "kill, pkill, killall",
+      "finding what to signal"
+     ]
+    ],
+    [
+     "08-jobs-and-terminal-control",
+     "Jobs and terminal control",
+     [
+      "foreground and background",
+      "&",
+      "jobs, fg, bg",
+      "nohup",
+      "SIGHUP",
+      "disown",
+      "why a closed terminal kills work"
+     ]
+    ],
+    [
+     "09-nice-and-renice",
+     "nice and renice",
+     [
+      "priority values",
+      "who may raise priority",
+      "nice levels in practice",
+      "ionice",
+      "cgroups as the modern answer"
+     ]
+    ],
+    [
+     "10-systemd-units-and-targets",
+     "systemd units and targets",
+     [
+      "unit types",
+      "enable versus start",
+      "targets as runlevels",
+      "dependencies",
+      "drop-in overrides with systemctl edit"
+     ]
+    ],
+    [
+     "11-writing-a-systemd-service",
+     "Writing a systemd service",
+     [
+      "unit file sections",
+      "ExecStart",
+      "Restart",
+      "User",
+      "EnvironmentFile",
+      "hardening directives",
+      "testing and enabling"
+     ]
+    ],
+    [
+     "12-systemd-timers",
+     "systemd timers",
+     [
+      "timer versus cron",
+      "OnCalendar syntax",
+      "Persistent",
+      "testing with systemctl list-timers",
+      "transient timers"
+     ]
+    ],
+    [
+     "13-journalctl",
+     "journalctl",
+     [
+      "reading and filtering",
+      "-u, -b, --since, -p",
+      "persistent journals",
+      "vacuuming",
+      "exporting",
+      "JSON output"
+     ]
+    ],
+    [
+     "14-rsyslog-and-logrotate",
+     "rsyslog and logrotate",
+     [
+      "facilities and priorities",
+      "rules and templates",
+      "remote logging basics",
+      "rotation policy",
+      "copytruncate hazards"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-map-the-boot",
+     "Lab 01: Map the boot process on your own system"
+    ],
+    [
+     "lab-02-write-a-service",
+     "Lab 02: Write and harden a systemd service"
+    ],
+    [
+     "lab-03-signal-workshop",
+     "Lab 03: Signal workshop"
+    ],
+    [
+     "lab-04-recover-a-failed-service",
+     "Lab 04: Diagnose a service that will not start"
+    ]
+   ],
+   "projects": "Contributes to projects 03, 09 and 12."
+  },
+  {
+   "n": "07",
+   "folder": "07-packages-and-software",
+   "title": "Packages and software",
+   "purpose": "Install, verify, update and remove software on both distribution families, and understand where the software came from.",
+   "prereq": "Module 06",
+   "lessons": [
+    [
+     "01-package-management-concepts",
+     "Package management concepts",
+     [
+      "packages, metadata, dependencies",
+      "repositories",
+      "the local database",
+      "why mixing sources breaks systems"
+     ]
+    ],
+    [
+     "02-apt-and-dpkg",
+     "apt and dpkg",
+     [
+      "update versus upgrade",
+      "install and remove",
+      "purge",
+      "holds",
+      "dpkg -l, -L, -S",
+      "fixing broken dependencies",
+      "apt policy"
+     ]
+    ],
+    [
+     "03-dnf-and-rpm",
+     "dnf and rpm",
+     [
+      "install, remove, update",
+      "history and rollback",
+      "module streams",
+      "rpm -qa, -qf, -ql",
+      "verifying package integrity"
+     ]
+    ],
+    [
+     "04-repositories-and-signing-keys",
+     "Repositories and signing keys",
+     [
+      "repository definitions",
+      "GPG keys",
+      "apt sources format",
+      "dnf repo files",
+      "pinning and priorities",
+      "disabling a repository"
+     ]
+    ],
+    [
+     "05-snap-and-flatpak",
+     "snap and flatpak",
+     [
+      "sandboxed packaging",
+      "channels and remotes",
+      "permissions",
+      "disk cost",
+      "when a distribution package is a better choice"
+     ]
+    ],
+    [
+     "06-building-from-source",
+     "Building from source",
+     [
+      "tarballs",
+      "configure, make, make install",
+      "dependencies",
+      "install prefixes",
+      "why unmanaged installs become invisible"
+     ]
+    ],
+    [
+     "07-building-deb-and-rpm-packages",
+     "Building deb and rpm packages",
+     [
+      "package anatomy",
+      "control files and spec files",
+      "building with dpkg-buildpackage and rpmbuild",
+      "signing",
+      "a local repository"
+     ]
+    ],
+    [
+     "08-patching-and-update-strategy",
+     "Patching and update strategy",
+     [
+      "security versus feature updates",
+      "staged rollout",
+      "maintenance windows",
+      "reboot requirements",
+      "live patching",
+      "rollback plans"
+     ]
+    ],
+    [
+     "09-third-party-repositories-and-supply-chain",
+     "Third-party repositories and supply chain",
+     [
+      "trust boundaries",
+      "typosquatting",
+      "pinned keys",
+      "reviewing install scripts",
+      "SBOM and provenance awareness"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-install-and-verify",
+     "Lab 01: Install, verify and remove a package"
+    ],
+    [
+     "lab-02-add-a-third-party-repository",
+     "Lab 02: Add a repository and its key safely"
+    ],
+    [
+     "lab-03-build-a-package",
+     "Lab 03: Build a small package"
+    ]
+   ],
+   "projects": "Contributes to projects 09 and 12."
+  },
+  {
+   "n": "08",
+   "folder": "08-storage",
+   "title": "Storage",
+   "purpose": "Turn raw block devices into reliable, persistent, encrypted storage, and know how to find out what is on a disk.",
+   "prereq": "Module 06",
+   "lessons": [
+    [
+     "01-block-devices-and-device-names",
+     "Block devices and device names",
+     [
+      "/dev/sda and NVMe naming",
+      "partitions versus whole disks",
+      "lsblk",
+      "udev",
+      "why device names move"
+     ]
+    ],
+    [
+     "02-partitions-mbr-and-gpt",
+     "Partitions, MBR and GPT",
+     [
+      "partition tables",
+      "primary and extended",
+      "GPT headers and backup",
+      "alignment",
+      "parted and fdisk"
+     ]
+    ],
+    [
+     "03-filesystems-ext4-xfs-btrfs",
+     "ext4, XFS and Btrfs",
+     [
+      "journaling",
+      "allocation",
+      "ext4 features",
+      "XFS growth only",
+      "Btrfs subvolumes and snapshots",
+      "choosing"
+     ]
+    ],
+    [
+     "04-mkfs-and-mount",
+     "mkfs and mount",
+     [
+      "formatting",
+      "mount options",
+      "ro, noexec, nosuid",
+      "bind mounts",
+      "finding what is mounted with findmnt"
+     ]
+    ],
+    [
+     "05-etc-fstab-and-persistent-mounts",
+     "/etc/fstab and persistent mounts",
+     [
+      "field by field",
+      "UUID and LABEL",
+      "dump and pass columns",
+      "systemd mount units",
+      "testing with mount -a",
+      "boot hangs"
+     ]
+    ],
+    [
+     "06-swap",
+     "Swap",
+     [
+      "swap partitions and files",
+      "swappiness",
+      "sizing",
+      "hibernation",
+      "zram",
+      "monitoring swap use"
+     ]
+    ],
+    [
+     "07-lvm",
+     "LVM",
+     [
+      "physical volumes, volume groups, logical volumes",
+      "pvcreate to lvcreate",
+      "resizing",
+      "snapshots",
+      "thin provisioning"
+     ]
+    ],
+    [
+     "08-raid",
+     "RAID",
+     [
+      "levels 0, 1, 5, 6, 10",
+      "parity",
+      "rebuilds",
+      "mdadm",
+      "monitoring",
+      "why RAID is not a backup"
+     ]
+    ],
+    [
+     "09-luks-encryption",
+     "LUKS encryption",
+     [
+      "LUKS2 headers",
+      "cryptsetup",
+      "unlocking at boot",
+      "key files",
+      "TPM and FIDO options",
+      "backup of headers"
+     ]
+    ],
+    [
+     "10-nfs",
+     "NFS",
+     [
+      "exports and mount options",
+      "versions",
+      "root squash",
+      "firewalls",
+      "troubleshooting hangs",
+      "security limitations"
+     ]
+    ],
+    [
+     "11-samba",
+     "Samba",
+     [
+      "SMB shares",
+      "smb.conf sections",
+      "users and passwords",
+      "permissions interaction",
+      "Windows interoperability"
+     ]
+    ],
+    [
+     "12-iscsi",
+     "iSCSI",
+     [
+      "targets and initiators",
+      "discovery and login",
+      "multipath basics",
+      "CHAP",
+      "when block-level sharing is appropriate"
+     ]
+    ],
+    [
+     "13-quotas",
+     "Disk quotas",
+     [
+      "user and group quotas",
+      "enabling on ext4 and XFS",
+      "soft and hard limits",
+      "reporting",
+      "quotas on XFS versus ext4"
+     ]
+    ],
+    [
+     "14-san-nas-and-storage-networks",
+     "SAN, NAS and storage networks",
+     [
+      "block versus file",
+      "Fibre Channel and iSCSI",
+      "NAS appliances",
+      "capacity and performance trade-offs"
+     ]
+    ],
+    [
+     "15-disk-troubleshooting",
+     "Disk troubleshooting",
+     [
+      "full disks",
+      "inode exhaustion",
+      "read-only remounts",
+      "SMART",
+      "dmesg errors",
+      "lost+found",
+      "fsck on a live system"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-partition-and-format",
+     "Lab 01: Partition, format and mount a new disk"
+    ],
+    [
+     "lab-02-lvm-grow-and-shrink",
+     "Lab 02: Build LVM and grow a filesystem online"
+    ],
+    [
+     "lab-03-raid-rebuild",
+     "Lab 03: Watch a RAID array rebuild"
+    ],
+    [
+     "lab-04-encrypt-a-volume",
+     "Lab 04: Encrypt a volume with LUKS"
+    ],
+    [
+     "lab-05-share-with-nfs",
+     "Lab 05: Share a directory with NFS"
+    ]
+   ],
+   "projects": "Contributes to project 08."
+  },
+  {
+   "n": "09",
+   "folder": "09-networking",
+   "title": "Networking",
+   "purpose": "From cable to packet to application: address a host, route its traffic, resolve names and prove where a connection fails.",
+   "prereq": "Modules 02 and 06",
+   "lessons": [
+    [
+     "01-osi-and-tcp-ip-models",
+     "The OSI and TCP/IP models",
+     [
+      "layer purposes",
+      "encapsulation",
+      "where each tool lives",
+      "why the models still matter"
+     ]
+    ],
+    [
+     "02-mac-addresses-and-ethernet",
+     "MAC addresses and Ethernet",
+     [
+      "frames",
+      "local delivery",
+      "broadcast domains",
+      "ARP and neighbour discovery",
+      "switching"
+     ]
+    ],
+    [
+     "03-ipv4-addressing",
+     "IPv4 addressing",
+     [
+      "address structure",
+      "classes and their legacy",
+      "private ranges",
+      "loopback",
+      "broadcast",
+      "special addresses"
+     ]
+    ],
+    [
+     "04-cidr-and-subnetting-worked-examples",
+     "CIDR and subnetting with worked examples",
+     [
+      "prefix length",
+      "network and host parts",
+      "subnet masks",
+      "calculating ranges",
+      "ten worked examples on paper and with ipcalc"
+     ]
+    ],
+    [
+     "05-ipv6-addressing",
+     "IPv6 addressing",
+     [
+      "128 bits",
+      "notation and compression",
+      "prefix delegation",
+      "link-local",
+      "SLAAC",
+      "neighbour discovery",
+      "dual stack"
+     ]
+    ],
+    [
+     "06-arp-icmp-tcp-udp",
+     "ARP, ICMP, TCP and UDP",
+     [
+      "resolution",
+      "three-way handshake",
+      "sequence numbers",
+      "connection states",
+      "UDP trade-offs",
+      "ICMP types"
+     ]
+    ],
+    [
+     "07-ports-and-services",
+     "Ports and services",
+     [
+      "well-known ports",
+      "ephemeral ports",
+      "listening versus established",
+      "/etc/services",
+      "socket pairs"
+     ]
+    ],
+    [
+     "08-routing-and-nat",
+     "Routing and NAT",
+     [
+      "routing tables",
+      "default gateway",
+      "longest prefix match",
+      "source routing",
+      "masquerading",
+      "DNAT and port forwarding"
+     ]
+    ],
+    [
+     "09-dns-concepts",
+     "DNS concepts",
+     [
+      "hierarchy",
+      "resolvers and authorities",
+      "record types",
+      "caching and TTL",
+      "recursion",
+      "common failure modes"
+     ]
+    ],
+    [
+     "10-dhcp-concepts",
+     "DHCP concepts",
+     [
+      "DORA",
+      "leases",
+      "options",
+      "relay agents",
+      "reservations",
+      "static versus dynamic"
+     ]
+    ],
+    [
+     "11-hosts-resolv-conf-and-nsswitch",
+     "/etc/hosts, /etc/resolv.conf and nsswitch",
+     [
+      "resolution order",
+      "search domains",
+      "systemd-resolved stub",
+      "editing safely",
+      "debugging with getent"
+     ]
+    ],
+    [
+     "12-ip-and-ss",
+     "ip and ss",
+     [
+      "address, link, route objects",
+      "ss filters and states",
+      "replacing ifconfig and netstat",
+      "persistent configuration boundaries"
+     ]
+    ],
+    [
+     "13-ping-traceroute-mtr-dig-curl",
+     "ping, traceroute, mtr, dig and curl",
+     [
+      "what each proves",
+      "reading output",
+      "MTU issues",
+      "DNS timing",
+      "HTTP status codes",
+      "timing versus reachability"
+     ]
+    ],
+    [
+     "14-tcpdump",
+     "tcpdump",
+     [
+      "capture filters",
+      "BPF syntax",
+      "reading headers",
+      "writing pcap",
+      "permissions",
+      "privacy and legal care"
+     ]
+    ],
+    [
+     "15-nmcli-networkmanager",
+     "nmcli and NetworkManager",
+     [
+      "connection profiles",
+      "static addressing",
+      "DNS settings",
+      "bonding and bridges",
+      "troubleshooting with nmcli device show"
+     ]
+    ],
+    [
+     "16-netplan-systemd-networkd",
+     "netplan and systemd-networkd",
+     [
+      "YAML structure",
+      "renderers",
+      "applying configuration",
+      "server versus desktop",
+      "migrating from interfaces file"
+     ]
+    ],
+    [
+     "17-bonding-vlans-and-bridges",
+     "Bonding, VLANs and bridges",
+     [
+      "link aggregation modes",
+      "VLAN tagging",
+      "Linux bridges",
+      "virtualisation use",
+      "failure testing"
+     ]
+    ],
+    [
+     "18-network-troubleshooting-method",
+     "A network troubleshooting method",
+     [
+      "bottom-up and top-down",
+      "layer-by-layer checks",
+      "isolating DNS from routing",
+      "documenting evidence"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-address-and-route-a-host",
+     "Lab 01: Address and route a host by hand"
+    ],
+    [
+     "lab-02-subnetting-drill",
+     "Lab 02: Subnetting drill with ipcalc"
+    ],
+    [
+     "lab-03-two-host-network",
+     "Lab 03: Build a two-host network with a router"
+    ],
+    [
+     "lab-04-capture-and-read",
+     "Lab 04: Capture and read a TCP handshake"
+    ],
+    [
+     "lab-05-break-dns",
+     "Lab 05: Break DNS and find the failure"
+    ]
+   ],
+   "projects": "Contributes to projects 05, 07 and 12."
+  },
+  {
+   "n": "10",
+   "folder": "10-remote-access",
+   "title": "Remote access",
+   "purpose": "Reach and manage systems securely over the network, move files reliably and keep work alive across disconnections.",
+   "prereq": "Module 09",
+   "lessons": [
+    [
+     "01-ssh-protocol-and-handshake",
+     "The SSH protocol",
+     [
+      "transport, authentication and connection layers",
+      "key exchange",
+      "host keys",
+      "trust on first use"
+     ]
+    ],
+    [
+     "02-keys-and-key-management",
+     "SSH keys and key management",
+     [
+      "ed25519 and RSA",
+      "passphrases",
+      "ssh-keygen",
+      "authorized_keys",
+      "ssh-agent",
+      "rotation and revocation"
+     ]
+    ],
+    [
+     "03-ssh-config",
+     "The SSH client configuration",
+     [
+      "~/.ssh/config",
+      "host blocks",
+      "per-host users, ports and keys",
+      "ProxyJump",
+      "keepalive",
+      "Include"
+     ]
+    ],
+    [
+     "04-sshd-hardening",
+     "Hardening sshd",
+     [
+      "PermitRootLogin",
+      "password authentication",
+      "AllowUsers",
+      "port and address binding",
+      "rate limiting",
+      "testing before restarting"
+     ]
+    ],
+    [
+     "05-scp-and-sftp",
+     "scp and sftp",
+     [
+      "copying files and directories",
+      "permissions",
+      "sftp batch mode",
+      "why scp is legacy and rsync is better"
+     ]
+    ],
+    [
+     "06-rsync",
+     "rsync",
+     [
+      "delta transfer",
+      "-a",
+      "--delete semantics",
+      "--dry-run",
+      "excludes",
+      "remote over SSH",
+      "backups with hard links"
+     ]
+    ],
+    [
+     "07-tunnels-and-port-forwarding",
+     "Tunnels and port forwarding",
+     [
+      "local, remote and dynamic forwarding",
+      "SOCKS proxies",
+      "jump hosts",
+      "security implications"
+     ]
+    ],
+    [
+     "08-tmux",
+     "tmux",
+     [
+      "sessions, windows and panes",
+      "detach and attach",
+      "copy mode",
+      "configuration",
+      "surviving disconnects"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-key-based-login",
+     "Lab 01: Set up key-based login and disable passwords"
+    ],
+    [
+     "lab-02-rsync-backup",
+     "Lab 02: Sync a tree with rsync and verify it"
+    ],
+    [
+     "lab-03-tunnel-a-service",
+     "Lab 03: Reach a service through an SSH tunnel"
+    ]
+   ],
+   "projects": "Contributes to project 05."
+  },
+  {
+   "n": "11",
+   "folder": "11-shell-scripting",
+   "title": "Shell scripting",
+   "purpose": "Automate administrative work with readable, safe scripts, then schedule them and extend into Python where shell is the wrong tool.",
+   "prereq": "Modules 03 and 05",
+   "lessons": [
+    [
+     "01-shebang-and-execution",
+     "Shebang and execution",
+     [
+      "what the kernel does with #!",
+      "exec bit versus interpreter",
+      "PATH lookup",
+      "running with bash explicitly"
+     ]
+    ],
+    [
+     "02-variables-and-quoting",
+     "Variables and quoting",
+     [
+      "assignment rules",
+      "single versus double quotes",
+      "command substitution",
+      "arithmetic expansion",
+      "readonly and export"
+     ]
+    ],
+    [
+     "03-arguments-and-exit-codes",
+     "Arguments and exit codes",
+     [
+      "positional parameters",
+      "shift",
+      "$@ versus $*",
+      "$#",
+      "getopts",
+      "exit codes and $?"
+     ]
+    ],
+    [
+     "04-conditionals-and-tests",
+     "Conditionals and tests",
+     [
+      "if, elif, else",
+      "test and [",
+      "string, numeric and file tests",
+      "[[ ]] differences",
+      "case statements"
+     ]
+    ],
+    [
+     "05-loops",
+     "Loops",
+     [
+      "for over lists and globs",
+      "while read",
+      "until",
+      "break and continue",
+      "reading a file line by line safely"
+     ]
+    ],
+    [
+     "06-functions",
+     "Functions",
+     [
+      "defining and calling",
+      "local variables",
+      "return status versus output",
+      "libraries with source"
+     ]
+    ],
+    [
+     "07-arrays",
+     "Arrays",
+     [
+      "indexed and associative arrays",
+      "iteration",
+      "quoting",
+      "common pitfalls",
+      "arrays versus word splitting"
+     ]
+    ],
+    [
+     "08-user-input-and-read",
+     "User input with read",
+     [
+      "prompts",
+      "-r",
+      "-p",
+      "-s for passwords",
+      "timeouts",
+      "reading into arrays",
+      "validating input"
+     ]
+    ],
+    [
+     "09-error-handling-and-set-options",
+     "Error handling and set options",
+     [
+      "set -e pitfalls",
+      "set -u",
+      "pipefail",
+      "trap",
+      "temporary files with mktemp",
+      "cleanup on exit"
+     ]
+    ],
+    [
+     "10-debugging-and-shellcheck",
+     "Debugging and ShellCheck",
+     [
+      "bash -x",
+      "PS4",
+      "set -v",
+      "ShellCheck categories",
+      "common warnings",
+      "writing testable scripts"
+     ]
+    ],
+    [
+     "11-cron-and-at",
+     "cron and at",
+     [
+      "crontab syntax",
+      "environment differences",
+      "logging",
+      "overlapping runs",
+      "at and batch",
+      "why cron jobs fail in production"
+     ]
+    ],
+    [
+     "12-systemd-timers-for-scripts",
+     "systemd timers for scripts",
+     [
+      "unit pairing",
+      "OnCalendar",
+      "Persistent and RandomizedDelay",
+      "dependencies",
+      "migrating from cron"
+     ]
+    ],
+    [
+     "13-python-for-administrators",
+     "Python for administrators",
+     [
+      "why Python",
+      "venvs",
+      "pathlib and subprocess",
+      "argparse",
+      "reading files",
+      "requests basics",
+      "when to stop using shell"
+     ]
+    ],
+    [
+     "14-practical-scripts-part-1",
+     "Practical scripts, part one",
+     [
+      "ten complete scripts explained line by line: system report, disk alert, log rotation check, user report, backup wrapper, service watchdog, port scan of your own host, file age report, certificate expiry, config drift check"
+     ]
+    ],
+    [
+     "15-practical-scripts-part-2",
+     "Practical scripts, part two",
+     [
+      "ten more: onboarding from CSV, offboarding, inventory collector, failed-login digest, package audit, LVM grow helper, DNS check, HTTP health check, cron wrapper with locking, lab reset script"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-first-script",
+     "Lab 01: Write, harden and lint a first script"
+    ],
+    [
+     "lab-02-argument-driven-tool",
+     "Lab 02: Build an argument-driven tool"
+    ],
+    [
+     "lab-03-schedule-with-a-timer",
+     "Lab 03: Schedule a script with a systemd timer"
+    ],
+    [
+     "lab-04-script-review",
+     "Lab 04: Review a broken script and fix it"
+    ]
+   ],
+   "projects": "Contributes to every project; project 01 and 02 are the direct outputs."
+  },
+  {
+   "n": "12",
+   "folder": "12-servers-and-services",
+   "title": "Servers and services",
+   "purpose": "Build real services end to end, each with the same six-step discipline: install, configure, test, secure, troubleshoot, remove.",
+   "prereq": "Modules 08, 09 and 10",
+   "lessons": [
+    [
+     "01-the-service-lifecycle",
+     "The service lifecycle",
+     [
+      "the six-step checklist",
+      "where configuration lives",
+      "package versus manual install",
+      "documentation as you go",
+      "removal hygiene"
+     ]
+    ],
+    [
+     "02-nginx",
+     "Nginx",
+     [
+      "virtual hosts",
+      "static content",
+      "TLS termination",
+      "logs",
+      "worker tuning",
+      "security headers",
+      "removal"
+     ]
+    ],
+    [
+     "03-apache-httpd",
+     "Apache HTTP Server",
+     [
+      "virtual hosts",
+      "modules",
+      ".htaccess",
+      "TLS",
+      "logs",
+      "performance basics",
+      "removal"
+     ]
+    ],
+    [
+     "04-tls-certificates",
+     "TLS certificates",
+     [
+      "handshake",
+      "certificate chain",
+      "CSRs",
+      "Let's Encrypt with ACME",
+      "renewal automation",
+      "testing with openssl s_client"
+     ]
+    ],
+    [
+     "05-reverse-proxy-and-load-balancing",
+     "Reverse proxy and load balancing",
+     [
+      "proxying upstreams",
+      "headers",
+      "health checks",
+      "balancing algorithms",
+      "sticky sessions",
+      "common 502 causes"
+     ]
+    ],
+    [
+     "06-dns-server-bind",
+     "A DNS server with BIND",
+     [
+      "zones and records",
+      "master and slave",
+      "views",
+      "DNSSEC awareness",
+      "testing with dig",
+      "access control"
+     ]
+    ],
+    [
+     "07-dhcp-server",
+     "A DHCP server",
+     [
+      "subnet declarations",
+      "ranges",
+      "options",
+      "reservations",
+      "failover",
+      "lease inspection"
+     ]
+    ],
+    [
+     "08-file-server",
+     "A file server",
+     [
+      "NFS and Samba for users",
+      "share design",
+      "permissions",
+      "quotas",
+      "backup interaction",
+      "access review"
+     ]
+    ],
+    [
+     "09-postgresql",
+     "PostgreSQL basics",
+     [
+      "clusters and databases",
+      "roles",
+      "pg_hba.conf",
+      "backups with pg_dump",
+      "listening addresses",
+      "tuning entry points"
+     ]
+    ],
+    [
+     "10-mariadb",
+     "MariaDB basics",
+     [
+      "databases and users",
+      "grants",
+      "bind address",
+      "mysqldump",
+      "log files",
+      "common startup failures"
+     ]
+    ],
+    [
+     "11-mail-concepts",
+     "Mail concepts",
+     [
+      "MTA, MDA and MUA",
+      "SMTP flow",
+      "SPF, DKIM and DMARC",
+      "queues",
+      "why running mail is hard",
+      "relay-only designs"
+     ]
+    ],
+    [
+     "12-ntp-and-chrony",
+     "Time synchronisation with chrony",
+     [
+      "why time matters",
+      "NTP hierarchy",
+      "chronyc sources",
+      "stepping versus slewing",
+      "serving time on an isolated network"
+     ]
+    ],
+    [
+     "13-forward-proxy",
+     "A forward proxy with Squid",
+     [
+      "proxy versus reverse proxy",
+      "access control lists",
+      "caching",
+      "logging",
+      "client configuration",
+      "abuse risk"
+     ]
+    ],
+    [
+     "14-ldap-and-freeipa",
+     "Directory services with LDAP and FreeIPA",
+     [
+      "entries and DNs",
+      "schema",
+      "simple binds",
+      "TLS",
+      "FreeIPA as an integrated stack",
+      "integration trade-offs"
+     ]
+    ],
+    [
+     "15-troubleshooting-services",
+     "Troubleshooting services",
+     [
+      "the six-step loop under pressure",
+      "logs first",
+      "port binding",
+      "SELinux and firewall interference",
+      "configuration drift"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-nginx-site-with-tls",
+     "Lab 01: Serve a site over TLS with nginx"
+    ],
+    [
+     "lab-02-reverse-proxy",
+     "Lab 02: Put an application behind a reverse proxy"
+    ],
+    [
+     "lab-03-authoritative-dns",
+     "Lab 03: Run an authoritative DNS server"
+    ],
+    [
+     "lab-04-database-backup",
+     "Lab 04: Install, secure and back up PostgreSQL"
+    ]
+   ],
+   "projects": "Contributes to projects 06, 07, 11 and 12."
+  },
+  {
+   "n": "13",
+   "folder": "13-security",
+   "title": "Security",
+   "purpose": "Defend a Linux system you own: model the threat, harden the host, detect the intrusion, respond and prove what happened. Every offensive technique requires written authorisation and appears with its detection and prevention.",
+   "prereq": "Modules 05, 09, 10 and 12",
+   "lessons": [
+    [
+     "01-legal-and-ethical-boundaries",
+     "Legal and ethical boundaries",
+     [
+      "authorisation in writing",
+      "scope",
+      "rules of engagement",
+      "data handling",
+      "disclosure",
+      "the line between testing and intrusion"
+     ]
+    ],
+    [
+     "02-threat-modelling",
+     "Threat modelling",
+     [
+      "assets, actors and surfaces",
+      "STRIDE",
+      "attack trees",
+      "prioritising by risk",
+      "documenting a model"
+     ]
+    ],
+    [
+     "03-cia-triad-and-risk",
+     "The CIA triad and risk",
+     [
+      "confidentiality, integrity, availability",
+      "risk as likelihood times impact",
+      "controls",
+      "residual risk",
+      "risk registers"
+     ]
+    ],
+    [
+     "04-hardening-baseline",
+     "A hardening baseline",
+     [
+      "minimal install",
+      "remove unused services",
+      "kernel and sysctl settings",
+      "mount options",
+      "account hygiene",
+      "verification"
+     ]
+    ],
+    [
+     "05-nftables",
+     "nftables",
+     [
+      "tables, chains and rules",
+      "hooks and priorities",
+      "sets and maps",
+      "NAT",
+      "logging",
+      "reading a ruleset",
+      "migration from iptables"
+     ]
+    ],
+    [
+     "06-ufw",
+     "ufw",
+     [
+      "default policies",
+      "allow and deny rules",
+      "application profiles",
+      "logging levels",
+      "what ufw actually writes"
+     ]
+    ],
+    [
+     "07-firewalld",
+     "firewalld",
+     [
+      "zones",
+      "services and ports",
+      "runtime versus permanent",
+      "rich rules",
+      "direct rules",
+      "reload discipline"
+     ]
+    ],
+    [
+     "08-selinux",
+     "SELinux",
+     [
+      "contexts",
+      "type enforcement",
+      "modes",
+      "booleans",
+      "port labelling",
+      "reading AVC denials",
+      "audit2allow and why not to blanket-permit"
+     ]
+    ],
+    [
+     "09-apparmor",
+     "AppArmor",
+     [
+      "profiles",
+      "complain versus enforce",
+      "path-based rules",
+      "writing a profile",
+      "comparison with SELinux"
+     ]
+    ],
+    [
+     "10-auditd",
+     "auditd",
+     [
+      "rules",
+      "watches",
+      "syscall auditing",
+      "reading ausearch and aureport",
+      "protecting the audit trail",
+      "performance cost"
+     ]
+    ],
+    [
+     "11-log-analysis",
+     "Log analysis for defenders",
+     [
+      "which logs matter",
+      "auth, sudo, sshd, kernel",
+      "normalising timelines",
+      "correlation",
+      "building a daily review routine"
+     ]
+    ],
+    [
+     "12-fail2ban",
+     "fail2ban",
+     [
+      "jails",
+      "filters from logs",
+      "ban actions",
+      "whitelisting",
+      "avoiding lockout",
+      "interaction with firewalls"
+     ]
+    ],
+    [
+     "13-file-integrity-monitoring",
+     "File integrity monitoring",
+     [
+      "baselines",
+      "AIDE and similar",
+      "what to monitor",
+      "noise control",
+      "scheduled verification",
+      "alerting"
+     ]
+    ],
+    [
+     "14-vulnerability-and-patch-management",
+     "Vulnerability and patch management",
+     [
+      "inventory first",
+      "scanning your own hosts",
+      "CVSS as a triage aid",
+      "patch windows",
+      "verifying remediation"
+     ]
+    ],
+    [
+     "15-encryption-at-rest-and-in-transit",
+     "Encryption at rest and in transit",
+     [
+      "LUKS recap",
+      "TLS configuration",
+      "key custody",
+      "backups of keys",
+      "common mistakes"
+     ]
+    ],
+    [
+     "16-backups-and-recovery-security",
+     "Backups and recovery security",
+     [
+      "the 3-2-1 rule",
+      "immutability",
+      "ransomware resistance",
+      "restore testing",
+      "encryption of backup media"
+     ]
+    ],
+    [
+     "17-cis-benchmarks",
+     "CIS benchmarks",
+     [
+      "what a benchmark is",
+      "assessment versus remediation",
+      "automation with OpenSCAP",
+      "documenting exceptions"
+     ]
+    ],
+    [
+     "18-common-misconfigurations",
+     "Common misconfigurations",
+     [
+      "world-writable directories",
+      "permissive sudo",
+      "exposed services",
+      "default credentials",
+      "stale keys",
+      "a review checklist"
+     ]
+    ],
+    [
+     "19-privilege-escalation-from-a-defenders-view",
+     "Privilege escalation from a defender's view",
+     [
+      "how escalation happens",
+      "SUID and capabilities",
+      "cron and path abuse",
+      "writable service files",
+      "detecting and removing each"
+     ]
+    ],
+    [
+     "20-incident-response",
+     "Incident response",
+     [
+      "preparation",
+      "identification",
+      "containment",
+      "eradication",
+      "recovery",
+      "lessons learned",
+      "evidence handling",
+      "communication"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-firewall-a-host",
+     "Lab 01: Firewall a host with nftables, ufw and firewalld"
+    ],
+    [
+     "lab-02-read-an-avc-denial",
+     "Lab 02: Break a service with SELinux and fix it properly"
+    ],
+    [
+     "lab-03-audit-a-login-attack",
+     "Lab 03: Detect and block a brute-force attempt"
+    ],
+    [
+     "lab-04-integrity-and-response",
+     "Lab 04: Integrity alert to incident report"
+    ]
+   ],
+   "projects": "Contributes to projects 05 and 12."
+  },
+  {
+   "n": "14",
+   "folder": "14-devops",
+   "title": "DevOps",
+   "purpose": "Version, package, deploy and automate: the toolchain that turns a working server into a reproducible one.",
+   "prereq": "Modules 11 and 12",
+   "lessons": [
+    [
+     "01-git-fundamentals",
+     "Git fundamentals",
+     [
+      "repository, index and working tree",
+      "commits",
+      "branches",
+      "merge versus rebase",
+      ".gitignore",
+      "recovering lost work"
+     ]
+    ],
+    [
+     "02-github-workflow-and-prs",
+     "GitHub workflow and pull requests",
+     [
+      "remotes",
+      "pull requests",
+      "review",
+      "protected branches",
+      "issues",
+      "actions overview"
+     ]
+    ],
+    [
+     "03-docker-fundamentals",
+     "Docker fundamentals",
+     [
+      "images and containers",
+      "layers",
+      "registry",
+      "run, exec, logs",
+      "volumes",
+      "networks",
+      "cleanup"
+     ]
+    ],
+    [
+     "04-docker-images-and-dockerfiles",
+     "Images and Dockerfiles",
+     [
+      "Dockerfile instructions",
+      "multi-stage builds",
+      "caching",
+      "non-root users",
+      "image size",
+      "linting"
+     ]
+    ],
+    [
+     "05-docker-compose",
+     "Docker Compose",
+     [
+      "services",
+      "networks",
+      "volumes",
+      "environment and secrets",
+      "depends_on",
+      "profiles",
+      "development versus production"
+     ]
+    ],
+    [
+     "06-podman-and-rootless",
+     "Podman and rootless containers",
+     [
+      "daemonless model",
+      "rootless setup",
+      "pod concept",
+      "compatibility with Docker",
+      "systemd integration"
+     ]
+    ],
+    [
+     "07-kubernetes-fundamentals",
+     "Kubernetes fundamentals",
+     [
+      "control plane and nodes",
+      "pods, deployments and services",
+      "kubectl",
+      "manifests",
+      "namespaces",
+      "when not to use Kubernetes"
+     ]
+    ],
+    [
+     "08-ansible-fundamentals",
+     "Ansible fundamentals",
+     [
+      "inventory",
+      "ad-hoc commands",
+      "playbooks",
+      "modules",
+      "idempotence",
+      "handlers",
+      "roles",
+      "vault"
+     ]
+    ],
+    [
+     "09-terraform-introduction",
+     "Terraform introduction",
+     [
+      "providers",
+      "resources",
+      "state",
+      "plan and apply",
+      "variables and outputs",
+      "remote state",
+      "drift"
+     ]
+    ],
+    [
+     "10-cicd-pipelines",
+     "CI/CD pipelines",
+     [
+      "pipeline stages",
+      "build, test, scan, deploy",
+      "artefacts",
+      "least-privilege tokens",
+      "rollback"
+     ]
+    ],
+    [
+     "11-infrastructure-as-code-principles",
+     "Infrastructure as code principles",
+     [
+      "declarative versus imperative",
+      "version control",
+      "review",
+      "environments",
+      "secrets in pipelines",
+      "immutability"
+     ]
+    ],
+    [
+     "12-secrets-management",
+     "Secrets management",
+     [
+      "why environment variables leak",
+      "vaults",
+      "short-lived credentials",
+      "rotation",
+      "pre-commit scanning",
+      "incident response for leaked secrets"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-first-pipeline",
+     "Lab 01: A first CI pipeline with tests"
+    ],
+    [
+     "lab-02-compose-a-stack",
+     "Lab 02: Compose a two-service stack"
+    ],
+    [
+     "lab-03-ansible-a-fleet",
+     "Lab 03: Configure two hosts with Ansible"
+    ],
+    [
+     "lab-04-container-hardening",
+     "Lab 04: Harden a container image"
+    ]
+   ],
+   "projects": "Contributes to projects 09, 10, 11 and 12."
+  },
+  {
+   "n": "15",
+   "folder": "15-datacenter-and-operations",
+   "title": "Datacenter and operations",
+   "purpose": "Operate Linux at scale: hardware, out-of-band access, virtualisation, monitoring, backups and the paperwork that keeps a datacenter predictable.",
+   "prereq": "Modules 08, 09, 12 and 14",
+   "lessons": [
+    [
+     "01-server-hardware",
+     "Server hardware",
+     [
+      "CPU, memory and NUMA basics",
+      "disks and controllers",
+      "power supplies",
+      "RAID cards",
+      "firmware updates",
+      "health monitoring"
+     ]
+    ],
+    [
+     "02-out-of-band-management",
+     "Out-of-band management",
+     [
+      "IPMI, iDRAC and iLO",
+      "dedicated management networks",
+      "remote console",
+      "power control",
+      "security of management interfaces"
+     ]
+    ],
+    [
+     "03-virtualisation-and-kvm",
+     "Virtualisation and KVM",
+     [
+      "type 1 versus type 2",
+      "KVM and QEMU",
+      "libvirt and virsh",
+      "storage pools",
+      "virt-install",
+      "snapshots"
+     ]
+    ],
+    [
+     "04-cloud-models",
+     "Cloud models",
+     [
+      "IaaS, PaaS and SaaS",
+      "regions and zones",
+      "shared responsibility",
+      "egress cost",
+      "identity and access management basics"
+     ]
+    ],
+    [
+     "05-monitoring-with-prometheus",
+     "Monitoring with Prometheus",
+     [
+      "metrics versus logs",
+      "exporters",
+      "scrape configuration",
+      "PromQL basics",
+      "alert rules",
+      "cardinality cost"
+     ]
+    ],
+    [
+     "06-dashboards-with-grafana",
+     "Dashboards with Grafana",
+     [
+      "data sources",
+      "panels",
+      "variables",
+      "alerting",
+      "dashboard design that answers a question"
+     ]
+    ],
+    [
+     "07-centralised-logging",
+     "Centralised logging",
+     [
+      "shipping logs",
+      "parsing",
+      "retention",
+      "search",
+      "privacy",
+      "pipeline failure modes"
+     ]
+    ],
+    [
+     "08-high-availability",
+     "High availability",
+     [
+      "redundancy at each layer",
+      "load balancers",
+      "cluster quorum",
+      "failover testing",
+      "split brain",
+      "maintenance without downtime"
+     ]
+    ],
+    [
+     "09-backup-and-disaster-recovery",
+     "Backup and disaster recovery",
+     [
+      "RPO and RTO",
+      "backup types",
+      "offsite copies",
+      "restore drills",
+      "runbooks",
+      "DR testing"
+     ]
+    ],
+    [
+     "10-capacity-planning",
+     "Capacity planning",
+     [
+      "baselines",
+      "growth trends",
+      "headroom",
+      "thresholds that mean something",
+      "reporting to management"
+     ]
+    ],
+    [
+     "11-change-management",
+     "Change management",
+     [
+      "change records",
+      "risk assessment",
+      "approval",
+      "rollback plan",
+      "post-change verification",
+      "emergency changes"
+     ]
+    ],
+    [
+     "12-documentation-and-runbooks",
+     "Documentation and runbooks",
+     [
+      "what to document",
+      "diagrams that stay true",
+      "runbook structure",
+      "incident postmortems",
+      "keeping docs alive"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-kvm-guest",
+     "Lab 01: Create and manage a KVM guest"
+    ],
+    [
+     "lab-02-prometheus-grafana",
+     "Lab 02: Metrics and a dashboard for one host"
+    ],
+    [
+     "lab-03-restore-drill",
+     "Lab 03: Restore drill against the clock"
+    ],
+    [
+     "lab-04-write-a-runbook",
+     "Lab 04: Write a runbook someone else can follow"
+    ]
+   ],
+   "projects": "Contributes to projects 09 and 12."
+  },
+  {
+   "n": "16",
+   "folder": "16-performance-and-troubleshooting",
+   "title": "Performance and troubleshooting",
+   "purpose": "A repeatable method, the tools to find the bottleneck, and practice on deliberately broken systems.",
+   "prereq": "Modules 06, 08, 09 and 12",
+   "lessons": [
+    [
+     "01-a-repeatable-method",
+     "A repeatable troubleshooting method",
+     [
+      "define the symptom",
+      "gather evidence",
+      "form one hypothesis",
+      "test it",
+      "change one thing",
+      "record",
+      "escalate"
+     ]
+    ],
+    [
+     "02-cpu-analysis",
+     "CPU analysis",
+     [
+      "run queue",
+      "utilisation versus saturation",
+      "context switches",
+      "per-core imbalance",
+      "steal time",
+      "throttling"
+     ]
+    ],
+    [
+     "03-memory-analysis",
+     "Memory analysis",
+     [
+      "page cache",
+      "available versus free",
+      "swap pressure",
+      "OOM killer",
+      "memory leaks",
+      "cgroup limits"
+     ]
+    ],
+    [
+     "04-disk-and-io-analysis",
+     "Disk and I/O analysis",
+     [
+      "latency versus throughput",
+      "queue depth",
+      "iowait interpretation",
+      "filesystem choice effects",
+      "fsync costs"
+     ]
+    ],
+    [
+     "05-network-analysis",
+     "Network analysis",
+     [
+      "bandwidth versus latency",
+      "retransmits",
+      "drops",
+      "MTU",
+      "socket backlog",
+      "DNS as a hidden cost"
+     ]
+    ],
+    [
+     "06-vmstat-iostat-sar-free-lsof",
+     "vmstat, iostat, sar, free and lsof",
+     [
+      "column-by-column reading",
+      "sampling intervals",
+      "historical data with sar",
+      "open files and deleted-but-open files"
+     ]
+    ],
+    [
+     "07-strace-and-profiling",
+     "strace and basic profiling",
+     [
+      "tracing syscalls",
+      "filtering",
+      "timing",
+      "permission to trace",
+      "perf overview",
+      "when tracing is too slow"
+     ]
+    ],
+    [
+     "08-kernel-parameters-sysctl",
+     "Kernel parameters with sysctl",
+     [
+      "/etc/sysctl.d",
+      "runtime versus persistent",
+      "network and memory tunables",
+      "risks of copy-pasted tuning"
+     ]
+    ],
+    [
+     "09-recovering-a-system-that-will-not-boot",
+     "Recovering a system that will not boot",
+     [
+      "rescue and emergency targets",
+      "chroot repair",
+      "fstab errors",
+      "broken initramfs",
+      "GRUB rescue",
+      "LVM and LUKS recovery"
+     ]
+    ],
+    [
+     "10-broken-system-scenarios",
+     "25 broken-system scenarios",
+     [
+      "deliberately broken labs with symptoms, diagnosis and fix, covering permissions, services, storage, networking, boot, packages, SELinux, DNS, time and disk space"
+     ]
+    ],
+    [
+     "11-observability-tools-overview",
+     "Observability tools overview",
+     [
+      "metrics, logs and traces",
+      "eBPF and bpftrace at a useful depth",
+      "systemd-cgtop",
+      "choosing a tool for the question"
+     ]
+    ]
+   ],
+   "labs": [
+    [
+     "lab-01-find-the-bottleneck",
+     "Lab 01: Find the bottleneck in a slow system"
+    ],
+    [
+     "lab-02-fill-the-disk",
+     "Lab 02: Full disk, day of an admin"
+    ],
+    [
+     "lab-03-boot-failure-rescue",
+     "Lab 03: Rescue a system that will not boot"
+    ],
+    [
+     "lab-04-scenario-gauntlet",
+     "Lab 04: Five-scenario gauntlet against the clock"
+    ]
+   ],
+   "projects": "Contributes to project 12, which draws on every module."
+  }
+ ],
+ "projects": [
+  [
+   "01-system-report-script",
+   "System report script",
+   "A script that reports host identity, kernel, CPU, memory, disks, network, services and updates in a readable form, with a --json mode and tests."
+  ],
+  [
+   "02-user-onboarding-automation",
+   "User onboarding automation",
+   "Create users from a CSV, set groups, quotas and skeleton files, force a password change, log every action and support rollback."
+  ],
+  [
+   "03-backup-and-restore-system",
+   "Backup and restore system",
+   "Local and remote backups with retention, verification, restore drills and a written RPO and RTO."
+  ],
+  [
+   "04-log-analyser",
+   "Log analyser",
+   "Parse authentication and web logs, summarise failures and trends, and emit a daily report without external services."
+  ],
+  [
+   "05-hardened-ssh-bastion",
+   "Hardened SSH bastion",
+   "Key-only access, restricted sudo, firewall, fail2ban, auditing, session logging and a documented access review."
+  ],
+  [
+   "06-web-server-with-tls",
+   "Web server with TLS",
+   "Nginx or Apache serving a site over TLS with automated renewal, security headers, logging and a rollback path."
+  ],
+  [
+   "07-dns-and-dhcp-lab-network",
+   "DNS and DHCP lab network",
+   "An isolated network with authoritative DNS, DHCP reservations, a router and client verification."
+  ],
+  [
+   "08-lvm-and-raid-storage-server",
+   "LVM and RAID storage server",
+   "RAID set, LVM stack, encrypted volume, quotas and NFS or Samba share, plus a rebuild and growth drill."
+  ],
+  [
+   "09-monitoring-stack",
+   "Monitoring stack",
+   "Prometheus and Grafana with exporters, alert rules, a dashboard and one tested alert path."
+  ],
+  [
+   "10-ansible-managed-fleet",
+   "Ansible-managed fleet",
+   "Three hosts configured from one playbook set: users, packages, services, firewall and a rolling update."
+  ],
+  [
+   "11-containerised-app-with-ci",
+   "Containerised application with CI",
+   "Dockerfile, Compose, a CI pipeline that lints, tests, scans and publishes an image, with a pinned base image."
+  ],
+  [
+   "12-capstone-small-company-datacenter",
+   "Capstone: small company datacenter",
+   "Two sites, DNS, DHCP, web, database, file server, monitoring, backups, documentation and a disaster recovery test, all built from the modules."
+  ]
+ ]
+}

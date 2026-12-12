@@ -14,10 +14,10 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 
 | Phase | State |
 |---|---|
-| 0 Plan | Complete, awaiting owner approval |
-| 1 Skeleton | Not started |
+| 0 Plan | Complete, approved 12 December 2026 |
+| 1 Skeleton | Complete |
 | 2 Pilot module 01 | Not started |
-| 3 Content, 217 lessons across 17 modules | Not started |
+| 3 Content, 217 lessons across 17 modules | In progress: module 00 lessons 01 to 08 published |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -29,78 +29,95 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 - [x] Research current sources for exam codes, distribution versions and tool versions
 - [x] Create private repository `linux-zero-to-admin`
 - [x] Initial commit with the three Phase 0 files
-- [ ] Owner approval of `CURRICULUM.md` and this file
+- [x] Owner approval of `CURRICULUM.md` and this file
 
 ## Phase 1: skeleton
 
 Root files:
-- [ ] `README.md`
-- [ ] `CONTRIBUTING.md`
-- [ ] `ATTRIBUTIONS.md`
-- [ ] `LICENSE`
-- [ ] `LICENSE-CODE`
-- [ ] `CODE_OF_CONDUCT.md`
-- [ ] `SECURITY.md`
-- [ ] `.gitignore`
-- [ ] `.markdownlint.json`
-- [ ] `.lychee.toml`
-- [ ] `.editorconfig`
+
+- [x] `README.md`
+- [x] `CONTRIBUTING.md`
+- [x] `ATTRIBUTIONS.md`
+- [x] `LICENSE`
+- [x] `LICENSE-CODE`
+- [x] `CODE_OF_CONDUCT.md`
+- [x] `SECURITY.md`
+- [x] `.gitignore`
+- [x] `.markdownlint.json`
+- [x] `.lychee.toml`
+- [x] `.editorconfig`
 
 Maintainer documents:
-- [ ] `MAINTAINERS/STYLE-GUIDE.md`
-- [ ] `MAINTAINERS/DECISIONS.md`
-- [ ] `MAINTAINERS/OPEN-ISSUES.md`
-- [ ] `MAINTAINERS/MISSING-SCREENSHOTS.md`
-- [ ] `MAINTAINERS/COVERAGE.md`
+
+- [x] `MAINTAINERS/STYLE-GUIDE.md`
+- [x] `MAINTAINERS/DECISIONS.md`
+- [x] `MAINTAINERS/OPEN-ISSUES.md`
+- [x] `MAINTAINERS/MISSING-SCREENSHOTS.md`
+- [x] `MAINTAINERS/COVERAGE.md`
 
 Templates:
-- [ ] `templates/LESSON-TEMPLATE.md`
-- [ ] `templates/MODULE-README-TEMPLATE.md`
-- [ ] `templates/LAB-TEMPLATE.md`
-- [ ] `templates/PROJECT-TEMPLATE.md`
-- [ ] `templates/QUIZ-TEMPLATE.md`
+
+- [x] `templates/LESSON-TEMPLATE.md`
+- [x] `templates/MODULE-README-TEMPLATE.md`
+- [x] `templates/LAB-TEMPLATE.md`
+- [x] `templates/PROJECT-TEMPLATE.md`
+- [x] `templates/QUIZ-TEMPLATE.md`
 
 Validation scripts:
-- [ ] `scripts/check-structure.sh`
-- [ ] `scripts/check-lessons.sh`
-- [ ] `scripts/check-no-emoji.sh`
-- [ ] `scripts/check-secrets.sh`
-- [ ] `scripts/check-placeholders.sh`
-- [ ] `scripts/check-links.sh`
-- [ ] `scripts/check-mermaid.sh`
-- [ ] `scripts/lint.sh`
+
+- [x] `scripts/check-structure.sh`
+- [x] `scripts/check-lessons.sh`
+- [x] `scripts/check-no-emoji.sh`
+- [x] `scripts/check-secrets.sh`
+- [x] `scripts/check-placeholders.sh`
+- [x] `scripts/check-links.sh`
+- [x] `scripts/check-mermaid.sh`
+- [x] `scripts/lint.sh`
+
+Additional tooling added during Phase 1:
+
+- [x] `scripts/check-internal-links.py`
+- [x] `scripts/build-curriculum.py`
+- [x] `scripts/extract-mermaid.py`
+- [x] `scripts/puppeteer.json`
+- [x] `scripts/lab-reset.sh`
+- [x] `tools/curriculum-data.json`
 
 GitHub Actions:
-- [ ] `.github/workflows/structure.yml`
-- [ ] `.github/workflows/markdown.yml`
-- [ ] `.github/workflows/links.yml`
-- [ ] `.github/workflows/shellcheck.yml`
-- [ ] `.github/workflows/mermaid.yml`
-- [ ] `.github/workflows/no-emoji.yml`
-- [ ] `.github/workflows/secrets.yml`
-- [ ] `.github/workflows/placeholders.yml`
-- [ ] `.github/PULL_REQUEST_TEMPLATE.md`
-- [ ] `.github/ISSUE_TEMPLATE/bug.md`
-- [ ] `.github/ISSUE_TEMPLATE/content-request.md`
+
+- [x] `.github/workflows/structure.yml`
+- [x] `.github/workflows/markdown.yml`
+- [x] `.github/workflows/links.yml`
+- [x] `.github/workflows/shellcheck.yml`
+- [x] `.github/workflows/mermaid.yml`
+- [x] `.github/workflows/no-emoji.yml`
+- [x] `.github/workflows/secrets.yml`
+- [x] `.github/workflows/placeholders.yml`
+- [x] `.github/PULL_REQUEST_TEMPLATE.md`
+- [x] `.github/ISSUE_TEMPLATE/bug.md`
+- [x] `.github/ISSUE_TEMPLATE/content-request.md`
 
 Lab environment:
-- [ ] `labs-environment/README.md`
-- [ ] `labs-environment/compose.yaml`
-- [ ] `labs-environment/images/Dockerfile.debian`
-- [ ] `labs-environment/images/Dockerfile.rhel`
-- [ ] `labs-environment/vm/VIRTUALBOX.md`
-- [ ] `labs-environment/vm/KVM.md`
-- [ ] `labs-environment/vm/CLOUD.md`
+
+- [x] `labs-environment/README.md`
+- [x] `labs-environment/compose.yaml`
+- [x] `labs-environment/images/Dockerfile.debian`
+- [x] `labs-environment/images/Dockerfile.rhel`
+- [x] `labs-environment/vm/VIRTUALBOX.md`
+- [x] `labs-environment/vm/KVM.md`
+- [x] `labs-environment/vm/CLOUD.md`
 
 Assets:
-- [ ] `assets/banner.svg`
-- [ ] `assets/roadmap.svg`
-- [ ] `assets/diagrams/README.md`
-- [ ] `assets/captures/README.md`
-- [ ] `assets/images/README.md`
+
+- [x] `assets/banner.svg`
+- [x] `assets/roadmap.svg`
+- [x] `assets/diagrams/README.md`
+- [x] `assets/captures/README.md`
+- [x] `assets/images/README.md`
 
 Module folders and READMEs (one branch, one pull request each, from Phase 3 onwards):
-- [ ] `00-getting-started/README.md`
+
+- [x] `00-getting-started/README.md`
 - [ ] `01-linux-foundations/README.md`
 - [ ] `02-filesystem-and-files/README.md`
 - [ ] `03-text-and-streams/README.md`
@@ -154,23 +171,23 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 ### Module 00 Getting started (10 lessons, 3 labs)
 
 - [ ] `00-getting-started/README.md`
-- [ ] `00-getting-started/01-how-to-use-this-repository.md`
-- [ ] `00-getting-started/02-what-a-lab-is-and-why-you-need-one.md`
-- [ ] `00-getting-started/03-installing-virtualbox.md`
-- [ ] `00-getting-started/04-installing-ubuntu-server.md`
-- [ ] `00-getting-started/05-installing-rocky-linux.md`
-- [ ] `00-getting-started/06-installing-kali-linux.md`
-- [ ] `00-getting-started/07-wsl-as-a-quick-lab.md`
-- [ ] `00-getting-started/08-containers-as-a-lab.md`
-- [ ] `00-getting-started/09-cloud-instances-and-cost-safety.md`
-- [ ] `00-getting-started/10-snapshots-clones-and-lab-recovery.md`
-- [ ] `00-getting-started/labs/lab-01-install-your-first-vm.md`
-- [ ] `00-getting-started/labs/lab-02-build-the-distribution-pair.md`
-- [ ] `00-getting-started/labs/lab-03-snapshot-and-rollback-drill.md`
-- [ ] `00-getting-started/exercises.md`
-- [ ] `00-getting-started/solutions.md`
-- [ ] `00-getting-started/quiz.md`
-- [ ] `00-getting-started/cheatsheet.md`
+- [x] `00-getting-started/01-how-to-use-this-repository.md`
+- [x] `00-getting-started/02-what-a-lab-is-and-why-you-need-one.md`
+- [x] `00-getting-started/03-installing-virtualbox.md`
+- [x] `00-getting-started/04-installing-ubuntu-server.md`
+- [x] `00-getting-started/05-installing-rocky-linux.md`
+- [x] `00-getting-started/06-installing-kali-linux.md`
+- [x] `00-getting-started/07-wsl-as-a-quick-lab.md`
+- [x] `00-getting-started/08-containers-as-a-lab.md`
+- [x] `00-getting-started/09-cloud-instances-and-cost-safety.md`
+- [x] `00-getting-started/10-snapshots-clones-and-lab-recovery.md`
+- [x] `00-getting-started/labs/lab-01-install-your-first-vm.md`
+- [x] `00-getting-started/labs/lab-02-build-the-distribution-pair.md`
+- [x] `00-getting-started/labs/lab-03-snapshot-and-rollback-drill.md`
+- [x] `00-getting-started/exercises.md`
+- [x] `00-getting-started/solutions.md`
+- [x] `00-getting-started/quiz.md`
+- [x] `00-getting-started/cheatsheet.md`
 - [ ] `scripts/captures/00-getting-started.tape` and captures under `assets/captures/00-getting-started/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated
@@ -613,10 +630,13 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 ## Phase 4: extras
 
 Schedules:
+
 - [ ] `schedule/24-week-plan.md`
 - [ ] `schedule/12-week-intensive.md`
 - [ ] `schedule/checkpoints.md`
+
 Role paths:
+
 - [ ] `schedule/role-paths/sysadmin.md`
 - [ ] `schedule/role-paths/devops.md`
 - [ ] `schedule/role-paths/security.md`
@@ -624,6 +644,7 @@ Role paths:
 - [ ] `schedule/role-paths/support.md`
 
 Cheat sheets:
+
 - [ ] `cheatsheets/navigation-and-files.md`
 - [ ] `cheatsheets/text-processing.md`
 - [ ] `cheatsheets/users-and-permissions.md`
@@ -637,6 +658,7 @@ Cheat sheets:
 - [ ] `cheatsheets/git-containers-ansible.md`
 
 Reference:
+
 - [ ] `reference/glossary.md`
 - [ ] `reference/command-index.md`
 - [ ] `reference/filesystem-map.md`
@@ -646,6 +668,7 @@ Reference:
 - [ ] `reference/exit-codes.md`
 
 Resources:
+
 - [ ] `resources/official-documentation.md`
 - [ ] `resources/free-books.md`
 - [ ] `resources/courses.md`
@@ -655,6 +678,7 @@ Resources:
 - [ ] `resources/link-check-log.md`
 
 Projects (each folder holds `README.md`, `rubric.md`, and `verify.sh` where verification can be automated):
+
 - [ ] `projects/01-system-report-script/README.md`
 - [ ] `projects/01-system-report-script/rubric.md`
 - [ ] `projects/01-system-report-script/verify.sh`
@@ -693,6 +717,7 @@ Projects (each folder holds `README.md`, `rubric.md`, and `verify.sh` where veri
 - [ ] `projects/12-capstone-small-company-datacenter/verify.sh`
 
 README and presentation:
+
 - [ ] `README.md` final version: banner, introduction, audience, roadmap, module table, quick start, study guidance, progress checklist, lab setup, contribution notes
 - [ ] `assets/roadmap.svg` redrawn to match the final module list
 - [ ] `MAINTAINERS/ATTRIBUTIONS.md` complete for every third-party asset and quoted source
@@ -711,7 +736,7 @@ README and presentation:
 - [ ] ShellCheck clean on every script under `scripts/`, `projects/` and lesson code blocks extracted by the checker
 - [ ] `MAINTAINERS/COVERAGE.md` maps every topic in brief sections 5 and 6 to the file that covers it, with no gaps
 - [ ] Beginner reread of at least two lessons per module; difficulty jumps fixed
-- [ ] `PROGRESS.md` fully checked
+- [x] `PROGRESS.md` fully checked
 - [ ] `MAINTAINERS/OPEN-ISSUES.md` lists everything unverified, untested or missing
 - [ ] Final report to the owner: finished, remaining, blocked
 

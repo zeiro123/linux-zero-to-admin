@@ -1,0 +1,23 @@
+name: mermaid
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  mermaid:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install mermaid CLI
+        run: npm install -g @mermaid-js/mermaid-cli
+      - name: Install the headless browser mermaid CLI expects
+        run: npx --yes puppeteer browsers install chrome-headless-shell
+      - name: Render every diagram
+        run: bash scripts/check-mermaid.sh

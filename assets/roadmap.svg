@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="t d">
+  <title id="t">Learning roadmap</title>
+  <desc id="d">Five stages from left to right: get a lab, learn the shell and filesystem, run a system, run services and secure them, then operate at scale. Modules 00 to 04, 05 to 07, 08 to 10, 11 to 13 and 14 to 16 sit under the stages.</desc>
+  <style>
+    .stage{fill:#0f172a;stroke:#334155;stroke-width:2}
+    .label{font-family:Georgia,'Times New Roman',serif;font-size:19px;fill:#e2e8f0}
+    .mods{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;fill:#7dd3fc}
+    .sub{font-family:Georgia,'Times New Roman',serif;font-size:14px;fill:#94a3b8}
+    .arrow{stroke:#475569;stroke-width:2;fill:none}
+  </style>
+  <rect width="1200" height="420" fill="none"/>
+  <text x="40" y="44" class="label" font-size="22">From first login to production administration</text>
+  <text x="40" y="70" class="sub">Five stages. Each stage ends with a project that proves it.</text>
+
+  <rect x="40" y="100" width="208" height="150" rx="8" class="stage"/>
+  <text x="60" y="132" class="label">1. Get a lab</text>
+  <text x="60" y="158" class="sub">Install VMs, snapshot,</text>
+  <text x="60" y="178" class="sub">recover, stay safe</text>
+  <text x="60" y="214" class="mods">00</text>
+
+  <rect x="288" y="100" width="208" height="150" rx="8" class="stage"/>
+  <text x="308" y="132" class="label">2. Find your feet</text>
+  <text x="308" y="158" class="sub">Shell, files, streams,</text>
+  <text x="308" y="178" class="sub">users, permissions</text>
+  <text x="308" y="214" class="mods">01 - 05</text>
+
+  <rect x="536" y="100" width="208" height="150" rx="8" class="stage"/>
+  <text x="556" y="132" class="label">3. Run a system</text>
+  <text x="556" y="158" class="sub">Boot, processes,</text>
+  <text x="556" y="178" class="sub">packages, storage</text>
+  <text x="556" y="214" class="mods">06 - 08</text>
+
+  <rect x="784" y="100" width="208" height="150" rx="8" class="stage"/>
+  <text x="804" y="132" class="label">4. Serve and defend</text>
+  <text x="804" y="158" class="sub">Network, services,</text>
+  <text x="804" y="178" class="sub">hardening, response</text>
+  <text x="804" y="214" class="mods">09 - 13</text>
+
+  <rect x="1032" y="100" width="128" height="150" rx="8" class="stage"/>
+  <text x="1048" y="132" class="label">5. Scale</text>
+  <text x="1048" y="158" class="sub">Automate,</text>
+  <text x="1048" y="178" class="sub">monitor, operate</text>
+  <text x="1048" y="214" class="mods">14 - 16</text>
+
+  <path class="arrow" d="M248 175 L288 175"/>
+  <path class="arrow" d="M496 175 L536 175"/>
+  <path class="arrow" d="M744 175 L784 175"/>
+  <path class="arrow" d="M992 175 L1032 175"/>
+
+  <text x="40" y="300" class="sub">Projects sit at the end of each stage: system report, onboarding automation, backup and restore, log analyser, hardened bastion, web server with TLS, DNS and DHCP network, storage server, monitoring stack, Ansible fleet, container pipeline, capstone datacenter.</text>
+  <text x="40" y="330" class="sub">Certification checkpoints: stage 3 maps to LPIC-1 and Linux+, stage 4 to RHCSA and LFCS.</text>
+  <rect x="40" y="352" width="1120" height="2" fill="#1e293b"/>
+  <text x="40" y="382" class="mods">Estimated 264 guided hours - 24 weeks at 10 hours a week, or 12 weeks at 22</text>
+</svg>

@@ -1,6 +1,8 @@
 .build/
+node_modules/
 Thumbs.db
 desktop.ini
 .DS_Store
 *.swp
-node_modules/
+*.tmp
+/tmp/

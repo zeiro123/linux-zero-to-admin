@@ -233,7 +233,7 @@ def build():
     a("")
     a("- British English, and the baseline of Ubuntu Server 26.04 LTS, Rocky Linux 10 and Kali in isolation.")
     a("- Text under CC BY-SA 4.0, code under MIT.")
-    a("- The repository lives under the `zeiro123` GitHub account and stays private until the owner makes it public.")
+    a("- The repository is public under the `zeiro123` GitHub account; content is reviewed before each module is merged.")
     a("- Terminal captures are generated from committed tape files, not hand-assembled.")
     a("")
     a("Still open:")

@@ -75,8 +75,8 @@ pwd -P
 Output from the lab system: the first line is `pwd` after `cd ~/lab/fs`, the second after `cd docs`:
 
 ```text
-/home/testimonychimbereng/lab/fs
-/home/testimonychimbereng/lab/fs/docs
+/home/student/lab/fs
+/home/student/lab/fs/docs
 ```
 
 Line by line: the first is the logical path, which may contain symlinks; `-P` resolves them. On a system where `/home` is a symlink to another volume, the two differ, and that difference matters when comparing paths in logs.

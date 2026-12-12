@@ -82,7 +82,7 @@ uname -a
 Output from the lab system:
 
 ```text
-Linux tchimber-msa-lp 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+Linux lab-host 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
 ```
 
 Line by line, field by field:
@@ -90,7 +90,7 @@ Line by line, field by field:
 | Field | Value here | Meaning |
 |---|---|---|
 | Kernel name | `Linux` | Which operating system kernel |
-| Hostname | `tchimber-msa-lp` | The machine's name |
+| Hostname | `lab-host` | The machine's name |
 | Kernel release | `6.18.58.1-microsoft-standard-WSL2` | Version and build identity |
 | Build string | `#1 SMP PREEMPT_DYNAMIC ...` | Build number, SMP support, preemption model, build date |
 | Architecture | `x86_64` | 64-bit Intel-compatible |

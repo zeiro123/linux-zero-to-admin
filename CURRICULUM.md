@@ -733,7 +733,7 @@ Settled on 12 December 2026 when the owner approved Phase 0:
 
 - British English, and the baseline of Ubuntu Server 26.04 LTS, Rocky Linux 10 and Kali in isolation.
 - Text under CC BY-SA 4.0, code under MIT.
-- The repository lives under the `zeiro123` GitHub account and stays private until the owner makes it public.
+- The repository is public under the `zeiro123` GitHub account; content is reviewed before each module is merged.
 - Terminal captures are generated from committed tape files, not hand-assembled.
 
 Still open:

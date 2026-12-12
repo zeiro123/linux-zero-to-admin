@@ -1,0 +1,41 @@
+# Source log
+
+What was read, when, and what it actually said. This file exists so that no fact in this repository rests on memory.
+
+Checked: 12 December 2026.
+
+## Verified facts
+
+| Fact | Value | Source | Notes |
+|---|---|---|---|
+| CompTIA Linux+ exam code | XK0-006, version V8 | https://www.comptia.org/en-us/certifications/linux/ | Page states exam series code XK0-006 and version V8 |
+| Linux+ launch date | 15 July 2025 | same | Stated as launch date |
+| Linux+ format | Maximum 90 questions, 90 minutes, passing score 720 on a 100 to 900 scale | same | Recommended experience: 12 months of hands-on Linux server work |
+| LPIC-1 objectives version | 5.0 | https://wiki.lpi.org/wiki/LPIC-1_Objectives_V5.0 | Page states that these objectives are version 5.0 |
+| LPIC-1 exam codes | 101-500 and 102-500 | https://www.lpi.org/our-certifications/lpic-1-overview/ | LPIC-1 requires passing both exams |
+| RHCSA exam code and basis | EX200, based on Red Hat Enterprise Linux 10 | https://www.redhat.com/en/services/training/ex200-red-hat-certified-system-administrator-rhcsa-exam | Objectives grouped into ten categories; no weights published |
+| RHCSA objective groups | Essential tools; software including Flatpak; simple shell scripts; running systems; local storage; file systems; deploy, configure and maintain; basic networking; users and groups; security | same | Ten groups as listed on the exam page |
+| LFCS duration and validity | 2 hours, valid 2 years | https://training.linuxfoundation.org/certification/linux-foundation-certified-system-administrator-lfcs/ | Proctored and performance based |
+| LFCS domain weights | Operations and deployment 25%; networking 25%; storage 20%; essential commands 20%; users and groups 10% | same | Read from the Domains and Competencies section |
+| Ubuntu 26.04 LTS | Released 23 April 2026, codename Resolute Raccoon | https://ubuntu.com/blog/canonical-releases-ubuntu-26-04-lts-resolute-raccoon and https://documentation.ubuntu.com/release-notes/26.04/ | Debian-family baseline |
+| Rocky Linux current line | 10.3 released November 2026, following RHEL 10.3 | https://rockylinux.org/ and https://linuxiac.com/rocky-linux-10-3-released-with-kernel-6-12-gcc-16-and-security-updates/ | RHEL-family baseline |
+| Kubernetes stable version | v1.37.4 | https://dl.k8s.io/release/stable.txt | Read directly from the release channel |
+
+## Deliberately not stated
+
+Sought but not confirmed on an official page, so the repository does not state them. Each is tracked in `MAINTAINERS/OPEN-ISSUES.md`.
+
+| Item | Why it is missing |
+|---|---|
+| RHCSA exam duration and price | The exam page did not render these fields in a way that could be read reliably in this session |
+| CompTIA Linux+ XK0-006 domain names and weights | The official V8 objectives PDF was not read in this session; only exam-level facts were confirmed |
+| LFCS price | Not read from an official page |
+| Ubuntu 26.04 kernel and desktop component versions | Reported on third-party sites only; not needed for the curriculum, so not repeated |
+| Package versions of nginx, PostgreSQL, MariaDB and similar | They change with every point release; lessons teach the reader to check the version on their own system instead of hard-coding one |
+
+## Rules applied
+
+1. No exam detail appears in the repository unless it was read on an official page.
+2. Third-party pages were used only to locate official pages, never as the final authority.
+3. Version numbers in lessons are produced by commands on the reader's system during verification, not typed from a table.
+4. Links added to `resources/` are opened before they are added and recorded in `resources/link-check-log.md` with the date checked.

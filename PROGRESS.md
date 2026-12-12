@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00, 01 and 02 complete: 33 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 03 complete: 47 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -120,7 +120,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `00-getting-started/README.md`
 - [x] `01-linux-foundations/README.md`
 - [x] `02-filesystem-and-files/README.md`
-- [ ] `03-text-and-streams/README.md`
+- [x] `03-text-and-streams/README.md`
 - [ ] `04-users-and-groups/README.md`
 - [ ] `05-permissions/README.md`
 - [ ] `06-processes-and-boot/README.md`
@@ -223,29 +223,29 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 03 Text and streams (14 lessons, 4 labs)
 
-- [ ] `03-text-and-streams/README.md`
-- [ ] `03-text-and-streams/01-cat-tac-nl-and-less.md`
-- [ ] `03-text-and-streams/02-head-tail-and-following-logs.md`
-- [ ] `03-text-and-streams/03-echo-printf-and-escaping.md`
-- [ ] `03-text-and-streams/04-stdin-stdout-stderr.md`
-- [ ] `03-text-and-streams/05-redirection.md`
-- [ ] `03-text-and-streams/06-pipes.md`
-- [ ] `03-text-and-streams/07-here-documents-and-here-strings.md`
-- [ ] `03-text-and-streams/08-tee-and-xargs.md`
-- [ ] `03-text-and-streams/09-grep-and-basic-regular-expressions.md`
-- [ ] `03-text-and-streams/10-sed-stream-editing.md`
-- [ ] `03-text-and-streams/11-awk-field-processing.md`
-- [ ] `03-text-and-streams/12-cut-sort-uniq-tr-wc-diff.md`
-- [ ] `03-text-and-streams/13-nano.md`
-- [ ] `03-text-and-streams/14-vim.md`
-- [ ] `03-text-and-streams/labs/lab-01-log-triage.md`
-- [ ] `03-text-and-streams/labs/lab-02-text-report.md`
-- [ ] `03-text-and-streams/labs/lab-03-sed-awk-rewrite.md`
-- [ ] `03-text-and-streams/labs/lab-04-vim-rescue.md`
-- [ ] `03-text-and-streams/exercises.md`
-- [ ] `03-text-and-streams/solutions.md`
-- [ ] `03-text-and-streams/quiz.md`
-- [ ] `03-text-and-streams/cheatsheet.md`
+- [x] `03-text-and-streams/README.md`
+- [x] `03-text-and-streams/01-cat-tac-nl-and-less.md`
+- [x] `03-text-and-streams/02-head-tail-and-following-logs.md`
+- [x] `03-text-and-streams/03-echo-printf-and-escaping.md`
+- [x] `03-text-and-streams/04-stdin-stdout-stderr.md`
+- [x] `03-text-and-streams/05-redirection.md`
+- [x] `03-text-and-streams/06-pipes.md`
+- [x] `03-text-and-streams/07-here-documents-and-here-strings.md`
+- [x] `03-text-and-streams/08-tee-and-xargs.md`
+- [x] `03-text-and-streams/09-grep-and-basic-regular-expressions.md`
+- [x] `03-text-and-streams/10-sed-stream-editing.md`
+- [x] `03-text-and-streams/11-awk-field-processing.md`
+- [x] `03-text-and-streams/12-cut-sort-uniq-tr-wc-diff.md`
+- [x] `03-text-and-streams/13-nano.md`
+- [x] `03-text-and-streams/14-vim.md`
+- [x] `03-text-and-streams/labs/lab-01-log-triage.md`
+- [x] `03-text-and-streams/labs/lab-02-text-report.md`
+- [x] `03-text-and-streams/labs/lab-03-sed-awk-rewrite.md`
+- [x] `03-text-and-streams/labs/lab-04-vim-rescue.md`
+- [x] `03-text-and-streams/exercises.md`
+- [x] `03-text-and-streams/solutions.md`
+- [x] `03-text-and-streams/quiz.md`
+- [x] `03-text-and-streams/cheatsheet.md`
 - [ ] `scripts/captures/03-text-and-streams.tape` and captures under `assets/captures/03-text-and-streams/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

@@ -259,9 +259,9 @@ Prerequisites: Module 04. Contributes to projects 02 and 05.
 
 Labs:
 
-- Lab 01: Build a shared team directory (`05-permissions/labs/lab-01-shared-team-directory.md`)
-- Lab 02: Break permissions and repair them (`05-permissions/labs/lab-02-break-and-fix-permissions.md`)
-- Lab 03: Grant one privilege with capabilities (`05-permissions/labs/lab-03-capabilities-in-practice.md`)
+- [Lab 01: Build a shared team directory](05-permissions/labs/lab-01-shared-team-directory.md)
+- [Lab 02: Break permissions and repair them](05-permissions/labs/lab-02-break-and-fix-permissions.md)
+- [Lab 03: Grant one privilege with capabilities](05-permissions/labs/lab-03-capabilities-in-practice.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

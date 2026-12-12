@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 04 complete: 58 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 05 complete: 68 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -122,7 +122,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `02-filesystem-and-files/README.md`
 - [x] `03-text-and-streams/README.md`
 - [x] `04-users-and-groups/README.md`
-- [ ] `05-permissions/README.md`
+- [x] `05-permissions/README.md`
 - [ ] `06-processes-and-boot/README.md`
 - [ ] `07-packages-and-software/README.md`
 - [ ] `08-storage/README.md`
@@ -279,24 +279,24 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 05 Permissions (10 lessons, 3 labs)
 
-- [ ] `05-permissions/README.md`
-- [ ] `05-permissions/01-rwx-on-files.md`
-- [ ] `05-permissions/02-rwx-on-directories.md`
-- [ ] `05-permissions/03-symbolic-and-numeric-modes.md`
-- [ ] `05-permissions/04-chmod-chown-chgrp.md`
-- [ ] `05-permissions/05-umask-and-default-permissions.md`
-- [ ] `05-permissions/06-suid.md`
-- [ ] `05-permissions/07-sgid-and-directory-inheritance.md`
-- [ ] `05-permissions/08-sticky-bit-and-shared-directories.md`
-- [ ] `05-permissions/09-access-control-lists.md`
-- [ ] `05-permissions/10-file-attributes-and-capabilities.md`
-- [ ] `05-permissions/labs/lab-01-shared-team-directory.md`
-- [ ] `05-permissions/labs/lab-02-break-and-fix-permissions.md`
-- [ ] `05-permissions/labs/lab-03-capabilities-in-practice.md`
-- [ ] `05-permissions/exercises.md`
-- [ ] `05-permissions/solutions.md`
-- [ ] `05-permissions/quiz.md`
-- [ ] `05-permissions/cheatsheet.md`
+- [x] `05-permissions/README.md`
+- [x] `05-permissions/01-rwx-on-files.md`
+- [x] `05-permissions/02-rwx-on-directories.md`
+- [x] `05-permissions/03-symbolic-and-numeric-modes.md`
+- [x] `05-permissions/04-chmod-chown-chgrp.md`
+- [x] `05-permissions/05-umask-and-default-permissions.md`
+- [x] `05-permissions/06-suid.md`
+- [x] `05-permissions/07-sgid-and-directory-inheritance.md`
+- [x] `05-permissions/08-sticky-bit-and-shared-directories.md`
+- [x] `05-permissions/09-access-control-lists.md`
+- [x] `05-permissions/10-file-attributes-and-capabilities.md`
+- [x] `05-permissions/labs/lab-01-shared-team-directory.md`
+- [x] `05-permissions/labs/lab-02-break-and-fix-permissions.md`
+- [x] `05-permissions/labs/lab-03-capabilities-in-practice.md`
+- [x] `05-permissions/exercises.md`
+- [x] `05-permissions/solutions.md`
+- [x] `05-permissions/quiz.md`
+- [x] `05-permissions/cheatsheet.md`
 - [ ] `scripts/captures/05-permissions.tape` and captures under `assets/captures/05-permissions/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

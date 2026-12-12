@@ -1,0 +1,18 @@
+# Debian-family command lab. The tag tracks the course baseline.
+FROM ubuntu:26.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends \
+      bash coreutils findutils grep sed gawk procps psmisc less vim-tiny nano \
+      iproute2 iputils-ping dnsutils curl wget ca-certificates openssh-client \
+      rsync tar gzip xz-utils file tree sudo man-db manpages \
+      systemd systemd-sysv dbus \
+      python3 python3-venv shellcheck \
+ && rm -rf /var/lib/apt/lists/*
+
+RUN useradd -m -s /bin/bash student && echo 'student ALL=(ALL) NOPASSWD:ALL' > /etc/sudoers.d/student
+
+WORKDIR /work
+USER student
+CMD ["sleep", "infinity"]

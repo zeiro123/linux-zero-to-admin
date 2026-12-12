@@ -39,3 +39,21 @@ Sought but not confirmed on an official page, so the repository does not state t
 2. Third-party pages were used only to locate official pages, never as the final authority.
 3. Version numbers in lessons are produced by commands on the reader's system during verification, not typed from a table.
 4. Links added to `resources/` are opened before they are added and recorded in `resources/link-check-log.md` with the date checked.
+
+## Environment verification, 12 December 2026
+
+Commands and outputs used in the published lessons were produced in these environments, not typed from memory.
+
+| Environment | Version observed | Used for |
+|---|---|---|
+| WSL2 Ubuntu | 26.04.1 LTS (Resolute Raccoon), kernel 6.18.58.1-microsoft-standard-WSL2 | shell output in lessons 00.01, 00.02, 00.04 and 00.07; checksum demonstrations |
+| Docker | client and server 29.9.3 | container output in lesson 00.08 |
+| `ubuntu:26.04` image | Ubuntu 26.04.1 LTS | container lesson; lab environment |
+| `rockylinux/rockylinux:10` image | Rocky Linux 10.3 (Red Quartz), dnf 4.20.0 | lesson 00.05 output; lab environment |
+| `kalilinux/kali-rolling` image | Kali GNU/Linux Rolling, VERSION_ID 2026.4 | lesson 00.06 output |
+| GNU coreutils 9.4 (Ubuntu 24.04 image) | `sha256sum -c` exit status 1 on mismatch | lesson 00.04 comparison |
+| uutils coreutils 0.8.0 (Ubuntu 26.04.1) | `sha256sum -c` exit status 0 on mismatch, text reports FAILED | lesson 00.04 warning |
+| ShellCheck (koalaman/shellcheck:stable image) | no findings at warning level | scripts |
+| mermaid-cli (minlag/mermaid-cli image) | 8 of 8 diagrams rendered | lesson diagrams |
+
+Three vendor checksum lines from `https://releases.ubuntu.com/26.04/SHA256SUMS` are quoted verbatim in lesson 00.04 as an example of the published file format.

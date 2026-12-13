@@ -292,10 +292,10 @@ Prerequisites: Module 05. Contributes to projects 03, 09 and 12.
 
 Labs:
 
-- Lab 01: Map the boot process on your own system (`06-processes-and-boot/labs/lab-01-map-the-boot.md`)
-- Lab 02: Write and harden a systemd service (`06-processes-and-boot/labs/lab-02-write-a-service.md`)
-- Lab 03: Signal workshop (`06-processes-and-boot/labs/lab-03-signal-workshop.md`)
-- Lab 04: Diagnose a service that will not start (`06-processes-and-boot/labs/lab-04-recover-a-failed-service.md`)
+- [Lab 01: Map the boot process on your own system](06-processes-and-boot/labs/lab-01-map-the-boot.md)
+- [Lab 02: Write and harden a systemd service](06-processes-and-boot/labs/lab-02-write-a-service.md)
+- [Lab 03: Signal workshop](06-processes-and-boot/labs/lab-03-signal-workshop.md)
+- [Lab 04: Diagnose a service that will not start](06-processes-and-boot/labs/lab-04-recover-a-failed-service.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

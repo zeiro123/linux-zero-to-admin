@@ -39,3 +39,10 @@ Honest list of what is unverified, untested or missing. Nothing here is a defect
 ## Environment findings worth knowing
 
 Lesson 00.04 documents a real difference between checksum implementations: GNU coreutils 9.4 returns exit status 1 when `sha256sum -c` reports `FAILED`, while the uutils implementation shipped as `/usr/bin/sha256sum` on Ubuntu 26.04.1 in this lab returned 0. A script that trusts only the exit status would treat a tampered file as verified. Both behaviours were observed on real systems and are quoted in the lesson. Other distributions should be checked before relying on the exit status anywhere in their own automation.
+
+## Link checker: gnu.org returns 403 to scripted requests
+
+- Status: open, accepted
+- First seen: module 03 link check, re-confirmed 13 Dec 2026
+- Detail: `https://www.gnu.org/software/sed/manual/sed.html` returns HTTP 403 to the link checker and to `curl` with a normal user agent, while the page is reachable from a browser. The checker records it as one bad URL; the page itself is correct.
+- Action: none, unless gnu.org changes policy. The alternative would be linking to a mirror, which is worse for readers.

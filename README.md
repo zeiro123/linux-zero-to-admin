@@ -42,7 +42,7 @@ By the end you can install and harden a Linux server, manage users, storage, net
 | 03 | [Text and streams](03-text-and-streams/README.md) | 14 | Complete: 14 lessons, 4 labs, assessment |
 | 04 | [Users and groups](04-users-and-groups/README.md) | 11 | Complete: 11 lessons, 3 labs, assessment |
 | 05 | [Permissions](05-permissions/README.md) | 10 | Complete: 10 lessons, 3 labs, assessment |
-| 06 | [Processes and boot](06-processes-and-boot/README.md) | 14 | Planned |
+| 06 | [Processes and boot](06-processes-and-boot/README.md) | 14 | Complete: 14 lessons, 4 labs, assessment |
 | 07 | [Packages and software](07-packages-and-software/README.md) | 9 | Planned |
 | 08 | [Storage](08-storage/README.md) | 15 | Planned |
 | 09 | [Networking](09-networking/README.md) | 18 | Planned |

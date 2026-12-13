@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 05 complete: 68 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 06 complete: 82 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -123,7 +123,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `03-text-and-streams/README.md`
 - [x] `04-users-and-groups/README.md`
 - [x] `05-permissions/README.md`
-- [ ] `06-processes-and-boot/README.md`
+- [x] `06-processes-and-boot/README.md`
 - [ ] `07-packages-and-software/README.md`
 - [ ] `08-storage/README.md`
 - [ ] `09-networking/README.md`
@@ -304,29 +304,29 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 06 Processes and boot (14 lessons, 4 labs)
 
-- [ ] `06-processes-and-boot/README.md`
-- [ ] `06-processes-and-boot/01-firmware-uefi-and-post.md`
-- [ ] `06-processes-and-boot/02-bootloader-and-grub.md`
-- [ ] `06-processes-and-boot/03-kernel-and-initramfs.md`
-- [ ] `06-processes-and-boot/04-systemd-as-pid-1.md`
+- [x] `06-processes-and-boot/README.md`
+- [x] `06-processes-and-boot/01-firmware-uefi-and-post.md`
+- [x] `06-processes-and-boot/02-bootloader-and-grub.md`
+- [x] `06-processes-and-boot/03-kernel-and-initramfs.md`
+- [x] `06-processes-and-boot/04-systemd-as-pid-1.md`
 - [ ] `06-processes-and-boot/05-processes-threads-states.md`
 - [ ] `06-processes-and-boot/06-ps-top-htop.md`
-- [ ] `06-processes-and-boot/07-signals-and-kill.md`
-- [ ] `06-processes-and-boot/08-jobs-and-terminal-control.md`
-- [ ] `06-processes-and-boot/09-nice-and-renice.md`
+- [x] `06-processes-and-boot/07-signals-and-kill.md`
+- [x] `06-processes-and-boot/08-jobs-and-terminal-control.md`
+- [x] `06-processes-and-boot/09-nice-and-renice.md`
 - [ ] `06-processes-and-boot/10-systemd-units-and-targets.md`
-- [ ] `06-processes-and-boot/11-writing-a-systemd-service.md`
-- [ ] `06-processes-and-boot/12-systemd-timers.md`
-- [ ] `06-processes-and-boot/13-journalctl.md`
-- [ ] `06-processes-and-boot/14-rsyslog-and-logrotate.md`
-- [ ] `06-processes-and-boot/labs/lab-01-map-the-boot.md`
-- [ ] `06-processes-and-boot/labs/lab-02-write-a-service.md`
-- [ ] `06-processes-and-boot/labs/lab-03-signal-workshop.md`
-- [ ] `06-processes-and-boot/labs/lab-04-recover-a-failed-service.md`
-- [ ] `06-processes-and-boot/exercises.md`
-- [ ] `06-processes-and-boot/solutions.md`
-- [ ] `06-processes-and-boot/quiz.md`
-- [ ] `06-processes-and-boot/cheatsheet.md`
+- [x] `06-processes-and-boot/11-writing-a-systemd-service.md`
+- [x] `06-processes-and-boot/12-systemd-timers.md`
+- [x] `06-processes-and-boot/13-journalctl.md`
+- [x] `06-processes-and-boot/14-rsyslog-and-logrotate.md`
+- [x] `06-processes-and-boot/labs/lab-01-map-the-boot.md`
+- [x] `06-processes-and-boot/labs/lab-02-write-a-service.md`
+- [x] `06-processes-and-boot/labs/lab-03-signal-workshop.md`
+- [x] `06-processes-and-boot/labs/lab-04-recover-a-failed-service.md`
+- [x] `06-processes-and-boot/exercises.md`
+- [x] `06-processes-and-boot/solutions.md`
+- [x] `06-processes-and-boot/quiz.md`
+- [x] `06-processes-and-boot/cheatsheet.md`
 - [ ] `scripts/captures/06-processes-and-boot.tape` and captures under `assets/captures/06-processes-and-boot/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

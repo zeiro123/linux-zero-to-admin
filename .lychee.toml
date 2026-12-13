@@ -9,4 +9,8 @@ exclude = [
   "https://github.com/zeiro123/linux-zero-to-admin.git",
   "https://localhost",
   "http://localhost",
+  # Reserved documentation domains (RFC 2606): placeholders, never resolvable by design
+  "https?://[^\\s]*\\.invalid[^\\s]*",
+  "https?://example\\.com[^\\s]*",
+  "https?://example\\.org[^\\s]*",
 ]

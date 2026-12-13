@@ -321,9 +321,9 @@ Prerequisites: Module 06. Contributes to projects 09 and 12.
 
 Labs:
 
-- Lab 01: Install, verify and remove a package (`07-packages-and-software/labs/lab-01-install-and-verify.md`)
-- Lab 02: Add a repository and its key safely (`07-packages-and-software/labs/lab-02-add-a-third-party-repository.md`)
-- Lab 03: Build a small package (`07-packages-and-software/labs/lab-03-build-a-package.md`)
+- [Lab 01: Install, verify and remove a package](07-packages-and-software/labs/lab-01-install-and-verify.md)
+- [Lab 02: Add a repository and its key safely](07-packages-and-software/labs/lab-02-add-a-third-party-repository.md)
+- [Lab 03: Build a small package](07-packages-and-software/labs/lab-03-build-a-package.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

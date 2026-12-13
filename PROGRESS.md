@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 06 complete: 82 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 07 complete: 91 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -124,7 +124,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `04-users-and-groups/README.md`
 - [x] `05-permissions/README.md`
 - [x] `06-processes-and-boot/README.md`
-- [ ] `07-packages-and-software/README.md`
+- [x] `07-packages-and-software/README.md`
 - [ ] `08-storage/README.md`
 - [ ] `09-networking/README.md`
 - [ ] `10-remote-access/README.md`
@@ -334,23 +334,23 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 07 Packages and software (9 lessons, 3 labs)
 
-- [ ] `07-packages-and-software/README.md`
-- [ ] `07-packages-and-software/01-package-management-concepts.md`
-- [ ] `07-packages-and-software/02-apt-and-dpkg.md`
-- [ ] `07-packages-and-software/03-dnf-and-rpm.md`
-- [ ] `07-packages-and-software/04-repositories-and-signing-keys.md`
-- [ ] `07-packages-and-software/05-snap-and-flatpak.md`
-- [ ] `07-packages-and-software/06-building-from-source.md`
-- [ ] `07-packages-and-software/07-building-deb-and-rpm-packages.md`
-- [ ] `07-packages-and-software/08-patching-and-update-strategy.md`
-- [ ] `07-packages-and-software/09-third-party-repositories-and-supply-chain.md`
-- [ ] `07-packages-and-software/labs/lab-01-install-and-verify.md`
-- [ ] `07-packages-and-software/labs/lab-02-add-a-third-party-repository.md`
-- [ ] `07-packages-and-software/labs/lab-03-build-a-package.md`
-- [ ] `07-packages-and-software/exercises.md`
-- [ ] `07-packages-and-software/solutions.md`
-- [ ] `07-packages-and-software/quiz.md`
-- [ ] `07-packages-and-software/cheatsheet.md`
+- [x] `07-packages-and-software/README.md`
+- [x] `07-packages-and-software/01-package-management-concepts.md`
+- [x] `07-packages-and-software/02-apt-and-dpkg.md`
+- [x] `07-packages-and-software/03-dnf-and-rpm.md`
+- [x] `07-packages-and-software/04-repositories-and-signing-keys.md`
+- [x] `07-packages-and-software/05-snap-and-flatpak.md`
+- [x] `07-packages-and-software/06-building-from-source.md`
+- [x] `07-packages-and-software/07-building-deb-and-rpm-packages.md`
+- [x] `07-packages-and-software/08-patching-and-update-strategy.md`
+- [x] `07-packages-and-software/09-third-party-repositories-and-supply-chain.md`
+- [x] `07-packages-and-software/labs/lab-01-install-and-verify.md`
+- [x] `07-packages-and-software/labs/lab-02-add-a-third-party-repository.md`
+- [x] `07-packages-and-software/labs/lab-03-build-a-package.md`
+- [x] `07-packages-and-software/exercises.md`
+- [x] `07-packages-and-software/solutions.md`
+- [x] `07-packages-and-software/quiz.md`
+- [x] `07-packages-and-software/cheatsheet.md`
 - [ ] `scripts/captures/07-packages-and-software.tape` and captures under `assets/captures/07-packages-and-software/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

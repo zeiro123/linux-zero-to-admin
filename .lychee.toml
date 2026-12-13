@@ -13,4 +13,7 @@ exclude = [
   "https?://[^\\s]*\\.invalid[^\\s]*",
   "https?://example\\.com[^\\s]*",
   "https?://example\\.org[^\\s]*",
+  # Correct and authoritative, but the host times out from CI runners and from
+  # several networks. Excluded rather than removed; see MAINTAINERS/OPEN-ISSUES.md.
+  "https://www.tuhs.org/",
 ]

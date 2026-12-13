@@ -46,3 +46,10 @@ Lesson 00.04 documents a real difference between checksum implementations: GNU c
 - First seen: module 03 link check, re-confirmed 13 Dec 2026
 - Detail: `https://www.gnu.org/software/sed/manual/sed.html` returns HTTP 403 to the link checker and to `curl` with a normal user agent, while the page is reachable from a browser. The checker records it as one bad URL; the page itself is correct.
 - Action: none, unless gnu.org changes policy. The alternative would be linking to a mirror, which is worse for readers.
+
+## Link checker: tuhs.org times out
+
+- Status: open, accepted
+- First seen: 13 Dec 2026, on the module 07 pull request
+- Detail: `https://www.tuhs.org/` is the authoritative Unix history archive and is linked from `01-linux-foundations/02-unix-gnu-and-linux-history.md`. It returned 200 during earlier checks, but now times out from both the CI runner and this network, twice per run.
+- Action: excluded in `.lychee.toml` with a comment. The link is kept because the source is correct; re-test periodically and remove the exclusion if the host recovers.

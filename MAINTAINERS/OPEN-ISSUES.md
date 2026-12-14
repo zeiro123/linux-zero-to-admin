@@ -60,3 +60,9 @@ Lesson 00.04 documents a real difference between checksum implementations: GNU c
 - Detail: the container used for module 08 captures has no `udev`, so `lvcreate` fails with "device not cleared"; the WSL kernel has no `md_mod`, so `mdadm --create` cannot run; swap on an overlay root is rejected by `swapon`; and NFS needs two hosts with the kernel module.
 - What the lessons do instead: LVM and RAID lessons quote the real failure output and then teach the documented command sequence, marking clearly that it must be practised in a VM. The lab headers repeat the requirement.
 - Action: re-capture LVM, RAID, NFS and swap on the module 00 VirtualBox VM before Phase 5, and replace the explanatory paragraphs with real transcripts.
+
+## Link checker: hosts that throttle CI runners
+
+- Status: open, accepted
+- Detail: `gnu.org` times out and `csrc.nist.gov` answers 503 to the CI runner while both resolve from a browser. Both hosts are excluded in `.lychee.toml` with the reason inline, joining `tuhs.org`.
+- Risk of the exclusion: a page on one of those hosts could break without CI noticing. Mitigation: the external URL list is re-checked manually at each phase gate, and Phase 5 verification includes a full pass with a browser user agent.

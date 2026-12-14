@@ -20,4 +20,7 @@ exclude = [
   # the pages resolve in a browser. Excluded rather than replaced: these are the
   # authoritative manuals for the tools taught here.
   "https?://(www\\.)?gnu\\.org/.*",
+  # csrc.nist.gov answers 503 to burst requests from CI runners, then resolves
+  # normally. Excluded rather than removed; see MAINTAINERS/OPEN-ISSUES.md.
+  "https?://csrc\\.nist\\.gov/.*",
 ]

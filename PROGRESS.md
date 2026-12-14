@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 08 complete: 106 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 09 complete: 124 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -126,7 +126,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `06-processes-and-boot/README.md`
 - [x] `07-packages-and-software/README.md`
 - [x] `08-storage/README.md`
-- [ ] `09-networking/README.md`
+- [x] `09-networking/README.md`
 - [ ] `10-remote-access/README.md`
 - [ ] `11-shell-scripting/README.md`
 - [ ] `12-servers-and-services/README.md`
@@ -390,34 +390,34 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 09 Networking (18 lessons, 5 labs)
 
-- [ ] `09-networking/README.md`
-- [ ] `09-networking/01-osi-and-tcp-ip-models.md`
-- [ ] `09-networking/02-mac-addresses-and-ethernet.md`
-- [ ] `09-networking/03-ipv4-addressing.md`
-- [ ] `09-networking/04-cidr-and-subnetting-worked-examples.md`
-- [ ] `09-networking/05-ipv6-addressing.md`
-- [ ] `09-networking/06-arp-icmp-tcp-udp.md`
-- [ ] `09-networking/07-ports-and-services.md`
-- [ ] `09-networking/08-routing-and-nat.md`
-- [ ] `09-networking/09-dns-concepts.md`
-- [ ] `09-networking/10-dhcp-concepts.md`
-- [ ] `09-networking/11-hosts-resolv-conf-and-nsswitch.md`
-- [ ] `09-networking/12-ip-and-ss.md`
-- [ ] `09-networking/13-ping-traceroute-mtr-dig-curl.md`
-- [ ] `09-networking/14-tcpdump.md`
-- [ ] `09-networking/15-nmcli-networkmanager.md`
-- [ ] `09-networking/16-netplan-systemd-networkd.md`
-- [ ] `09-networking/17-bonding-vlans-and-bridges.md`
-- [ ] `09-networking/18-network-troubleshooting-method.md`
-- [ ] `09-networking/labs/lab-01-address-and-route-a-host.md`
-- [ ] `09-networking/labs/lab-02-subnetting-drill.md`
-- [ ] `09-networking/labs/lab-03-two-host-network.md`
-- [ ] `09-networking/labs/lab-04-capture-and-read.md`
-- [ ] `09-networking/labs/lab-05-break-dns.md`
-- [ ] `09-networking/exercises.md`
-- [ ] `09-networking/solutions.md`
-- [ ] `09-networking/quiz.md`
-- [ ] `09-networking/cheatsheet.md`
+- [x] `09-networking/README.md`
+- [x] `09-networking/01-osi-and-tcp-ip-models.md`
+- [x] `09-networking/02-mac-addresses-and-ethernet.md`
+- [x] `09-networking/03-ipv4-addressing.md`
+- [x] `09-networking/04-cidr-and-subnetting-worked-examples.md`
+- [x] `09-networking/05-ipv6-addressing.md`
+- [x] `09-networking/06-arp-icmp-tcp-udp.md`
+- [x] `09-networking/07-ports-and-services.md`
+- [x] `09-networking/08-routing-and-nat.md`
+- [x] `09-networking/09-dns-concepts.md`
+- [x] `09-networking/10-dhcp-concepts.md`
+- [x] `09-networking/11-hosts-resolv-conf-and-nsswitch.md`
+- [x] `09-networking/12-ip-and-ss.md`
+- [x] `09-networking/13-ping-traceroute-mtr-dig-curl.md`
+- [x] `09-networking/14-tcpdump.md`
+- [x] `09-networking/15-nmcli-networkmanager.md`
+- [x] `09-networking/16-netplan-systemd-networkd.md`
+- [x] `09-networking/17-bonding-vlans-and-bridges.md`
+- [x] `09-networking/18-network-troubleshooting-method.md`
+- [x] `09-networking/labs/lab-01-address-and-route-a-host.md`
+- [x] `09-networking/labs/lab-02-subnetting-drill.md`
+- [x] `09-networking/labs/lab-03-two-host-network.md`
+- [x] `09-networking/labs/lab-04-capture-and-read.md`
+- [x] `09-networking/labs/lab-05-break-dns.md`
+- [x] `09-networking/exercises.md`
+- [x] `09-networking/solutions.md`
+- [x] `09-networking/quiz.md`
+- [x] `09-networking/cheatsheet.md`
 - [ ] `scripts/captures/09-networking.tape` and captures under `assets/captures/09-networking/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

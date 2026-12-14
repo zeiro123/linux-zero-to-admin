@@ -394,11 +394,11 @@ Prerequisites: Modules 02 and 06. Contributes to projects 05, 07 and 12.
 
 Labs:
 
-- Lab 01: Address and route a host by hand (`09-networking/labs/lab-01-address-and-route-a-host.md`)
-- Lab 02: Subnetting drill with ipcalc (`09-networking/labs/lab-02-subnetting-drill.md`)
-- Lab 03: Build a two-host network with a router (`09-networking/labs/lab-03-two-host-network.md`)
-- Lab 04: Capture and read a TCP handshake (`09-networking/labs/lab-04-capture-and-read.md`)
-- Lab 05: Break DNS and find the failure (`09-networking/labs/lab-05-break-dns.md`)
+- [Lab 01: Address and route a host by hand](09-networking/labs/lab-01-address-and-route-a-host.md)
+- [Lab 02: Subnetting drill with ipcalc](09-networking/labs/lab-02-subnetting-drill.md)
+- [Lab 03: Build a two-host network with a router](09-networking/labs/lab-03-two-host-network.md)
+- [Lab 04: Capture and read a TCP handshake](09-networking/labs/lab-04-capture-and-read.md)
+- [Lab 05: Break DNS and find the failure](09-networking/labs/lab-05-break-dns.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

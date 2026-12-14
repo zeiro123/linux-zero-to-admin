@@ -90,7 +90,7 @@ bash -c 'tmp=$(mktemp); trap "rm -f $tmp; echo cleaned" EXIT; echo "work in $tmp
 ```
 
 ```text
-work in /tmp/tmp.XXXX
+work in /tmp/tmp.<random>
 cleaned
 ```
 

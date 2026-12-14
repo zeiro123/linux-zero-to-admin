@@ -27,4 +27,8 @@ exclude = [
   # csrc.nist.gov answers 503 to burst requests from CI runners, then resolves
   # normally. Excluded rather than removed; see MAINTAINERS/OPEN-ISSUES.md.
   "https?://csrc\\.nist\\.gov/.*",
+  # virtualbox.org answers 410 to GitHub runner IPs while the same URLs return
+  # 200 to curl with a browser user agent from elsewhere. The user agent alone
+  # did not fix it, so the host is excluded; see MAINTAINERS/OPEN-ISSUES.md.
+  "https?://(www\\.)?virtualbox\\.org/.*",
 ]

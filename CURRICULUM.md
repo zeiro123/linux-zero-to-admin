@@ -423,9 +423,9 @@ Prerequisites: Module 09. Contributes to project 05.
 
 Labs:
 
-- Lab 01: Set up key-based login and disable passwords (`10-remote-access/labs/lab-01-key-based-login.md`)
-- Lab 02: Sync a tree with rsync and verify it (`10-remote-access/labs/lab-02-rsync-backup.md`)
-- Lab 03: Reach a service through an SSH tunnel (`10-remote-access/labs/lab-03-tunnel-a-service.md`)
+- [Lab 01: Set up key-based login and disable passwords](10-remote-access/labs/lab-01-key-based-login.md)
+- [Lab 02: Sync a tree with rsync and verify it](10-remote-access/labs/lab-02-rsync-backup.md)
+- [Lab 03: Reach a service through an SSH tunnel](10-remote-access/labs/lab-03-tunnel-a-service.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

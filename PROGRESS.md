@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 09 complete: 124 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 10 complete: 132 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -127,7 +127,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `07-packages-and-software/README.md`
 - [x] `08-storage/README.md`
 - [x] `09-networking/README.md`
-- [ ] `10-remote-access/README.md`
+- [x] `10-remote-access/README.md`
 - [ ] `11-shell-scripting/README.md`
 - [ ] `12-servers-and-services/README.md`
 - [ ] `13-security/README.md`
@@ -425,22 +425,22 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 10 Remote access (8 lessons, 3 labs)
 
-- [ ] `10-remote-access/README.md`
-- [ ] `10-remote-access/01-ssh-protocol-and-handshake.md`
-- [ ] `10-remote-access/02-keys-and-key-management.md`
-- [ ] `10-remote-access/03-ssh-config.md`
-- [ ] `10-remote-access/04-sshd-hardening.md`
-- [ ] `10-remote-access/05-scp-and-sftp.md`
-- [ ] `10-remote-access/06-rsync.md`
-- [ ] `10-remote-access/07-tunnels-and-port-forwarding.md`
-- [ ] `10-remote-access/08-tmux.md`
-- [ ] `10-remote-access/labs/lab-01-key-based-login.md`
-- [ ] `10-remote-access/labs/lab-02-rsync-backup.md`
-- [ ] `10-remote-access/labs/lab-03-tunnel-a-service.md`
-- [ ] `10-remote-access/exercises.md`
-- [ ] `10-remote-access/solutions.md`
-- [ ] `10-remote-access/quiz.md`
-- [ ] `10-remote-access/cheatsheet.md`
+- [x] `10-remote-access/README.md`
+- [x] `10-remote-access/01-ssh-protocol-and-handshake.md`
+- [x] `10-remote-access/02-keys-and-key-management.md`
+- [x] `10-remote-access/03-ssh-config.md`
+- [x] `10-remote-access/04-sshd-hardening.md`
+- [x] `10-remote-access/05-scp-and-sftp.md`
+- [x] `10-remote-access/06-rsync.md`
+- [x] `10-remote-access/07-tunnels-and-port-forwarding.md`
+- [x] `10-remote-access/08-tmux.md`
+- [x] `10-remote-access/labs/lab-01-key-based-login.md`
+- [x] `10-remote-access/labs/lab-02-rsync-backup.md`
+- [x] `10-remote-access/labs/lab-03-tunnel-a-service.md`
+- [x] `10-remote-access/exercises.md`
+- [x] `10-remote-access/solutions.md`
+- [x] `10-remote-access/quiz.md`
+- [x] `10-remote-access/cheatsheet.md`
 - [ ] `scripts/captures/10-remote-access.tape` and captures under `assets/captures/10-remote-access/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

@@ -457,10 +457,10 @@ Prerequisites: Modules 03 and 05. Contributes to every project; project 01 and 0
 
 Labs:
 
-- Lab 01: Write, harden and lint a first script (`11-shell-scripting/labs/lab-01-first-script.md`)
-- Lab 02: Build an argument-driven tool (`11-shell-scripting/labs/lab-02-argument-driven-tool.md`)
-- Lab 03: Schedule a script with a systemd timer (`11-shell-scripting/labs/lab-03-schedule-with-a-timer.md`)
-- Lab 04: Review a broken script and fix it (`11-shell-scripting/labs/lab-04-script-review.md`)
+- [Lab 01: Write, harden and lint a first script](11-shell-scripting/labs/lab-01-first-script.md)
+- [Lab 02: Build an argument-driven tool](11-shell-scripting/labs/lab-02-argument-driven-tool.md)
+- [Lab 03: Schedule a script with a systemd timer](11-shell-scripting/labs/lab-03-schedule-with-a-timer.md)
+- [Lab 04: Review a broken script and fix it](11-shell-scripting/labs/lab-04-script-review.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

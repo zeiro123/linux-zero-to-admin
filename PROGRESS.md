@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 10 complete: 132 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 11 complete: 147 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -128,7 +128,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `08-storage/README.md`
 - [x] `09-networking/README.md`
 - [x] `10-remote-access/README.md`
-- [ ] `11-shell-scripting/README.md`
+- [x] `11-shell-scripting/README.md`
 - [ ] `12-servers-and-services/README.md`
 - [ ] `13-security/README.md`
 - [ ] `14-devops/README.md`
@@ -448,30 +448,30 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 11 Shell scripting (15 lessons, 4 labs)
 
-- [ ] `11-shell-scripting/README.md`
-- [ ] `11-shell-scripting/01-shebang-and-execution.md`
-- [ ] `11-shell-scripting/02-variables-and-quoting.md`
-- [ ] `11-shell-scripting/03-arguments-and-exit-codes.md`
-- [ ] `11-shell-scripting/04-conditionals-and-tests.md`
-- [ ] `11-shell-scripting/05-loops.md`
-- [ ] `11-shell-scripting/06-functions.md`
-- [ ] `11-shell-scripting/07-arrays.md`
-- [ ] `11-shell-scripting/08-user-input-and-read.md`
-- [ ] `11-shell-scripting/09-error-handling-and-set-options.md`
-- [ ] `11-shell-scripting/10-debugging-and-shellcheck.md`
-- [ ] `11-shell-scripting/11-cron-and-at.md`
-- [ ] `11-shell-scripting/12-systemd-timers-for-scripts.md`
-- [ ] `11-shell-scripting/13-python-for-administrators.md`
-- [ ] `11-shell-scripting/14-practical-scripts-part-1.md`
-- [ ] `11-shell-scripting/15-practical-scripts-part-2.md`
-- [ ] `11-shell-scripting/labs/lab-01-first-script.md`
-- [ ] `11-shell-scripting/labs/lab-02-argument-driven-tool.md`
-- [ ] `11-shell-scripting/labs/lab-03-schedule-with-a-timer.md`
-- [ ] `11-shell-scripting/labs/lab-04-script-review.md`
-- [ ] `11-shell-scripting/exercises.md`
-- [ ] `11-shell-scripting/solutions.md`
-- [ ] `11-shell-scripting/quiz.md`
-- [ ] `11-shell-scripting/cheatsheet.md`
+- [x] `11-shell-scripting/README.md`
+- [x] `11-shell-scripting/01-shebang-and-execution.md`
+- [x] `11-shell-scripting/02-variables-and-quoting.md`
+- [x] `11-shell-scripting/03-arguments-and-exit-codes.md`
+- [x] `11-shell-scripting/04-conditionals-and-tests.md`
+- [x] `11-shell-scripting/05-loops.md`
+- [x] `11-shell-scripting/06-functions.md`
+- [x] `11-shell-scripting/07-arrays.md`
+- [x] `11-shell-scripting/08-user-input-and-read.md`
+- [x] `11-shell-scripting/09-error-handling-and-set-options.md`
+- [x] `11-shell-scripting/10-debugging-and-shellcheck.md`
+- [x] `11-shell-scripting/11-cron-and-at.md`
+- [x] `11-shell-scripting/12-systemd-timers-for-scripts.md`
+- [x] `11-shell-scripting/13-python-for-administrators.md`
+- [x] `11-shell-scripting/14-practical-scripts-part-1.md`
+- [x] `11-shell-scripting/15-practical-scripts-part-2.md`
+- [x] `11-shell-scripting/labs/lab-01-first-script.md`
+- [x] `11-shell-scripting/labs/lab-02-argument-driven-tool.md`
+- [x] `11-shell-scripting/labs/lab-03-schedule-with-a-timer.md`
+- [x] `11-shell-scripting/labs/lab-04-script-review.md`
+- [x] `11-shell-scripting/exercises.md`
+- [x] `11-shell-scripting/solutions.md`
+- [x] `11-shell-scripting/quiz.md`
+- [x] `11-shell-scripting/cheatsheet.md`
 - [ ] `scripts/captures/11-shell-scripting.tape` and captures under `assets/captures/11-shell-scripting/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

@@ -3,10 +3,28 @@ max_retries = 2
 retry_wait_time = 2
 timeout = 20
 accept = [200, 206, 301, 302, 403, 429]
+# Some hosts answer 410 or 503 to non-browser user agents while serving the same
+# URL normally to a browser. Identify as a browser so the check tests the page,
+# not the client.
+user_agent = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 exclude_path = ["templates/"]
 exclude = [
   "https://github.com/zeiro123/linux-zero-to-admin",
   "https://github.com/zeiro123/linux-zero-to-admin.git",
   "https://localhost",
   "http://localhost",
+  # Reserved documentation domains (RFC 2606): placeholders, never resolvable by design
+  "https?://[^\\s]*\\.invalid[^\\s]*",
+  "https?://example\\.com[^\\s]*",
+  "https?://example\\.org[^\\s]*",
+  # Correct and authoritative, but the host times out from CI runners and from
+  # several networks. Excluded rather than removed; see MAINTAINERS/OPEN-ISSUES.md.
+  "https://www.tuhs.org/",
+  # gnu.org serves 403 to scripted clients and times out from CI runners, while
+  # the pages resolve in a browser. Excluded rather than replaced: these are the
+  # authoritative manuals for the tools taught here.
+  "https?://(www\\.)?gnu\\.org/.*",
+  # csrc.nist.gov answers 503 to burst requests from CI runners, then resolves
+  # normally. Excluded rather than removed; see MAINTAINERS/OPEN-ISSUES.md.
+  "https?://csrc\\.nist\\.gov/.*",
 ]

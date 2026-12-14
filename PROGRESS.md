@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 11 complete: 147 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 12 complete: 162 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -129,7 +129,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `09-networking/README.md`
 - [x] `10-remote-access/README.md`
 - [x] `11-shell-scripting/README.md`
-- [ ] `12-servers-and-services/README.md`
+- [x] `12-servers-and-services/README.md`
 - [ ] `13-security/README.md`
 - [ ] `14-devops/README.md`
 - [ ] `15-datacenter-and-operations/README.md`
@@ -479,30 +479,30 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 12 Servers and services (15 lessons, 4 labs)
 
-- [ ] `12-servers-and-services/README.md`
-- [ ] `12-servers-and-services/01-the-service-lifecycle.md`
-- [ ] `12-servers-and-services/02-nginx.md`
-- [ ] `12-servers-and-services/03-apache-httpd.md`
-- [ ] `12-servers-and-services/04-tls-certificates.md`
-- [ ] `12-servers-and-services/05-reverse-proxy-and-load-balancing.md`
-- [ ] `12-servers-and-services/06-dns-server-bind.md`
-- [ ] `12-servers-and-services/07-dhcp-server.md`
-- [ ] `12-servers-and-services/08-file-server.md`
-- [ ] `12-servers-and-services/09-postgresql.md`
-- [ ] `12-servers-and-services/10-mariadb.md`
-- [ ] `12-servers-and-services/11-mail-concepts.md`
-- [ ] `12-servers-and-services/12-ntp-and-chrony.md`
-- [ ] `12-servers-and-services/13-forward-proxy.md`
-- [ ] `12-servers-and-services/14-ldap-and-freeipa.md`
-- [ ] `12-servers-and-services/15-troubleshooting-services.md`
-- [ ] `12-servers-and-services/labs/lab-01-nginx-site-with-tls.md`
-- [ ] `12-servers-and-services/labs/lab-02-reverse-proxy.md`
-- [ ] `12-servers-and-services/labs/lab-03-authoritative-dns.md`
-- [ ] `12-servers-and-services/labs/lab-04-database-backup.md`
-- [ ] `12-servers-and-services/exercises.md`
-- [ ] `12-servers-and-services/solutions.md`
-- [ ] `12-servers-and-services/quiz.md`
-- [ ] `12-servers-and-services/cheatsheet.md`
+- [x] `12-servers-and-services/README.md`
+- [x] `12-servers-and-services/01-the-service-lifecycle.md`
+- [x] `12-servers-and-services/02-nginx.md`
+- [x] `12-servers-and-services/03-apache-httpd.md`
+- [x] `12-servers-and-services/04-tls-certificates.md`
+- [x] `12-servers-and-services/05-reverse-proxy-and-load-balancing.md`
+- [x] `12-servers-and-services/06-dns-server-bind.md`
+- [x] `12-servers-and-services/07-dhcp-server.md`
+- [x] `12-servers-and-services/08-file-server.md`
+- [x] `12-servers-and-services/09-postgresql.md`
+- [x] `12-servers-and-services/10-mariadb.md`
+- [x] `12-servers-and-services/11-mail-concepts.md`
+- [x] `12-servers-and-services/12-ntp-and-chrony.md`
+- [x] `12-servers-and-services/13-forward-proxy.md`
+- [x] `12-servers-and-services/14-ldap-and-freeipa.md`
+- [x] `12-servers-and-services/15-troubleshooting-services.md`
+- [x] `12-servers-and-services/labs/lab-01-nginx-site-with-tls.md`
+- [x] `12-servers-and-services/labs/lab-02-reverse-proxy.md`
+- [x] `12-servers-and-services/labs/lab-03-authoritative-dns.md`
+- [x] `12-servers-and-services/labs/lab-04-database-backup.md`
+- [x] `12-servers-and-services/exercises.md`
+- [x] `12-servers-and-services/solutions.md`
+- [x] `12-servers-and-services/quiz.md`
+- [x] `12-servers-and-services/cheatsheet.md`
 - [ ] `scripts/captures/12-servers-and-services.tape` and captures under `assets/captures/12-servers-and-services/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

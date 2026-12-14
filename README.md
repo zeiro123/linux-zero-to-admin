@@ -48,7 +48,7 @@ By the end you can install and harden a Linux server, manage users, storage, net
 | 09 | [Networking](09-networking/README.md) | 18 | Complete: 18 lessons, 5 labs, assessment |
 | 10 | [Remote access](10-remote-access/README.md) | 8 | Complete: 8 lessons, 3 labs, assessment |
 | 11 | [Shell scripting](11-shell-scripting/README.md) | 15 | Complete: 15 lessons, 4 labs, assessment |
-| 12 | [Servers and services](12-servers-and-services/README.md) | 15 | Planned |
+| 12 | [Servers and services](12-servers-and-services/README.md) | 15 | Complete: 15 lessons, 4 labs, assessment |
 | 13 | [Security](13-security/README.md) | 20 | Planned |
 | 14 | [DevOps](14-devops/README.md) | 12 | Planned |
 | 15 | [Datacenter and operations](15-datacenter-and-operations/README.md) | 12 | Planned |

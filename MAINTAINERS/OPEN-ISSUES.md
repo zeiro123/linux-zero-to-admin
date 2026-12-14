@@ -66,3 +66,9 @@ Lesson 00.04 documents a real difference between checksum implementations: GNU c
 - Status: open, accepted
 - Detail: `gnu.org` times out and `csrc.nist.gov` answers 503 to the CI runner while both resolve from a browser. Both hosts are excluded in `.lychee.toml` with the reason inline, joining `tuhs.org`.
 - Risk of the exclusion: a page on one of those hosts could break without CI noticing. Mitigation: the external URL list is re-checked manually at each phase gate, and Phase 5 verification includes a full pass with a browser user agent.
+
+## Link checker: virtualbox.org answers 410 to runner IPs
+
+- Status: open, accepted
+- Detail: the VirtualBox manual and download pages return HTTP 410 to the link checker from GitHub's runners, and did so again after the browser user agent was configured. From this host, `curl -A "Mozilla/5.0"` on the same URLs returns 200, so the pages exist.
+- Action: the host is excluded in `.lychee.toml` with the reason inline. This is the third host excluded for the same class of behaviour, after `gnu.org` and `csrc.nist.gov`; all three are recorded here so the exclusions can be retried during Phase 5 verification from a different network.

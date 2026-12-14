@@ -53,3 +53,10 @@ Lesson 00.04 documents a real difference between checksum implementations: GNU c
 - First seen: 13 Dec 2026, on the module 07 pull request
 - Detail: `https://www.tuhs.org/` is the authoritative Unix history archive and is linked from `01-linux-foundations/02-unix-gnu-and-linux-history.md`. It returned 200 during earlier checks, but now times out from both the CI runner and this network, twice per run.
 - Action: excluded in `.lychee.toml` with a comment. The link is kept because the source is correct; re-test periodically and remove the exclusion if the host recovers.
+
+## Module 08: LVM, RAID and NFS could not be demonstrated in the capture sandbox
+
+- Status: open, by design of the environment
+- Detail: the container used for module 08 captures has no `udev`, so `lvcreate` fails with "device not cleared"; the WSL kernel has no `md_mod`, so `mdadm --create` cannot run; swap on an overlay root is rejected by `swapon`; and NFS needs two hosts with the kernel module.
+- What the lessons do instead: LVM and RAID lessons quote the real failure output and then teach the documented command sequence, marking clearly that it must be practised in a VM. The lab headers repeat the requirement.
+- Action: re-capture LVM, RAID, NFS and swap on the module 00 VirtualBox VM before Phase 5, and replace the explanatory paragraphs with real transcripts.

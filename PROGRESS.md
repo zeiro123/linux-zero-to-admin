@@ -17,7 +17,7 @@ This file is the task list for the whole repository. Work top to bottom; the fir
 | 0 Plan | Complete, approved 12 December 2026 |
 | 1 Skeleton | Complete |
 | 2 Pilot module 01 | Written, awaiting style approval |
-| 3 Content, 217 lessons across 17 modules | Modules 00 to 07 complete: 91 of 217 lessons |
+| 3 Content, 217 lessons across 17 modules | Modules 00 to 08 complete: 106 of 217 lessons |
 | 4 Extras | Not started |
 | 5 Verification | Not started |
 
@@ -125,7 +125,7 @@ Module folders and READMEs (one branch, one pull request each, from Phase 3 onwa
 - [x] `05-permissions/README.md`
 - [x] `06-processes-and-boot/README.md`
 - [x] `07-packages-and-software/README.md`
-- [ ] `08-storage/README.md`
+- [x] `08-storage/README.md`
 - [ ] `09-networking/README.md`
 - [ ] `10-remote-access/README.md`
 - [ ] `11-shell-scripting/README.md`
@@ -358,31 +358,31 @@ Order: 00, then 02 to 16. Module 01 is finished in Phase 2. For each module: cre
 
 ### Module 08 Storage (15 lessons, 5 labs)
 
-- [ ] `08-storage/README.md`
-- [ ] `08-storage/01-block-devices-and-device-names.md`
-- [ ] `08-storage/02-partitions-mbr-and-gpt.md`
-- [ ] `08-storage/03-filesystems-ext4-xfs-btrfs.md`
-- [ ] `08-storage/04-mkfs-and-mount.md`
-- [ ] `08-storage/05-etc-fstab-and-persistent-mounts.md`
-- [ ] `08-storage/06-swap.md`
-- [ ] `08-storage/07-lvm.md`
-- [ ] `08-storage/08-raid.md`
-- [ ] `08-storage/09-luks-encryption.md`
-- [ ] `08-storage/10-nfs.md`
-- [ ] `08-storage/11-samba.md`
-- [ ] `08-storage/12-iscsi.md`
-- [ ] `08-storage/13-quotas.md`
-- [ ] `08-storage/14-san-nas-and-storage-networks.md`
-- [ ] `08-storage/15-disk-troubleshooting.md`
-- [ ] `08-storage/labs/lab-01-partition-and-format.md`
-- [ ] `08-storage/labs/lab-02-lvm-grow-and-shrink.md`
-- [ ] `08-storage/labs/lab-03-raid-rebuild.md`
-- [ ] `08-storage/labs/lab-04-encrypt-a-volume.md`
-- [ ] `08-storage/labs/lab-05-share-with-nfs.md`
-- [ ] `08-storage/exercises.md`
-- [ ] `08-storage/solutions.md`
-- [ ] `08-storage/quiz.md`
-- [ ] `08-storage/cheatsheet.md`
+- [x] `08-storage/README.md`
+- [x] `08-storage/01-block-devices-and-device-names.md`
+- [x] `08-storage/02-partitions-mbr-and-gpt.md`
+- [x] `08-storage/03-filesystems-ext4-xfs-btrfs.md`
+- [x] `08-storage/04-mkfs-and-mount.md`
+- [x] `08-storage/05-etc-fstab-and-persistent-mounts.md`
+- [x] `08-storage/06-swap.md`
+- [x] `08-storage/07-lvm.md`
+- [x] `08-storage/08-raid.md`
+- [x] `08-storage/09-luks-encryption.md`
+- [x] `08-storage/10-nfs.md`
+- [x] `08-storage/11-samba.md`
+- [x] `08-storage/12-iscsi.md`
+- [x] `08-storage/13-quotas.md`
+- [x] `08-storage/14-san-nas-and-storage-networks.md`
+- [x] `08-storage/15-disk-troubleshooting.md`
+- [x] `08-storage/labs/lab-01-partition-and-format.md`
+- [x] `08-storage/labs/lab-02-lvm-grow-and-shrink.md`
+- [x] `08-storage/labs/lab-03-raid-rebuild.md`
+- [x] `08-storage/labs/lab-04-encrypt-a-volume.md`
+- [x] `08-storage/labs/lab-05-share-with-nfs.md`
+- [x] `08-storage/exercises.md`
+- [x] `08-storage/solutions.md`
+- [x] `08-storage/quiz.md`
+- [x] `08-storage/cheatsheet.md`
 - [ ] `scripts/captures/08-storage.tape` and captures under `assets/captures/08-storage/`
 - [ ] Every command in the module run in a clean lab; every output verified
 - [ ] Module review: beginner reread, broken-link check, `PROGRESS.md` updated

@@ -355,11 +355,11 @@ Prerequisites: Module 06. Contributes to project 08.
 
 Labs:
 
-- Lab 01: Partition, format and mount a new disk (`08-storage/labs/lab-01-partition-and-format.md`)
-- Lab 02: Build LVM and grow a filesystem online (`08-storage/labs/lab-02-lvm-grow-and-shrink.md`)
-- Lab 03: Watch a RAID array rebuild (`08-storage/labs/lab-03-raid-rebuild.md`)
-- Lab 04: Encrypt a volume with LUKS (`08-storage/labs/lab-04-encrypt-a-volume.md`)
-- Lab 05: Share a directory with NFS (`08-storage/labs/lab-05-share-with-nfs.md`)
+- [Lab 01: Partition, format and mount a new disk](08-storage/labs/lab-01-partition-and-format.md)
+- [Lab 02: Build LVM and grow a filesystem online](08-storage/labs/lab-02-lvm-grow-and-shrink.md)
+- [Lab 03: Watch a RAID array rebuild](08-storage/labs/lab-03-raid-rebuild.md)
+- [Lab 04: Encrypt a volume with LUKS](08-storage/labs/lab-04-encrypt-a-volume.md)
+- [Lab 05: Share a directory with NFS](08-storage/labs/lab-05-share-with-nfs.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 

@@ -72,3 +72,17 @@ Lesson 00.04 documents a real difference between checksum implementations: GNU c
 - Status: open, accepted
 - Detail: the VirtualBox manual and download pages return HTTP 410 to the link checker from GitHub's runners, and did so again after the browser user agent was configured. From this host, `curl -A "Mozilla/5.0"` on the same URLs returns 200, so the pages exist.
 - Action: the host is excluded in `.lychee.toml` with the reason inline. This is the third host excluded for the same class of behaviour, after `gnu.org` and `csrc.nist.gov`; all three are recorded here so the exclusions can be retried during Phase 5 verification from a different network.
+
+## Module 13 (Security): capture environment probed ahead of writing
+
+- Status: open, feeds the next session
+- Date probed: 14 Dec 2026, privileged `ubuntu:26.04` container
+- Works, with real output suitable for lessons:
+  - `nft -a list ruleset` prints tables, chains and rules with `# handle N`, so rule editing and deletion by handle can be taught from a capture.
+  - `gpg --quick-generate-key` plus `--detach-sign` and `--verify` produce a genuine `Good signature ... using EDDSA key` result.
+  - `ssh -Q kex` lists the supported algorithms and on Ubuntu 26.04 includes the weak `diffie-hellman-group1-sha1` and `group14-sha1`, which is a usable hardening demonstration.
+- Does not work in a container, so those lessons need the module 00 VM:
+  - AppArmor: `apparmor module is loaded` but `apparmor filesystem is not mounted`, so profiles and `aa-status` cannot be shown.
+  - SELinux: no tooling on Ubuntu; use the Rocky 10 VM.
+  - auditd: `auditctl -s` fails with `There was an error while processing parameters`.
+- Raw capture kept at `.build/cap13a.out` (gitignored) so the next session starts from evidence rather than from probing again.

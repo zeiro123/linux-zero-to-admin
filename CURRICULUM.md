@@ -492,10 +492,10 @@ Prerequisites: Modules 08, 09 and 10. Contributes to projects 06, 07, 11 and 12.
 
 Labs:
 
-- Lab 01: Serve a site over TLS with nginx (`12-servers-and-services/labs/lab-01-nginx-site-with-tls.md`)
-- Lab 02: Put an application behind a reverse proxy (`12-servers-and-services/labs/lab-02-reverse-proxy.md`)
-- Lab 03: Run an authoritative DNS server (`12-servers-and-services/labs/lab-03-authoritative-dns.md`)
-- Lab 04: Install, secure and back up PostgreSQL (`12-servers-and-services/labs/lab-04-database-backup.md`)
+- [Lab 01: Serve a site over TLS with nginx](12-servers-and-services/labs/lab-01-nginx-site-with-tls.md)
+- [Lab 02: Put an application behind a reverse proxy](12-servers-and-services/labs/lab-02-reverse-proxy.md)
+- [Lab 03: Run an authoritative DNS server](12-servers-and-services/labs/lab-03-authoritative-dns.md)
+- [Lab 04: Install, secure and back up PostgreSQL](12-servers-and-services/labs/lab-04-database-backup.md)
 
 Assessment: `exercises.md`, `solutions.md`, `quiz.md`, `cheatsheet.md` in the module folder.
 
